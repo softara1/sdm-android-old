@@ -25,7 +25,7 @@ jobs:
           CQIDAQAB
           -----END PUBLIC KEY-----
           PEM
-          gh run download 47518293121 -n android-release-unsigned -D rel
+          gh run download 47536885976 -n android-release-unsigned -D rel
           APK=$(find rel -name '*arm64*.apk' | head -1)
           [ -n "$APK" ] || { find rel; exit 1; }
           echo "APK: $APK ($(stat -c%s "$APK") bytes)"
