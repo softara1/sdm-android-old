@@ -1,0 +1,9 @@
+-rw-r--r-- 1 runner runner 145938516 Dec  5 10:07 /tmp/rel/MisterDownloadManager-0.6.0-pre.1-android-universal-unsigned.apk
+-rw-r--r-- 1 runner runner 898 Dec  5 10:07 /tmp/rel/SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 52397120 Dec  5 10:07 /tmp/rel/MisterDownloadManager-0.6.0-pre.1-android-x86_64-unsigned.apk
+-rw-r--r-- 1 runner runner 21 Dec  5 10:07 /tmp/rel/release-name.txt
+-rw-r--r-- 1 runner runner 317 Dec  5 10:07 /tmp/rel/build-info.json
+-rw-r--r-- 1 runner runner 45707630 Dec  5 10:07 /tmp/rel/MisterDownloadManager-0.6.0-pre.1-android-armeabi-v7a-unsigned.apk
+-rw-r--r-- 1 runner runner 421 Dec  5 10:07 /tmp/rel/release-notes.txt
+-rw-r--r-- 1 runner runner 183363867 Dec  5 10:07 /tmp/rel/MisterDownloadManager-0.6.0-pre.1-android-play-unsigned.aab
+-rw-r--r-- 1 runner runner 49691306 Dec  5 10:07 /tmp/rel/MisterDownloadManager-0.6.0-pre.1-android-arm64-v8a-unsigned.apk
