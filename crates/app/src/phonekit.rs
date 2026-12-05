@@ -3512,7 +3512,7 @@ impl Parts {
             ui,
             Id::unique("parts-r1"),
             &Row::new(tr("Save to"))
-                .summary("/storage/emulated/0/Download/MisterDownloadManager")
+                .summary("/storage/emulated/0/Download/SDM")
                 .icon(Ico::Folder)
                 .trailing(Trailing::Chevron),
         );

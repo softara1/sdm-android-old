@@ -284,7 +284,7 @@ fn prepare(job: &Job, shared: Arc<Mutex<Shared>>, ctx: egui::Context) {
         // The certificates MDM's own connections trust (the system's, Mozilla's where it lacks a
         // root: mdm_engine::tls, #1546).
         let Ok(http) = mdm_engine::tls::configure(reqwest::Client::builder())
-            .user_agent(concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION")))
+            .user_agent(concat!("SDM/", env!("CARGO_PKG_VERSION")))
             .timeout(Duration::from_secs(120))
             .build()
         else {

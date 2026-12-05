@@ -493,17 +493,17 @@ mod place_tests {
     fn the_shared_storage_by_any_name_is_one_place() {
         let dir = Path::new("data").join("states");
         let at = |p: &str| state_path_in(Some(&dir), Path::new(p));
-        let real = at("/storage/emulated/0/Download/MisterDownloadManager/a.zip");
-        assert_eq!(at("/sdcard/Download/MisterDownloadManager/a.zip"), real);
+        let real = at("/storage/emulated/0/Download/SDM/a.zip");
+        assert_eq!(at("/sdcard/Download/SDM/a.zip"), real);
         assert_eq!(
-            at("/storage/self/primary/Download/MisterDownloadManager/a.zip"),
+            at("/storage/self/primary/Download/SDM/a.zip"),
             real
         );
         assert_eq!(
             at("/storage/emulated/0/Download/./MisterDownloadManager//a.zip"),
             real
         );
-        assert_ne!(at("/sdcardx/Download/MisterDownloadManager/a.zip"), real);
+        assert_ne!(at("/sdcardx/Download/SDM/a.zip"), real);
     }
 
     /// A state written in the states' folder is read back from there, and replaced in place
