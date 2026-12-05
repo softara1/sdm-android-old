@@ -10,44 +10,55 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: sdm-rebrand
-      - name: Apply the smoke/filenames patch
+      - name: Patch preview row, agent UAs, live fetch and crash-report URLs to SDM
         run: |
-          python3 - <<'PYEOF'
-          def sub(path, pairs):
-              s = open(path, encoding='utf-8').read()
-              for old, new in pairs:
-                  c = s.count(old)
-                  assert c == 1, (path, old[:60], c)
-                  s = s.replace(old, new)
-              open(path, 'w', encoding='utf-8').write(s)
-              print('OK', path)
-          sub('tools/android/smoke.sh', [
-              ('DL=/sdcard/Download/MisterDownloadManager',
-               'DL=/sdcard/Download/SDM'),
+          set -e
+          python3 - <<'PY'
+          import pathlib
+          def sub(path, pairs, must=True):
+              p = pathlib.Path(path); t = p.read_text(); orig = t
+              for a, b in pairs:
+                  if a not in t:
+                      if must: raise SystemExit(f"MISSING {a[:80]!r} in {path}")
+                      continue
+                  t = t.replace(a, b)
+              if t != orig:
+                  p.write_text(t); print("patched", path)
+
+          sub("crates/app/src/phonekit.rs", [
+            ('.summary("/storage/emulated/0/Download/MisterDownloadManager")',
+             '.summary("/storage/emulated/0/Download/SDM")'),
           ])
-          sub('tools/android/release-files.mjs', [
-              ('const prefix = `MisterDownloadManager-${versionName}-android`;',
-               'const prefix = `SDM-${versionName}-android`;'),
+          sub("crates/debrid/src/lib.rs", [
+            ('concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION"))',
+             'concat!("SDM/", env!("CARGO_PKG_VERSION"))'),
           ])
-          sub('tools/android/build-android.mjs', [
-              ('`MisterDownloadManager-${versionName}-android-${edition}-${abi}-dev.apk`',
-               '`SDM-${versionName}-android-${edition}-${abi}-dev.apk`'),
+          sub("crates/engine/src/agent.rs", [
+            ('concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION"))',
+             'concat!("SDM/", env!("CARGO_PKG_VERSION"))'),
+            ('assert!(OWN_USER_AGENT.starts_with("MisterDownloadManager/"));',
+             'assert!(OWN_USER_AGENT.starts_with("SDM/"));'),
           ])
-          files = ['crates/tools/src/video.rs', 'crates/tools/src/pieces.rs', 'crates/engine/tests/rapidgator.rs', 'crates/engine/tests/mediafire.rs', 'crates/engine/tests/e2e.rs', 'crates/engine/src/state.rs', 'crates/engine/src/naming.rs', 'crates/engine/src/download.rs', 'crates/app/tests/move_many.rs', 'crates/app/tests/cli_json.rs', 'crates/app/src/relocate.rs', 'crates/app/src/resumeread.rs', 'crates/app/src/app.rs', 'crates/app/src/deleter.rs', 'crates/app/src/deferred_rename.rs', 'crates/app/src/dialogs.rs', 'crates/cli/src/lib.rs', 'tools/bench/bench.py', 'tools/android/smoke.sh', 'tools/lab/macos/verify.sh', 'tools/lab/macos/dmg-check.sh'] + ['crates/app/src/win32.rs']
-          tot = 0
-          for p in files:
-              raw = open(p, 'rb').read()
-              n = raw.count(b'mdm.part') + raw.count(b'mdm.json')
-              tot += n
-              raw = raw.replace(b'.mdm.part', b'.sdm.part').replace(b'.mdm.json', b'.sdm.json')
-              open(p, 'wb').write(raw)
-          print('ext refs replaced:', tot)
-          assert tot == 86, tot
-          print('PATCH OK')
+          sub("crates/app/src/crashui.rs", [
+            ('.user_agent(concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION")))',
+             '.user_agent(concat!("SDM/", env!("CARGO_PKG_VERSION")))'),
+          ])
+          sub("crates/tools/src/agents.rs", [
+            ('"https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/data/user-agents.json"',
+             '"https://raw.githubusercontent.com/softara1/sdm-android/main/data/user-agents.json"'),
+          ])
+          sub("crates/crash/src/github.rs", [
+            ('pub const REPO: &str = "anefzaoui/misterdownloadmanager";',
+             'pub const REPO: &str = "softara1/sdm-android";'),
+          ])
+          sub("crates/engine/src/state.rs", [
+            ('/Download/MisterDownloadManager/', '/Download/SDM/'),
+          ])
+          PY
       - name: Commit and push
         run: |
           git config user.name ci
           git config user.email ci@users.noreply.github.com
           git add -A
-          git commit -q -m "SDM names: smoke test reads Download/SDM; APK files are SDM-<version>-android-*; download temp files are .sdm.part/.sdm.json"
+          git commit -q -m 'SDM naming: preview folder row, HTTP user agents, UA-list and crash-report URLs point at the SDM fork'
           git push origin sdm-rebrand
