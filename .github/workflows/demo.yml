@@ -1,0 +1,93 @@
+name: SDM demo run
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the APKs of run 47499370577
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir apks
+          gh run download 47499370577 --repo "$GITHUB_REPOSITORY" -n android-debug-apks -D apks
+          mkdir -p demo
+          find apks -name '*.apk' -exec ls -l {} \; | tee demo/apk-sizes.txt
+      - name: Write the demo script
+        run: |
+          cat > demo.sh <<'EOS'
+          set -u
+          OUT=$PWD/demo
+          APK=$(find apks -name '*full*debug*.apk' | head -1)
+          echo "APK $APK" > $OUT/log.txt
+          PKG=com.misterdownloadmanager.android.debug
+          ACT=com.misterdownloadmanager.android.MainActivity
+          adb install -r "$APK" >> $OUT/log.txt 2>&1
+          adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS
+          adb shell settings put system accelerometer_rotation 0
+          adb shell wm size >> $OUT/log.txt
+          URL='https://www.youtube.com/watch?v=aqz-KE-bpKQ'
+          for lang in en ar; do
+            adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME > /dev/null
+            sleep 3
+            adb shell am force-stop $PKG
+            adb shell pm clear $PKG > /dev/null
+            adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS
+            printf '{"next_id":1,"items":[],"settings":{"language":"%s","language_asked":true,"helpers_asked":true,"extension_never_ask":true,"show_progress":false}}' "$lang" > $OUT/seed.json
+            adb push $OUT/seed.json /data/local/tmp/mdm-seed.json > /dev/null
+            adb shell chmod 644 /data/local/tmp/mdm-seed.json
+            adb shell run-as $PKG mkdir -p files/mdm
+            adb shell run-as $PKG cp /data/local/tmp/mdm-seed.json files/mdm/downloads.json
+            adb shell am start -W -n $PKG/$ACT > /dev/null
+            sleep 12
+            (adb shell screenrecord --time-limit 150 --bit-rate 3000000 /sdcard/rec-$lang.mp4 &) 
+            sleep 3
+            adb exec-out screencap -p > $OUT/$lang-01-start.png
+            adb shell am start -n $PKG/$ACT -a android.intent.action.SEND -t text/plain --es android.intent.extra.TEXT "'Look at this $URL'" > /dev/null
+            for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+              sleep 8
+              adb exec-out screencap -p > $OUT/$lang-02-share-$i.png
+            done
+            sleep 40
+            adb exec-out screencap -p > $OUT/$lang-03-end.png
+            sleep 8
+            adb pull /sdcard/rec-$lang.mp4 $OUT/rec-$lang.mp4 >> $OUT/log.txt 2>&1
+            adb shell run-as $PKG cat files/mdm/log.txt > $OUT/$lang-app-log.txt 2>&1
+            adb shell dumpsys notification --noredact | grep -E 'android\.(title|text|progress)=' > $OUT/$lang-notifications.txt
+            adb shell ls -l /sdcard/Download/MisterDownloadManager/Video > $OUT/$lang-video-folder.txt 2>&1
+          done
+          adb logcat -d | tail -3000 > $OUT/logcat-tail.txt
+          EOS
+      - name: KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Emulator run
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          script: bash demo.sh
+      - name: Push to branch ci-demo
+        if: always()
+        run: |
+          git config user.name ci
+          git config user.email ci@users.noreply.github.com
+          find demo -type f -size +40M -delete
+          rm -f demo/seed.json
+          cp -r demo /tmp/demo-out
+          git checkout --orphan ci-demo
+          git rm -rf -q .
+          git clean -fdxq
+          cp -r /tmp/demo-out/. .
+          git add -A
+          git commit -q -m "demo run"
+          git push -f origin ci-demo
