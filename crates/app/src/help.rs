@@ -44,7 +44,7 @@ pub const CHECK_AFTER_START: std::time::Duration = std::time::Duration::from_sec
 
 /// The official website: the home page and the user guide, docs/*.md made into pages by
 /// tools/website/build.py. GitHub (REPO) keeps what is GitHub's: issues, releases, the source.
-pub const SITE: &str = "https://misterdownloadmanager.com";
+pub const SITE: &str = "https://softara.yoo7.com";
 
 /// The website's languages besides English, its folders (`/de/help/`): tools/website/sitei18n.py's
 /// LANGS, which a test keeps this list equal to. English is at the root.
@@ -66,38 +66,21 @@ fn site_lang(code: &str) -> Option<&'static str> {
         .copied()
 }
 
-/// The website's address of a user guide page in the language `lang` (an interface language
-/// code): `doc` is the page's file in docs/ with an optional section (`"video.md"`,
-/// `"README.md#tutorials"`; the guide's contents are README.md), `""` the home page. The mapping
-/// is build.py's: docs/README.md is /help/, docs/<page>.md /help/<page>.html.
-pub fn page_url(doc: &str, lang: &str) -> String {
-    let (file, anchor) = match doc.split_once('#') {
-        Some((file, anchor)) => (file, format!("#{anchor}")),
-        None => (doc, String::new()),
-    };
-    let path = match file {
-        "" => "/".to_owned(),
-        "README.md" => "/help/".to_owned(),
-        page => format!("/help/{}.html", page.strip_suffix(".md").unwrap_or(page)),
-    };
-    let folder = site_lang(lang).map(|l| format!("/{l}")).unwrap_or_default();
-    format!("{SITE}{folder}{path}{anchor}")
+/// SDM: the guide has no pages of its own yet, so every help link goes to the Softara forum
+/// (the same fallback the Windows app uses) until they are approved.
+pub fn page_url(_doc: &str, _lang: &str) -> String {
+    SITE.to_string()
 }
 
-/// The website's page that thanks everyone who sent a pull request, opened an issue or joined a
-/// conversation (About's **Contributors**), in the language `lang` when the site has it. Not a
-/// guide page: [`page_url`] would map it under `/help/`.
-pub(crate) fn contributors_page(lang: &str) -> String {
-    let folder = site_lang(lang).map(|l| format!("/{l}")).unwrap_or_default();
-    format!("{SITE}{folder}/contributors.html")
+/// The people who made the download manager are thanked in ATTRIBUTION.md, shipped with the
+/// source (GPL): About's **Contributors**.
+pub(crate) fn contributors_page(_lang: &str) -> String {
+    format!("{REPO}/blob/main/ATTRIBUTION.md")
 }
 
-/// The website's privacy policy (what MDM sends and keeps), in the language `lang` when the site
-/// has it: About's **Privacy policy** and the phone's Settings → Help. Google Play asks for it
-/// inside the app, not only on the store's listing.
-pub fn privacy_page(lang: &str) -> String {
-    let folder = site_lang(lang).map(|l| format!("/{l}")).unwrap_or_default();
-    format!("{SITE}{folder}/privacy.html")
+/// SDM: no privacy page of its own yet; the forum stands in (see [`page_url`]).
+pub fn privacy_page(_lang: &str) -> String {
+    SITE.to_string()
 }
 
 /// [`privacy_page`] in the browser, in the interface language. Never in an off-screen test run
@@ -1870,43 +1853,15 @@ mod tests {
 
     #[test]
     fn help_pages_are_the_websites_in_the_interface_language() {
-        let at = |doc, lang| page_url(doc, lang);
-        assert_eq!(
-            at("README.md", "en"),
-            "https://misterdownloadmanager.com/help/"
-        );
-        assert_eq!(
-            at("README.md#tutorials", "en"),
-            "https://misterdownloadmanager.com/help/#tutorials"
-        );
-        assert_eq!(
-            at("video.md", "de"),
-            "https://misterdownloadmanager.com/de/help/video.html"
-        );
-        assert_eq!(
-            at("queues-and-scheduler.md#the-scheduler-window", "ar"),
-            "https://misterdownloadmanager.com/ar/help/queues-and-scheduler.html#the-scheduler-window"
-        );
-        assert_eq!(at("", "fr"), "https://misterdownloadmanager.com/fr/");
-        assert_eq!(at("", "en"), "https://misterdownloadmanager.com/");
-        // The site's folders: its own codes, a region read as its language, else English.
-        for (lang, folder) in [
-            ("pt-br", "/pt-br"),
-            ("pt", "/pt"),
-            ("zh-hans", "/zh-hans"),
-            ("es-mx", "/es"),
-            ("fr-ca", "/fr"),
-            ("zh-hant", ""),
-            ("sv", ""),
-            ("ca-es-valencia", ""),
-            ("he", ""),
+        // SDM: every help link is the Softara forum until the guide's pages are up.
+        for (doc, lang) in [
+            ("README.md", "en"),
+            ("README.md#tutorials", "en"),
+            ("video.md", "de"),
+            ("", "fr"),
             ("", ""),
         ] {
-            assert_eq!(
-                at("options.md", lang),
-                format!("https://misterdownloadmanager.com{folder}/help/options.html"),
-                "{lang}"
-            );
+            assert_eq!(page_url(doc, lang), SITE, "{doc} {lang}");
         }
     }
 
@@ -1951,25 +1906,10 @@ mod tests {
 
     #[test]
     fn the_contributors_page_is_the_websites_in_every_language() {
-        // English is at the root (SITE_LANGS leaves it out); the others get their folder, as
-        // page_url's pages do.
+        // SDM: ATTRIBUTION.md in the repo thanks everyone (GPL).
         assert_eq!(
             contributors_page("en"),
-            "https://misterdownloadmanager.com/contributors.html"
-        );
-        assert_eq!(
-            contributors_page("de"),
-            "https://misterdownloadmanager.com/de/contributors.html"
-        );
-        // A regional code reads its base language.
-        assert_eq!(
-            contributors_page("es-mx"),
-            "https://misterdownloadmanager.com/es/contributors.html"
-        );
-        // The site has Simplified Chinese only.
-        assert_eq!(
-            contributors_page("zh-hant"),
-            "https://misterdownloadmanager.com/contributors.html"
+            "https://github.com/softara1/sdm-android/blob/main/ATTRIBUTION.md"
         );
     }
 

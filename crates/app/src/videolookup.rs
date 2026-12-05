@@ -1736,12 +1736,7 @@ mod tests {
             notice.text
         );
         assert!(!notice.link.is_empty());
-        assert!(
-            notice.url.starts_with("https://misterdownloadmanager.com/")
-                && notice.url.ends_with("/help/video.html#javascript-runtime"),
-            "{}",
-            notice.url
-        );
+        assert_eq!(notice.url, "https://softara.yoo7.com");
         // Nothing to offer at all: said with the reason.
         v.formats.clear();
         *lock(&a.found) = Found::of(Ok(Looked::Video(v)), false);
