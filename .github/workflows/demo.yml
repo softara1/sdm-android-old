@@ -140,6 +140,12 @@ jobs:
           sleep 4
           adb pull /sdcard/rec-sc.mp4 $OUT/rec-sc.mp4 >> $OUT/log.txt 2>&1
           adb shell ls -lR /sdcard/Download/MisterDownloadManager > $OUT/sc-download-folder.txt 2>&1
+          adb shell setprop persist.sys.locale ar
+          adb shell stop
+          adb shell start
+          adb wait-for-device
+          until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ]; do sleep 3; done
+          sleep 10
           fresh ar
           (adb shell screenrecord --time-limit 170 --bit-rate 3000000 /sdcard/rec-ar.mp4 &)
           sleep 3
@@ -178,5 +184,5 @@ jobs:
           git clean -fdxq
           cp -r /tmp/demo-out/. .
           git add -A
-          git commit -q -m "demo run 7 (sdm-rebrand)"
+          git commit -q -m "demo run 8 (sdm-rebrand)"
           git push -f origin ci-demo
