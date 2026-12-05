@@ -1,0 +1,44 @@
+name: SDM APK export
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, encrypt, push to ci-apk
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          cat > apkkey.pub <<'PEM'
+          -----BEGIN PUBLIC KEY-----
+          MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy8kdhA9wPJxZnDJXcmVT
+          97Qqg2vhIAL8a/J0fc6reUfuBDODuA6TjsYJlDIIK+tAD0MvNc78PWmUfVmr/DmX
+          bnuMgRxkzmP2t5eDhBaXwaUKoZ3wUZS67oLslW4RvwcZkXMEJuVJ/ZBWh66nCUAk
+          QLvyTG+oAltS3kfNVF5mKEWkbniKvAxOSmvtlkXNIjC4e0QaS99vp4Yt94nA5xbk
+          MRONYTjEE0KG/9zs0tEdaO0RUjCI6J01dpkCqwEfrLDhYydIGjd5eTm/yrbAsuI2
+          SLRD2I4JB+EkO/unoHwfo0GDKN0boPUe57wCCrhjOBaUBDox5kGwG8AGf61+2IAn
+          CQIDAQAB
+          -----END PUBLIC KEY-----
+          PEM
+          gh run download 47518293121 -n android-release-unsigned -D rel
+          APK=$(find rel -name '*arm64*.apk' | head -1)
+          [ -n "$APK" ] || { find rel; exit 1; }
+          echo "APK: $APK ($(stat -c%s "$APK") bytes)"
+          openssl rand -hex 32 > k.bin
+          openssl enc -aes-256-cbc -pbkdf2 -pass file:k.bin -in "$APK" -out sdm-1.0.0-arm64.apk.enc
+          openssl pkeyutl -encrypt -pubin -inkey apkkey.pub -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in k.bin -out key.bin.enc
+          base64 -w0 key.bin.enc > key.bin.enc.b64
+          sha256sum "$APK" | awk '{print $1"  sdm-1.0.0-arm64.apk"}' > sdm-1.0.0-arm64.apk.sha256
+          cat sdm-1.0.0-arm64.apk.sha256
+          git config user.name ci
+          git config user.email ci@users.noreply.github.com
+          git checkout --orphan ci-apk
+          git rm -rf . >/dev/null 2>&1 || true
+          git add sdm-1.0.0-arm64.apk.enc key.bin.enc.b64 sdm-1.0.0-arm64.apk.sha256
+          git commit -q -m "SDM 1.0.0 arm64 release APK (RSA-wrapped AES-256, key holder only)"
+          git push -f origin ci-apk
