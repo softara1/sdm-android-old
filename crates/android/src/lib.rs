@@ -36,7 +36,7 @@ fn android_main(app: AndroidApp) {
     mdm_ipc::set_data_dir(folders.data.clone());
     // Downloads: the phone's Download folder, MDM's own folder in it.
     if let Some(public) = &folders.downloads {
-        mdm_app::android::set_downloads_dir(public.join("MisterDownloadManager"));
+        mdm_app::android::set_downloads_dir(public.join("SDM"));
     }
     // yt-dlp's Python, ffmpeg, QuickJS and 7-Zip from the APK, unpacked on a thread of their own.
     mdm_tools::android::init(&folders.native_lib, &folders.data, &folders.cache);

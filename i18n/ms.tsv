@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Tetingkap "Muat turun selesai" dan tetingkap lain yang dibuka sendiri oleh MDM menunggu semasa permainan, aplikasi atau video skrin penuh, pembentangan atau skrin terkunci dihidupkan, dan akan dipaparkan apabila anda kembali. Tetingkap yang anda buka sendiri, dan pautan daripada pelayar anda, sentiasa dipaparkan
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Tetingkap "Muat turun selesai" dan tetingkap lain yang dibuka sendiri oleh SDM menunggu semasa permainan, aplikasi atau video skrin penuh, pembentangan atau skrin terkunci dihidupkan, dan akan dipaparkan apabila anda kembali. Tetingkap yang anda buka sendiri, dan pautan daripada pelayar anda, sentiasa dipaparkan
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Perkhidmatan debrid memuat turun fail daripada pautan hos fail menggunakan akaun berbayar anda sendiri, kemudian memberikan pautan terus kepada MDM. Gunakan akaun anda sendiri sahaja: berkongsi akaun atau pautannya melanggar syarat perkhidmatan dan boleh menyebabkan akaun digantung. Muat turun yang telah dimulakan oleh pelayar kekal seperti sedia kala.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Perkhidmatan debrid memuat turun fail daripada pautan hos fail menggunakan akaun berbayar anda sendiri, kemudian memberikan pautan terus kepada SDM. Gunakan akaun anda sendiri sahaja: berkongsi akaun atau pautannya melanggar syarat perkhidmatan dan boleh menyebabkan akaun digantung. Muat turun yang telah dimulakan oleh pelayar kekal seperti sedia kala.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	Pemindahan terhenti apabila MDM ditutup: muat turun berada dalam {folder}
+	A move was cut short when MDM closed: the download is in {folder}	Pemindahan terhenti apabila SDM ditutup: muat turun berada dalam {folder}
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	Tambah ke MDM
+	Add to MDM	Tambah ke SDM
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -768,7 +768,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	Ditambah. MDM sedang membaca torrent: ia akan menyertai senarai sebentar lagi.
+	Added. MDM is reading the torrent: it joins the list in a moment.	Ditambah. SDM sedang membaca torrent: ia akan menyertai senarai sebentar lagi.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -867,7 +867,7 @@
 	All the uploader's	Semua pengunggah
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Ketiga-tiganya adalah sumber terbuka. MDM mendapatkannya daripada keluaran rasmi mereka dengan pemuat turunnya sendiri dan menyemak tandatangan setiap fail sebelum ia dijalankan. Kira-kira 140 MB, sekali.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Ketiga-tiganya adalah sumber terbuka. SDM mendapatkannya daripada keluaran rasmi mereka dengan pemuat turunnya sendiri dan menyemak tandatangan setiap fail sebelum ia dijalankan. Kira-kira 140 MB, sekali.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1258,7 +1258,7 @@
 	Bosnia and Herzegovina	Bosnia dan Herzegovina
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Kedua-duanya adalah sumber terbuka. MDM mendapatkannya daripada keluaran rasmi mereka dengan pemuat turunnya sendiri dan menyemak tandatangan setiap fail sebelum ia dijalankan. Kira-kira 100 MB, sekali.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Kedua-duanya adalah sumber terbuka. SDM mendapatkannya daripada keluaran rasmi mereka dengan pemuat turunnya sendiri dan menyemak tandatangan setiap fail sebelum ia dijalankan. Kira-kira 100 MB, sekali.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1480,15 +1480,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Jika ditanda, klik pada ikon MDM menunjukkan perkara yang sedang dimuat turun, dengan pilihan Jeda dan Batal, dan klik dua kali membuka tetingkap; jika tidak ditanda, klik menunjukkan atau menyembunyikan tetingkap
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Jika ditanda, klik pada ikon SDM menunjukkan perkara yang sedang dimuat turun, dengan pilihan Jeda dan Batal, dan klik dua kali membuka tetingkap; jika tidak ditanda, klik menunjukkan atau menyembunyikan tetingkap
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Jika ditandai, MDM terus berjalan apabila tetingkap ditutup: MDM disembunyikan di kawasan pemberitahuan jika tersedia, atau diminimumkan ke bar tugas jika tidak, dan muat turun diteruskan; jika tidak ditandai, MDM akan ditutup
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Jika ditandai, SDM terus berjalan apabila tetingkap ditutup: SDM disembunyikan di kawasan pemberitahuan jika tersedia, atau diminimumkan ke bar tugas jika tidak, dan muat turun diteruskan; jika tidak ditandai, SDM akan ditutup
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Jika ditanda, muat turun daripada tetingkap peribadi pelayar disimpan dalam senarai dan kekal di situ apabila MDM dimulakan semula; jika tidak ditanda, muat turun hanya disimpan dalam memori dan akan hilang apabila MDM ditutup. Kukinya tidak pernah disimpan
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Jika ditanda, muat turun daripada tetingkap peribadi pelayar disimpan dalam senarai dan kekal di situ apabila SDM dimulakan semula; jika tidak ditanda, muat turun hanya disimpan dalam memori dan akan hilang apabila SDM ditutup. Kukinya tidak pernah disimpan
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1878,7 +1878,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	Tidak dapat menyemak kemas kini: MDM akan cuba lagi nanti
+	Couldn't check for updates: MDM tries again later	Tidak dapat menyemak kemas kini: SDM akan cuba lagi nanti
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1925,13 +1925,13 @@
 	Customize "Download progress" dialog	Sesuaikan dialog "Kemajuan muat turun"
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	Sesuaikan kekunci untuk menghalang atau memaksa muat turun dengan MDM
+	Customize keys to prevent or force downloading with MDM	Sesuaikan kekunci untuk menghalang atau memaksa muat turun dengan SDM
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	Sesuaikan panel Muat Turun MDM dalam pelayar
+	Customize MDM Download panels in browsers	Sesuaikan panel Muat Turun SDM dalam pelayar
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	Sesuaikan item menu MDM dalam menu konteks pelayar
+	Customize MDM menu items in context menu of browsers	Sesuaikan item menu SDM dalam menu konteks pelayar
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2076,7 +2076,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	Peranti yang menerima muat turun daripada MDM ini:
+	Devices this MDM sends to:	Peranti yang menerima muat turun daripada SDM ini:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2205,7 +2205,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	Muat turun selesai ditunda sehingga MDM dimulakan semula
+	Download complete is snoozed until MDM restarts	Muat turun selesai ditunda sehingga SDM dimulakan semula
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2369,11 +2369,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	Sedang memuat turun salinan MDM sendiri...
+	Downloading MDM's own copy...	Sedang memuat turun salinan SDM sendiri...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	Sedang memuat turun salinan MDM sendiri... {percent}%
+	Downloading MDM's own copy... {percent}%	Sedang memuat turun salinan SDM sendiri... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2425,7 +2425,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Muat turun daripada tetingkap peribadi pelayar kekal dalam senarai MDM seperti muat turun lain, termasuk selepas MDM dimulakan semula; kuki tidak pernah disimpan. Untuk menyimpannya dalam memori sahaja, nyahtanda {options} → {general} → {checkbox}.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Muat turun daripada tetingkap peribadi pelayar kekal dalam senarai SDM seperti muat turun lain, termasuk selepas SDM dimulakan semula; kuki tidak pernah disimpan. Untuk menyimpannya dalam memori sahaja, nyahtanda {options} → {general} → {checkbox}.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2460,14 +2460,14 @@
 	Drag the file into a folder or an app	Seret fail ke dalam folder atau aplikasi
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	Diseret keluar daripada Muat turun selesai dan dialihkan ke tempat yang tidak dapat diketahui oleh MDM
+	Dragged out of Download complete and moved to a place MDM couldn't learn	Diseret keluar daripada Muat turun selesai dan dialihkan ke tempat yang tidak dapat diketahui oleh SDM
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	Diseret keluar daripada Muat turun selesai dan dialihkan ke {folder}
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	Diseret keluar daripada senarai dan dialihkan ke tempat yang tidak dapat diketahui oleh MDM
+	Dragged out of the list and moved to a place MDM couldn't learn	Diseret keluar daripada senarai dan dialihkan ke tempat yang tidak dapat diketahui oleh SDM
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2550,7 +2550,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	Tamatkan dan mulakan semula MDM
+	End and restart MDM	Tamatkan dan mulakan semula SDM
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	Masukkan pautan magnet atau pilih fail .torrent
@@ -3051,7 +3051,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	Daripada tetingkap peribadi: dalam memori sahaja, hilang daripada senarai apabila MDM ditutup
+	From a private window: in memory only, gone from the list when MDM closes	Daripada tetingkap peribadi: dalam memori sahaja, hilang daripada senarai apabila SDM ditutup
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3110,7 +3110,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Galeri memerlukan gallery-dl, yang MDM belum boleh pasang pada telefon. Tambah gambar sebagai fail sebaliknya (Tambah pautan).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Galeri memerlukan gallery-dl, yang SDM belum boleh pasang pada telefon. Tambah gambar sebagai fail sebaliknya (Tambah pautan).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3485,7 +3485,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram tidak memberikan video ini: ia mungkin mahu anda log masuk, atau ia mengehadkan permintaan buat sementara waktu. Log masuk dengan pelayar MDM, atau carinya semula kemudian.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram tidak memberikan video ini: ia mungkin mahu anda log masuk, atau ia mengehadkan permintaan buat sementara waktu. Log masuk dengan pelayar SDM, atau carinya semula kemudian.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3581,7 +3581,7 @@
 	It could not start: {error}	Ia tidak dapat dimulakan: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	ia tidak menjawab. Semak bahawa MDM berjalan di sana, pada rangkaian yang sama.
+	it does not answer. Check that MDM runs there, on the same network.	ia tidak menjawab. Semak bahawa SDM berjalan di sana, pada rangkaian yang sama.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3597,7 +3597,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	ia bukan jenis arkib yang boleh diekstrak oleh MDM
+	it is not an archive MDM extracts	ia bukan jenis arkib yang boleh diekstrak oleh SDM
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3637,7 +3637,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Anda boleh menambah kumpulan nama fail berjujukan seperti img001.jpg, img002.jpg, dsb.,\nimg100.jpg ke baris gilir muat turun MDM. Gunakan kad bebas asterisk untuk corak nama fail.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Anda boleh menambah kumpulan nama fail berjujukan seperti img001.jpg, img002.jpg, dsb.,\nimg100.jpg ke baris gilir muat turun SDM. Gunakan kad bebas asterisk untuk corak nama fail.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3741,7 +3741,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	Kemas kini pembantu MDM secara automatik
+	Keep MDM's helpers up to date automatically	Kemas kini pembantu SDM secara automatik
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3846,7 +3846,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	Benarkan telefon dan komputer pada rangkaian tempatan mengawal MDM
+	Let phones and computers on the local network control MDM	Benarkan telefon dan komputer pada rangkaian tempatan mengawal SDM
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4111,7 +4111,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	Ramai rakan hanya menggunakan uTP. Tanpanya, MDM tidak dapat menghubungi mereka.
+	Many peers take only uTP. Without it, MDM can't reach them.	Ramai rakan hanya menggunakan uTP. Tanpanya, SDM tidak dapat menghubungi mereka.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4173,102 +4173,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM tidak dapat dicapai pada rangkaian sekarang: Pilihan → Jauh menyatakan sebabnya.
+	MDM can't be reached on the network now: Options → Remote says why.	SDM tidak dapat dicapai pada rangkaian sekarang: Pilihan → Jauh menyatakan sebabnya.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM tidak dapat memuat turun alamat ini.
+	MDM cannot download this address.	SDM tidak dapat memuat turun alamat ini.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM tidak dapat menambahnya.
+	MDM could not add it.	SDM tidak dapat menambahnya.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM tidak dapat melakukannya.
+	MDM could not do it.	SDM tidak dapat melakukannya.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM tidak mencipta fail ini. Memulakan torrent boleh mengubah saiz fail dan menggantikan kandungannya, termasuk fail yang tidak ditanda yang berkongsi cebisan. Gunakan fail ini untuk torrent ini?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM tidak mencipta fail ini. Memulakan torrent boleh mengubah saiz fail dan menggantikan kandungannya, termasuk fail yang tidak ditanda yang berkongsi cebisan. Gunakan fail ini untuk torrent ini?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM tidak menjawab. Semak bahawa ia sedang berjalan dan pada rangkaian yang sama.
+	MDM does not answer. Check that it is running and on the same network.	SDM tidak menjawab. Semak bahawa ia sedang berjalan dan pada rangkaian yang sama.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM tidak menjawab. Mencuba lagi...
+	MDM does not answer. Trying again...	SDM tidak menjawab. Mencuba lagi...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM memuat turun salinan program ini sendiri, disemak terhadap tandatangan penerbitnya, dan memastikan ia sentiasa terkini.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM memuat turun salinan program ini sendiri, disemak terhadap tandatangan penerbitnya, dan memastikan ia sentiasa terkini.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM tiada versi untuk sistem ini: pasang sendiri atau gunakan program lain
+	MDM has no copy for this system: install it, or use another program	SDM tiada versi untuk sistem ini: pasang sendiri atau gunakan program lain
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM tiada salinan untuk sistem ini: pasang Node.js atau Deno, atau gunakan program lain
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM tiada salinan untuk sistem ini: pasang Node.js atau Deno, atau gunakan program lain
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM tiada folder data
+	MDM has no data folder	SDM tiada folder data
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM tidak menunjukkan kod sekarang. Klik Pasangkan peranti di sana dahulu.
+	MDM shows no code now. Click Pair a device there first.	SDM tidak menunjukkan kod sekarang. Klik Pasangkan peranti di sana dahulu.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	Penyemak imbas MDM belum log masuk ke {site} lagi. Log masuk di sana, kemudian ketik Log masuk, cuba lagi.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	Penyemak imbas SDM belum log masuk ke {site} lagi. Log masuk di sana, kemudian ketik Log masuk, cuba lagi.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	Senarai binaan ffmpeg yang disemak MDM tidak dapat dibaca ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	Senarai binaan ffmpeg yang disemak SDM tidak dapat dibaca ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Senarai binaan ffmpeg yang disemak MDM tidak dapat dimuat turun: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Senarai binaan ffmpeg yang disemak SDM tidak dapat dimuat turun: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	Senarai binaan ffmpeg yang disahkan oleh MDM tidak mengandungi binaan untuk komputer ini
+	MDM's list of checked ffmpeg builds has none for this computer	Senarai binaan ffmpeg yang disahkan oleh SDM tidak mengandungi binaan untuk komputer ini
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Senarai binaan ffmpeg yang disemak MDM lebih lama daripada yang telah digunakan, jadi ffmpeg tidak dipasang
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Senarai binaan ffmpeg yang disemak SDM lebih lama daripada yang telah digunakan, jadi ffmpeg tidak dipasang
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Senarai binaan ffmpeg yang disemak MDM tidak ditandatangani oleh kunci MDM, jadi ffmpeg tidak dipasang
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Senarai binaan ffmpeg yang disemak SDM tidak ditandatangani oleh kunci SDM, jadi ffmpeg tidak dipasang
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	Senarai pemapar perisian yang disemak MDM tidak dapat dibaca ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	Senarai pemapar perisian yang disemak SDM tidak dapat dibaca ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	Senarai pemapar perisian yang disemak MDM tidak dapat dimuat turun: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	Senarai pemapar perisian yang disemak SDM tidak dapat dimuat turun: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	Senarai pemapar perisian yang disemak MDM tiada binaan untuk komputer ini
+	MDM's list of checked software renderers has none for this computer	Senarai pemapar perisian yang disemak SDM tiada binaan untuk komputer ini
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	Senarai pemapar perisian yang disemak MDM lebih lama daripada senarai yang telah digunakan, jadi tiada apa-apa yang dipasang
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	Senarai pemapar perisian yang disemak SDM lebih lama daripada senarai yang telah digunakan, jadi tiada apa-apa yang dipasang
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Senarai pemapar perisian yang disemak MDM tidak ditandatangani oleh kunci MDM, jadi tiada apa-apa yang dipasang
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Senarai pemapar perisian yang disemak SDM tidak ditandatangani oleh kunci SDM, jadi tiada apa-apa yang dipasang
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	MDM sendiri
+	MDM's own	SDM sendiri
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4302,7 +4302,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	Pemapar perisian Mesa telah dipasang. MDM akan melukis dengannya mulai permulaan seterusnya.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	Pemapar perisian Mesa telah dipasang. SDM akan melukis dengannya mulai permulaan seterusnya.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4729,7 +4729,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	Tiada pelayar yang boleh disambungkan oleh MDM ditemui
+	No browser MDM can connect to was found	Tiada pelayar yang boleh disambungkan oleh SDM ditemui
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4815,7 +4815,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Tiada kad grafik di sini yang mempunyai pemacu yang boleh digunakan oleh MDM, jadi pemapar perisian Windows (WARP) melukis tetingkapnya dan membuat pemproses sibuk. Pemapar perisian Mesa (llvmpipe) melukisnya dengan jauh lebih kurang. Muat turun sekali ({size}, daripada binaan Mesa di GitHub)? MDM melukis dengannya dari permulaan seterusnya.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Tiada kad grafik di sini yang mempunyai pemacu yang boleh digunakan oleh SDM, jadi pemapar perisian Windows (WARP) melukis tetingkapnya dan membuat pemproses sibuk. Pemapar perisian Mesa (llvmpipe) melukisnya dengan jauh lebih kurang. Muat turun sekali ({size}, daripada binaan Mesa di GitHub)? SDM melukis dengannya dari permulaan seterusnya.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4882,7 +4882,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Tiada rantai kunci sistem menjawab, jadi log masuk dan kata laluan disimpan dalam tetapan MDM, yang hanya anda boleh baca.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Tiada rantai kunci sistem menjawab, jadi log masuk dan kata laluan disimpan dalam tetapan SDM, yang hanya anda boleh baca.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5125,7 +5125,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	Mati: tiada apa-apa pada rangkaian boleh mencapai MDM.
+	Off: nothing on the network can reach MDM.	Mati: tiada apa-apa pada rangkaian boleh mencapai SDM.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5205,7 +5205,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Satu kata laluan setiap baris, dicuba mengikut susunan ini pada arkib yang disulitkan sebelum MDM bertanya. Kata laluan yang sesuai akan berpindah ke atas.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Satu kata laluan setiap baris, dicuba mengikut susunan ini pada arkib yang disulitkan sebelum SDM bertanya. Kata laluan yang sesuai akan berpindah ke atas.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	Muat turun sekali
@@ -5236,7 +5236,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Hanya peranti berpasangan melihat atau mengubah apa-apa. Kali pertama, pelayar telefon memberi amaran tentang sijil MDM sendiri: cap jarinya adalah yang di atas.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Hanya peranti berpasangan melihat atau mengubah apa-apa. Kali pertama, pelayar telefon memberi amaran tentang sijil SDM sendiri: cap jarinya adalah yang di atas.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5672,7 +5672,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Program yang dibuat untuk aria2 (AriaNg, tambahan pelayar yang menghantar muat turun ke aria2, skrip) boleh menghantar muat turun ke MDM. Berikan mereka alamat dan rahsia di bawah.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Program yang dibuat untuk aria2 (AriaNg, tambahan pelayar yang menghantar muat turun ke aria2, skrip) boleh menghantar muat turun ke SDM. Berikan mereka alamat dan rahsia di bawah.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5965,7 +5965,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	Mulakan semula MDM
+	Restart MDM	Mulakan semula SDM
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	Pulihkan kategori terbina dalam
@@ -6245,7 +6245,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Hantar muat turun ke telefon atau komputer lain dengan MDM pada rangkaian ini. Padanya, hidupkan Jauh dan klik Pasangkan peranti, kemudian taip kodnya di sini.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Hantar muat turun ke telefon atau komputer lain dengan SDM pada rangkaian ini. Padanya, hidupkan Jauh dan klik Pasangkan peranti, kemudian taip kodnya di sini.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6527,11 +6527,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Log masuk ke {site} dalam penyemak imbas MDM, kemudian kembali dan ketik Log masuk, cuba lagi. MDM hanya mengambil kuki tapak itu, bukan kata laluan anda.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Log masuk ke {site} dalam penyemak imbas SDM, kemudian kembali dan ketik Log masuk, cuba lagi. SDM hanya mengambil kuki tapak itu, bukan kata laluan anda.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	Log masuk dengan penyemak imbas MDM
+	Sign in with MDM's browser	Log masuk dengan penyemak imbas SDM
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6575,19 +6575,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	Sejak {date}: MDM mencubanya lagi selepas pemacu dikemas kini
+	Since {date}: MDM tries it again after a driver update	Sejak {date}: SDM mencubanya lagi selepas pemacu dikemas kini
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	Sejak {date}: MDM mencubanya lagi apabila dimulakan seterusnya
+	Since {date}: MDM tries it again at its next start	Sejak {date}: SDM mencubanya lagi apabila dimulakan seterusnya
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	Sejak {date}: MDM mencubanya lagi pada {retry}
+	Since {date}: MDM tries it again on {retry}	Sejak {date}: SDM mencubanya lagi pada {retry}
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	Sejak {date}: MDM mencubanya lagi pada {retry}, atau selepas pemacu dikemas kini
+	Since {date}: MDM tries it again on {retry}, or after a driver update	Sejak {date}: SDM mencubanya lagi pada {retry}, atau selepas pemacu dikemas kini
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6644,7 +6644,7 @@
 	Sites Logins	Log Masuk Tapak
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Tapak menghantar kualiti terbaik mereka sebagai video dan audio berasingan, dan ffmpeg menyertai mereka. Pada sistem ini MDM menggunakan milik anda: pasang ffmpeg dengan pengurus pakej anda.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Tapak menghantar kualiti terbaik mereka sebagai video dan audio berasingan, dan ffmpeg menyertai mereka. Pada sistem ini SDM menggunakan milik anda: pasang ffmpeg dengan pengurus pakej anda.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	Tapak menghantar kualiti terbaik mereka sebagai video dan audio berasingan. ffmpeg menyatukannya menjadi satu fail yang boleh dimainkan di mana-mana sahaja.
@@ -7065,7 +7065,7 @@
 	Sunday	Ahad
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	Sokong MDM di GitHub Sponsors
+	Support MDM on GitHub Sponsors	Sokong SDM di GitHub Sponsors
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7239,7 +7239,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Kualiti terbaik, MP3, Opus dan FLAC memerlukan ffmpeg, yang tiada dalam MDM untuk Windows 32-bit: pilih sendiri melalui Pembantu...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Kualiti terbaik, MP3, Opus dan FLAC memerlukan ffmpeg, yang tiada dalam SDM untuk Windows 32-bit: pilih sendiri melalui Pembantu...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7378,7 +7378,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	Senarai muat turun tidak dapat disimpan: {error}. Perubahan disimpan semasa MDM berjalan.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	Senarai muat turun tidak dapat disimpan: {error}. Perubahan disimpan semasa SDM berjalan.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	Pengurus muat turun yang anda sudah tahu, dibina semula untuk menjadi lebih pantas. Percuma dan sumber terbuka di bawah GNU GPL, versi 3 atau lebih baru. Video ditemui oleh yt-dlp; torrent berjalan pada librqbit.
@@ -7388,14 +7388,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg yang dimuat turun bukan binaan yang dinamakan dalam senarai binaan yang disemak MDM, jadi ia tidak dipasang
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg yang dimuat turun bukan binaan yang dinamakan dalam senarai binaan yang disemak SDM, jadi ia tidak dipasang
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	program yang dimuat turun tidak sepadan dengan jumlah semak yang ditandatangani
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	pemapar perisian yang dimuat turun bukan binaan yang dinamakan dalam senarai binaan yang disemak MDM, jadi ia tidak dipasang
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	pemapar perisian yang dimuat turun bukan binaan yang dinamakan dalam senarai binaan yang disemak SDM, jadi ia tidak dipasang
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7647,7 +7647,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	Laman web menghantar halaman dan bukannya fail (halaman menunggu, captcha atau log masuk): buka pautan dalam pelayar anda, selesaikan proses itu di sana, dan muat turun akan diteruskan dalam MDM
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	Laman web menghantar halaman dan bukannya fail (halaman menunggu, captcha atau log masuk): buka pautan dalam pelayar anda, selesaikan proses itu di sana, dan muat turun akan diteruskan dalam SDM
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7682,27 +7682,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	Sijil laman tidak dipercayai, oleh yt-dlp mahupun oleh komputer ini: penapis web antivirus atau proksi yang membaca HTTPS mungkin menghalang. Matikan pengimbasan HTTPSnya, atau tambah sijilnya pada komputer, kemudian cari halaman itu semula.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	sijil keselamatan tapak tamat tempoh pada {date}, jadi MDM tidak dapat memastikan ia adalah tapak sebenar (pelayar anda juga memberi amaran tentangnya)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	sijil keselamatan tapak tamat tempoh pada {date}, jadi SDM tidak dapat memastikan ia adalah tapak sebenar (pelayar anda juga memberi amaran tentangnya)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	Sijil keselamatan tapak telah tamat tempoh, jadi MDM tidak dapat memastikan bahawa tapak itu sebenar (pelayar anda juga memberi amaran mengenainya)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	Sijil keselamatan tapak telah tamat tempoh, jadi SDM tidak dapat memastikan bahawa tapak itu sebenar (pelayar anda juga memberi amaran mengenainya)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	Sijil keselamatan tapak adalah untuk nama tapak lain, jadi MDM tidak dapat memastikan bahawa tapak itu sebenar (pelayar anda juga memberi amaran mengenainya)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	Sijil keselamatan tapak adalah untuk nama tapak lain, jadi SDM tidak dapat memastikan bahawa tapak itu sebenar (pelayar anda juga memberi amaran mengenainya)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	sijil keselamatan tapak adalah ditandatangani sendiri, jadi MDM tidak dapat memastikan ia adalah tapak sebenar (pelayar anda juga memberi amaran tentangnya)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	sijil keselamatan tapak adalah ditandatangani sendiri, jadi SDM tidak dapat memastikan ia adalah tapak sebenar (pelayar anda juga memberi amaran tentangnya)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	sijil keselamatan tapak tidak dibuat untuk tapak web, jadi MDM tidak dapat memastikan ia adalah tapak sebenar
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	sijil keselamatan tapak tidak dibuat untuk tapak web, jadi SDM tidak dapat memastikan ia adalah tapak sebenar
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	Sijil keselamatan tapak tidak dipercayai (ditandatangani sendiri atau oleh pengeluar yang tidak diketahui), jadi MDM tidak dapat memastikan bahawa tapak itu sebenar (pelayar anda juga memberi amaran mengenainya)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	Sijil keselamatan tapak tidak dipercayai (ditandatangani sendiri atau oleh pengeluar yang tidak diketahui), jadi SDM tidak dapat memastikan bahawa tapak itu sebenar (pelayar anda juga memberi amaran mengenainya)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7710,11 +7710,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	Sijil keselamatan tapak telah ditolak, jadi MDM tidak dapat memastikan bahawa tapak itu sebenar
+	the site's security certificate was refused, so MDM can't be sure it's the real site	Sijil keselamatan tapak telah ditolak, jadi SDM tidak dapat memastikan bahawa tapak itu sebenar
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	Sijil keselamatan tapak telah dibatalkan oleh pengeluarnya, jadi MDM tidak akan mempercayainya
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	Sijil keselamatan tapak telah dibatalkan oleh pengeluarnya, jadi SDM tidak akan mempercayainya
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7722,7 +7722,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Rantai kunci sistem dikunci dan MDM tidak membukanya, jadi log masuk dan kata laluan disimpan dalam tetapan MDM, yang hanya anda boleh baca.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Rantai kunci sistem dikunci dan SDM tidak membukanya, jadi log masuk dan kata laluan disimpan dalam tetapan SDM, yang hanya anda boleh baca.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7904,7 +7904,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	fail ini dibungkus dengan cara yang MDM tidak boleh nyahbungkus daripada pelayan ({method}): muat turun keseluruhan arkib
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	fail ini dibungkus dengan cara yang SDM tidak boleh nyahbungkus daripada pelayan ({method}): muat turun keseluruhan arkib
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7946,7 +7946,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	ini bukan arkib ZIP yang MDM boleh lihat di dalamnya pada pelayan: muat turun keseluruhan fail
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	ini bukan arkib ZIP yang SDM boleh lihat di dalamnya pada pelayan: muat turun keseluruhan fail
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -8008,7 +8008,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Laman web ini hanya membenarkan penonton yang log masuk menonton video ini. Log masuk ke laman web ini dengan penyemak imbas MDM, kemudian cuba lagi.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Laman web ini hanya membenarkan penonton yang log masuk menonton video ini. Log masuk ke laman web ini dengan penyemak imbas SDM, kemudian cuba lagi.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8093,7 +8093,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	Melalui {service}: perkhidmatan memuat turun torrent, kemudian MDM memuat turun failnya
+	Through {service}: the service downloads the torrent, then MDM its files	Melalui {service}: perkhidmatan memuat turun torrent, kemudian SDM memuat turun failnya
 #. text in the Scheduler window
 #, machine
 	Thursday	Khamis
@@ -8382,7 +8382,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	Taip kod ini di {page} dan benarkan MDM; menunggu anda (kod tamat tempoh dalam {time}).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	Taip kod ini di {page} dan benarkan SDM; menunggu anda (kod tamat tempoh dalam {time}).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8447,7 +8447,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	Sehingga MDM dimulakan semula
+	Until MDM restarts	Sehingga SDM dimulakan semula
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8573,13 +8573,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	Gunakan salinan MDM sendiri
+	Use MDM's own copy	Gunakan salinan SDM sendiri
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	Gunakan salinan MDM sendiri bagi {name}
+	Use MDM's own copy of {name}	Gunakan salinan SDM sendiri bagi {name}
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8946,7 +8946,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Pengurus Kelayakan Windows tidak menjawab, jadi log masuk dan kata laluan disimpan dalam tetapan MDM, disulitkan untuk akaun Windows anda.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Pengurus Kelayakan Windows tidak menjawab, jadi log masuk dan kata laluan disimpan dalam tetapan SDM, disulitkan untuk akaun Windows anda.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8981,7 +8981,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	Kod salah. Tunjukkan kod baharu dalam MDM dan cuba lagi.
+	Wrong code. Show a new code in MDM and try again.	Kod salah. Tunjukkan kod baharu dalam SDM dan cuba lagi.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9043,7 +9043,7 @@
 	Your browser	Pelayar anda
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	MDM tidak mengenali pelayar lalai anda: User-Agent Chrome versi semasa
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	SDM tidak mengenali pelayar lalai anda: User-Agent Chrome versi semasa
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9060,7 +9060,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	Program anda sendiri ({version}) terlalu lama: MDM memerlukan {oldest} atau yang lebih baharu
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	Program anda sendiri ({version}) terlalu lama: SDM memerlukan {oldest} atau yang lebih baharu
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9084,7 +9084,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp juga membaca fail konfigurasinya sendiri (pada Windows %APPDATA%\\yt-dlp\\config.txt, pada Linux dan macOS ~/.config/yt-dlp/config). Kebanyakan pilihan MDM, seperti folder, nama dan kualiti, tetap digunakan, tetapi pilihan di sana yang melangkau atau menapis video turut terpakai.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp juga membaca fail konfigurasinya sendiri (pada Windows %APPDATA%\\yt-dlp\\config.txt, pada Linux dan macOS ~/.config/yt-dlp/config). Kebanyakan pilihan SDM, seperti folder, nama dan kualiti, tetap digunakan, tetapi pilihan di sana yang melangkau atau menapis video turut terpakai.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9203,7 +9203,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} digandingkan. Ia boleh mengawal MDM sekarang.
+	{device} is paired. It can control MDM now.	{device} digandingkan. Ia boleh mengawal SDM sekarang.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9262,7 +9262,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} dikeluarkan daripada baris gilir ini. Fail ini kekal dalam Muat Turun, tempat anda boleh memulakannya sendiri.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} telah dialihkan ke tempat lain dengan menyeretnya keluar dari MDM, dan MDM tidak dapat mengetahui lokasinya. Cari fail itu di tempat anda melepaskannya.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} telah dialihkan ke tempat lain dengan menyeretnya keluar dari SDM, dan SDM tidak dapat mengetahui lokasinya. Cari fail itu di tempat anda melepaskannya.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9274,7 +9274,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: fail ini kekal pada cakera kerana MDM tidak menciptanya atau muat turun lain menggunakannya:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: fail ini kekal pada cakera kerana SDM tidak menciptanya atau muat turun lain menggunakannya:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9393,7 +9393,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} ialah arkib 7z atau RAR. MDM mengekstraknya dengan 7-Zip, yang tidak dipasang.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} ialah arkib 7z atau RAR. SDM mengekstraknya dengan 7-Zip, yang tidak dipasang.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9443,7 +9443,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} terlalu lama: MDM memerlukan {oldest} atau yang lebih baharu
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} terlalu lama: SDM memerlukan {oldest} atau yang lebih baharu
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9535,7 +9535,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, salinan MDM yang lebih lama: Node.js akan menggantikannya pada kemas kini seterusnya
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, salinan SDM yang lebih lama: Node.js akan menggantikannya pada kemas kini seterusnya
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9551,7 +9551,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} meminta untuk memperlahankan; MDM akan cuba lagi dalam seminit
+	{service} asks to slow down; MDM will try again in a minute	{service} meminta untuk memperlahankan; SDM akan cuba lagi dalam seminit
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9561,7 +9561,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} tidak dapat mendapatkan torrent ini: tiada siapa yang berkongsinya, atau pautannya tidak dapat dibaca
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} tidak dapat mencapai hos fail ini sekarang; MDM akan cuba lagi nanti
+	{service} can't reach this file host right now; MDM will try again later	{service} tidak dapat mencapai hos fail ini sekarang; SDM akan cuba lagi nanti
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9600,7 +9600,7 @@
 	{service}: this needs a premium account	{service}: ini memerlukan akaun premium
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: terlalu banyak muat turun serentak melalui akaun anda; MDM akan cuba lagi
+	{service}: too many downloads at once through your account; MDM will try again	{service}: terlalu banyak muat turun serentak melalui akaun anda; SDM akan cuba lagi
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9768,7 +9768,7 @@ extension	Add it from the Chrome Web Store	Tambahkannya daripada Chrome Web Stor
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	Ditambah ke MDM
+extension	Added to MDM	Ditambah ke SDM
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 extension	Added to the queue	Ditambah pada baris gilir
@@ -10014,7 +10014,7 @@ extension	Forget	Lupakan
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	Dapatkan MDM
+extension	Get MDM	Dapatkan SDM
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10138,7 +10138,7 @@ extension	Looking up took too long	Pencarian mengambil masa terlalu lama
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM tidak menjawab
+extension	MDM didn't answer	SDM tidak menjawab
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10408,7 +10408,7 @@ extension	Send to Link grabber	Hantar ke Pengambil Pautan
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	Menghantar ke MDM...
+extension	Sending to MDM...	Menghantar ke SDM...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10489,7 +10489,7 @@ extension	Subtitles	Sari kata
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	Sokong MDM
+extension	Support MDM	Sokong SDM
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -10940,7 +10940,7 @@ menu	Adwaita	Adwaita
 menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
-menu	Applies the next time MDM starts	Digunakan pada kali berikutnya MDM dimulakan
+menu	Applies the next time MDM starts	Digunakan pada kali berikutnya SDM dimulakan
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 menu	Aqua	Aqua
@@ -11166,7 +11166,7 @@ menu	OpenGL didn't start here	OpenGL tidak dapat dimulakan di sini
 menu	OpenGL froze inside the graphics driver here	OpenGL terhenti dalam pemacu grafik di sini
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
-menu	OpenGL here is too old to draw MDM	OpenGL di sini terlalu usang untuk melukis MDM
+menu	OpenGL here is too old to draw MDM	OpenGL di sini terlalu usang untuk melukis SDM
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 menu	OpenGL's first frame didn't show within 10 seconds	Bingkai pertama OpenGL tidak muncul dalam 10 saat
@@ -11254,7 +11254,7 @@ menu	Software (llvmpipe) draws from the next start	Pemapar perisian (llvmpipe) m
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	Perisian (llvmpipe): tiada kad grafik di sini yang mempunyai pemacu untuk MDM
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	Perisian (llvmpipe): tiada kad grafik di sini yang mempunyai pemacu untuk SDM
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 menu	Speed &Limiter	Pengehad &Kelajuan
@@ -11270,7 +11270,7 @@ menu	Stop	Hentikan
 menu	Stop Download	Hentikan muat turun
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
-menu	Support &MDM	Sokong &MDM
+menu	Support &MDM	Sokong &SDM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

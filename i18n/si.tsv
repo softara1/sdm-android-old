@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	"බාගැනීම සම්පූර්ණයි" සහ MDM විසින්ම විවෘත කරන අනෙකුත් කවුළු, සම්පූර්ණ තිරයේ ක්‍රීඩාවක්, යෙදුමක් හෝ වීඩියෝවක්, ඉදිරිපත් කිරීමක් හෝ අගුළු දැමූ තිරය ක්‍රියාත්මක වන විට බලා සිටින අතර, ඔබ නැවත පැමිණි විට පෙන්වයි. ඔබ විසින්ම විවෘත කරන කවුළු සහ ඔබේ බ්‍රවුසරයෙන් ලැබෙන සබැඳුම් සෑම විටම පෙන්වයි
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	"බාගැනීම සම්පූර්ණයි" සහ SDM විසින්ම විවෘත කරන අනෙකුත් කවුළු, සම්පූර්ණ තිරයේ ක්‍රීඩාවක්, යෙදුමක් හෝ වීඩියෝවක්, ඉදිරිපත් කිරීමක් හෝ අගුළු දැමූ තිරය ක්‍රියාත්මක වන විට බලා සිටින අතර, ඔබ නැවත පැමිණි විට පෙන්වයි. ඔබ විසින්ම විවෘත කරන කවුළු සහ ඔබේ බ්‍රවුසරයෙන් ලැබෙන සබැඳුම් සෑම විටම පෙන්වයි
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -413,7 +413,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	debrid සේවාවක් ඔබගේම ගෙවන ලද ගිණුම සමඟ ගොනු සත්කාරක සබැඳුමක් බාගත කර MDM වෙත සෘජු සබැඳුමක් ලබා දෙයි. ඔබගේම ගිණුම පමණක් භාවිත කරන්න: ගිණුමක් හෝ එහි සබැඳුම් බෙදා ගැනීම සේවාවේ කොන්දේසි උල්ලංඝනය කරන අතර එය අත්හිටුවීමට හේතු විය හැක. බ්‍රවුසරය දැනටමත් ආරම්භ කර ඇති බාගැනීම් එලෙසම පවතී.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	debrid සේවාවක් ඔබගේම ගෙවන ලද ගිණුම සමඟ ගොනු සත්කාරක සබැඳුමක් බාගත කර SDM වෙත සෘජු සබැඳුමක් ලබා දෙයි. ඔබගේම ගිණුම පමණක් භාවිත කරන්න: ගිණුමක් හෝ එහි සබැඳුම් බෙදා ගැනීම සේවාවේ කොන්දේසි උල්ලංඝනය කරන අතර එය අත්හිටුවීමට හේතු විය හැක. බ්‍රවුසරය දැනටමත් ආරම්භ කර ඇති බාගැනීම් එලෙසම පවතී.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -447,7 +447,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	MDM වසා දැමීමෙන් ගෙන යාම අතරමඟ නතර විය: බාගැනීම {folder} හි ඇත
+	A move was cut short when MDM closed: the download is in {folder}	SDM වසා දැමීමෙන් ගෙන යාම අතරමඟ නතර විය: බාගැනීම {folder} හි ඇත
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -730,7 +730,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	MDM වෙත එක් කරන්න
+	Add to MDM	SDM වෙත එක් කරන්න
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -780,7 +780,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	එක් කරන ලදී. MDM මඟින් torrent කියවමින් පවතී: එය සුළු මොහොතකින් ලැයිස්තුවට එක්වනු ඇත.
+	Added. MDM is reading the torrent: it joins the list in a moment.	එක් කරන ලදී. SDM මඟින් torrent කියවමින් පවතී: එය සුළු මොහොතකින් ලැයිස්තුවට එක්වනු ඇත.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -875,7 +875,7 @@
 	All the uploader's	උඩුගත කරන්නාගේ සියල්ල
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	තුනම විවෘත මූලාශ්‍ර වේ. MDM ඒවා තමන්ගේම බාගැනීම් මෙවලමෙන් නිල නිකුතු වලින් ලබාගෙන, ක්‍රියාත්මක කිරීමට පෙර එක් එක් ගොනුවේ අත්සන පරීක්ෂා කරයි. දළ වශයෙන් 140 MB, එක් වරක්.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	තුනම විවෘත මූලාශ්‍ර වේ. SDM ඒවා තමන්ගේම බාගැනීම් මෙවලමෙන් නිල නිකුතු වලින් ලබාගෙන, ක්‍රියාත්මක කිරීමට පෙර එක් එක් ගොනුවේ අත්සන පරීක්ෂා කරයි. දළ වශයෙන් 140 MB, එක් වරක්.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1266,7 +1266,7 @@
 	Bosnia and Herzegovina	බොස්නියාව සහ හර්සගොවීනාව
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	මේ දෙකම විවෘත මූලාශ්‍ර වේ. MDM ඒවායේ නිල නිකුතු වලින් තම බාගැනීම් මෙවලම මඟින් ලබා ගන්නා අතර ධාවනය කිරීමට පෙර එක් එක් ගොනුවේ අත්සන පරීක්ෂා කරයි. එක් වරක් පමණක්, 100 MB පමණ.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	මේ දෙකම විවෘත මූලාශ්‍ර වේ. SDM ඒවායේ නිල නිකුතු වලින් තම බාගැනීම් මෙවලම මඟින් ලබා ගන්නා අතර ධාවනය කිරීමට පෙර එක් එක් ගොනුවේ අත්සන පරීක්ෂා කරයි. එක් වරක් පමණක්, 100 MB පමණ.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1488,15 +1488,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	සලකුණු කළ විට, MDM අයිකනය ක්ලික් කිරීමෙන් විරාම සහ අවලංගු කිරීම් සමඟ බාගැනීම් පෙන්වයි, සහ දෙවරක් ක්ලික් කිරීමෙන් කවුළුව විවෘත වේ; සලකුණු නොකළ විට, ක්ලික් කිරීමෙන් කවුළුව පෙන්වයි හෝ සඟවයි
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	සලකුණු කළ විට, SDM අයිකනය ක්ලික් කිරීමෙන් විරාම සහ අවලංගු කිරීම් සමඟ බාගැනීම් පෙන්වයි, සහ දෙවරක් ක්ලික් කිරීමෙන් කවුළුව විවෘත වේ; සලකුණු නොකළ විට, ක්ලික් කිරීමෙන් කවුළුව පෙන්වයි හෝ සඟවයි
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	සලකුණු කළ විට, කවුළුව වැසීමෙන් MDM දිගටම ධාවනය වේ: පවතින විට එය දැනුම්දීම් ප්‍රදේශයේ සැඟවෙයි, නැතහොත් කාර්ය තීරුවට අවම කෙරේ, සහ බාගැනීම් අඛණ්ඩව සිදුවේ; ලකුණු නොකළ විට, වැසීමෙන් MDM වෙතින් ඉවත් වේ
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	සලකුණු කළ විට, කවුළුව වැසීමෙන් SDM දිගටම ධාවනය වේ: පවතින විට එය දැනුම්දීම් ප්‍රදේශයේ සැඟවෙයි, නැතහොත් කාර්ය තීරුවට අවම කෙරේ, සහ බාගැනීම් අඛණ්ඩව සිදුවේ; ලකුණු නොකළ විට, වැසීමෙන් SDM වෙතින් ඉවත් වේ
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	සලකුණු කළ විට, බ්‍රවුසරයක පුද්ගලික කවුළුවකින් බාගැනීම් ලැයිස්තුවේ සුරැකෙන අතර MDM නැවත ආරම්භ කරන විටත් පවතී; සලකුණු නොකළ විට, ඒවා මතකයේ පමණක් තබා ගන්නා අතර MDM වසන විට නැති වී යයි. ඒවායේ කුකීස් කිසිවිටෙක සුරැකෙන්නේ නැත
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	සලකුණු කළ විට, බ්‍රවුසරයක පුද්ගලික කවුළුවකින් බාගැනීම් ලැයිස්තුවේ සුරැකෙන අතර SDM නැවත ආරම්භ කරන විටත් පවතී; සලකුණු නොකළ විට, ඒවා මතකයේ පමණක් තබා ගන්නා අතර SDM වසන විට නැති වී යයි. ඒවායේ කුකීස් කිසිවිටෙක සුරැකෙන්නේ නැත
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1887,7 +1887,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	යාවත්කාලීන පරීක්ෂා කිරීමට නොහැකි විය: MDM පසුව නැවත උත්සාහ කරයි
+	Couldn't check for updates: MDM tries again later	යාවත්කාලීන පරීක්ෂා කිරීමට නොහැකි විය: SDM පසුව නැවත උත්සාහ කරයි
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1934,13 +1934,13 @@
 	Customize "Download progress" dialog	"බාගැනීමේ ප්‍රගතිය" සංවාද කොටුව අභිරුචිකරණය කරන්න
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	MDM සමඟ බාගැනීම වැළැක්වීමට හෝ බල කිරීමට යතුරු අභිරුචිකරණය කරන්න
+	Customize keys to prevent or force downloading with MDM	SDM සමඟ බාගැනීම වැළැක්වීමට හෝ බල කිරීමට යතුරු අභිරුචිකරණය කරන්න
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	බ්‍රවුසරවල MDM බාගැනීම් පැනල අභිරුචිකරණය කරන්න
+	Customize MDM Download panels in browsers	බ්‍රවුසරවල SDM බාගැනීම් පැනල අභිරුචිකරණය කරන්න
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	බ්‍රවුසරවල සන්දර්භ මෙනුවේ MDM මෙනු අයිතම අභිරුචිකරණය කරන්න
+	Customize MDM menu items in context menu of browsers	බ්‍රවුසරවල සන්දර්භ මෙනුවේ SDM මෙනු අයිතම අභිරුචිකරණය කරන්න
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2085,7 +2085,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	මෙම MDM මඟින් යවන උපාංග:
+	Devices this MDM sends to:	මෙම SDM මඟින් යවන උපාංග:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2214,7 +2214,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	MDM නැවත ආරම්භ වන තුරු බාගැනීම සම්පූර්ණයි යන්න නිද්‍රා කර ඇත
+	Download complete is snoozed until MDM restarts	SDM නැවත ආරම්භ වන තුරු බාගැනීම සම්පූර්ණයි යන්න නිද්‍රා කර ඇත
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2378,11 +2378,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	MDM හිම පිටපත බාගත කරමින්...
+	Downloading MDM's own copy...	SDM හිම පිටපත බාගත කරමින්...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	MDM හිම පිටපත බාගනිමින්... {percent}%
+	Downloading MDM's own copy... {percent}%	SDM හිම පිටපත බාගනිමින්... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2434,7 +2434,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	බ්‍රවුසරයක පුද්ගලික කවුළුවකින් බාගැනීම් MDM හි ලැයිස්තුවේ වෙනත් ඕනෑම එකක් මෙන් පවතී, MDM නැවත ආරම්භ කිරීමෙන් පසුවද; ඒවායේ කුකීස් කිසිවිටෙක සුරැකෙන්නේ නැත. ඒවා මතකයේ පමණක් තබා ගැනීමට, {options} → {general} → {checkbox} සලකුණු නොකරන්න.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	බ්‍රවුසරයක පුද්ගලික කවුළුවකින් බාගැනීම් SDM හි ලැයිස්තුවේ වෙනත් ඕනෑම එකක් මෙන් පවතී, SDM නැවත ආරම්භ කිරීමෙන් පසුවද; ඒවායේ කුකීස් කිසිවිටෙක සුරැකෙන්නේ නැත. ඒවා මතකයේ පමණක් තබා ගැනීමට, {options} → {general} → {checkbox} සලකුණු නොකරන්න.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2469,14 +2469,14 @@
 	Drag the file into a folder or an app	ගොනුව ෆෝල්ඩරයකට හෝ යෙදුමකට අදින්න
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	බාගැනීම සම්පූර්ණයි වෙතින් ඇදගෙන MDM හට හඳුනාගත නොහැකි ස්ථානයකට ගෙන යන ලදී
+	Dragged out of Download complete and moved to a place MDM couldn't learn	බාගැනීම සම්පූර්ණයි වෙතින් ඇදගෙන SDM හට හඳුනාගත නොහැකි ස්ථානයකට ගෙන යන ලදී
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	බාගැනීම සම්පූර්ණයි වෙතින් ඇදගෙන {folder} වෙත ගෙන යන ලදී
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	ලැයිස්තුවෙන් ඇදගෙන MDM හට හඳුනාගත නොහැකි ස්ථානයකට ගෙන යන ලදී
+	Dragged out of the list and moved to a place MDM couldn't learn	ලැයිස්තුවෙන් ඇදගෙන SDM හට හඳුනාගත නොහැකි ස්ථානයකට ගෙන යන ලදී
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2559,7 +2559,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	MDM අවසන් කර නැවත ආරම්භ කරන්න
+	End and restart MDM	SDM අවසන් කර නැවත ආරම්භ කරන්න
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	magnet සබැඳුමක් ඇතුළත් කරන්න හෝ .torrent ගොනුවක් තෝරන්න
@@ -3060,7 +3060,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	පුද්ගලික කවුළුවකින්: මතකයේ පමණක්, MDM වසා දැමූ විට ලැයිස්තුවෙන් ඉවත් වේ
+	From a private window: in memory only, gone from the list when MDM closes	පුද්ගලික කවුළුවකින්: මතකයේ පමණක්, SDM වසා දැමූ විට ලැයිස්තුවෙන් ඉවත් වේ
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3119,7 +3119,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	ගැලරි සඳහා gallery-dl අවශ්‍ය වන අතර, එය MDM හට තවම දුරකථනයක ස්ථාපනය කළ නොහැක. ඒ වෙනුවට පින්තූර ගොනු ලෙස එක් කරන්න (සබැඳුම එක් කරන්න).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	ගැලරි සඳහා gallery-dl අවශ්‍ය වන අතර, එය SDM හට තවම දුරකථනයක ස්ථාපනය කළ නොහැක. ඒ වෙනුවට පින්තූර ගොනු ලෙස එක් කරන්න (සබැඳුම එක් කරන්න).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3498,7 +3498,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram මෙම වීඩියෝව ලබා දුන්නේ නැත: එයට ඔබ පුරනය වී සිටීමට අවශ්‍ය විය හැක, නැතහොත් එය ටික වේලාවකට ඉල්ලීම් සීමා කරයි. MDM හි බ්‍රවුසරය සමඟ පුරනය වන්න, නැතහොත් පසුව නැවත සොයන්න.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram මෙම වීඩියෝව ලබා දුන්නේ නැත: එයට ඔබ පුරනය වී සිටීමට අවශ්‍ය විය හැක, නැතහොත් එය ටික වේලාවකට ඉල්ලීම් සීමා කරයි. SDM හි බ්‍රවුසරය සමඟ පුරනය වන්න, නැතහොත් පසුව නැවත සොයන්න.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3594,7 +3594,7 @@
 	It could not start: {error}	එය ආරම්භ කිරීමට නොහැකි විය: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	එය පිළිතුරු නොදේ. MDM එකම ජාලයේ එහි ක්‍රියාත්මක වන බව පරීක්ෂා කරන්න.
+	it does not answer. Check that MDM runs there, on the same network.	එය පිළිතුරු නොදේ. SDM එකම ජාලයේ එහි ක්‍රියාත්මක වන බව පරීක්ෂා කරන්න.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3610,7 +3610,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	එය MDM මඟින් උපුටා ගන්නා සංරක්ෂිතයක් නොවේ
+	it is not an archive MDM extracts	එය SDM මඟින් උපුටා ගන්නා සංරක්ෂිතයක් නොවේ
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3650,7 +3650,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	img001.jpg, img002.jpg, ආදී අනුක්‍රමික ගොනු නාම සමූහයක් MDM බාගැනීම් පෝලිමට\nimg100.jpg දක්වා එක් කළ හැක. ගොනු නාම රටාව සඳහා තරු ලකුණ (*) භාවිත කරන්න.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	img001.jpg, img002.jpg, ආදී අනුක්‍රමික ගොනු නාම සමූහයක් SDM බාගැනීම් පෝලිමට\nimg100.jpg දක්වා එක් කළ හැක. ගොනු නාම රටාව සඳහා තරු ලකුණ (*) භාවිත කරන්න.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3754,7 +3754,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	MDM හි සහායකයන් ස්වයංක්‍රීයව යාවත්කාලීනව තබා ගන්න
+	Keep MDM's helpers up to date automatically	SDM හි සහායකයන් ස්වයංක්‍රීයව යාවත්කාලීනව තබා ගන්න
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3859,7 +3859,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	ප්‍රාදේශීය ජාලයේ ඇති දුරකථන සහ පරිගණක වලට MDM පාලනය කිරීමට ඉඩ දෙන්න
+	Let phones and computers on the local network control MDM	ප්‍රාදේශීය ජාලයේ ඇති දුරකථන සහ පරිගණක වලට SDM පාලනය කිරීමට ඉඩ දෙන්න
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4128,7 +4128,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	බොහෝ සම වයසේ මිතුරන් uTP පමණක් ගනී. එය නොමැතිව, MDM හට ඔවුන් වෙත ළඟා විය නොහැක.
+	Many peers take only uTP. Without it, MDM can't reach them.	බොහෝ සම වයසේ මිතුරන් uTP පමණක් ගනී. එය නොමැතිව, SDM හට ඔවුන් වෙත ළඟා විය නොහැක.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4190,102 +4190,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM වෙත දැන් ජාලය ඔස්සේ ළඟා විය නොහැක: විකල්ප → දුරස්ථ මඟින් හේතුව දක්වයි.
+	MDM can't be reached on the network now: Options → Remote says why.	SDM වෙත දැන් ජාලය ඔස්සේ ළඟා විය නොහැක: විකල්ප → දුරස්ථ මඟින් හේතුව දක්වයි.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM හට මෙම ලිපිනය බාගත කළ නොහැක.
+	MDM cannot download this address.	SDM හට මෙම ලිපිනය බාගත කළ නොහැක.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM හට එය එක් කිරීමට නොහැකි විය.
+	MDM could not add it.	SDM හට එය එක් කිරීමට නොහැකි විය.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM හට එය කළ නොහැකි විය.
+	MDM could not do it.	SDM හට එය කළ නොහැකි විය.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM මෙම ගොනු නිර්මාණය කළේ නැත. ටොරන්ට් එක ආරම්භ කිරීමෙන් ඒවායේ ප්‍රමාණය වෙනස් කළ හැකි අතර, කොටස් බෙදා ගන්නා සලකුණු නොකළ ගොනු ඇතුළුව ඒවායේ අන්තර්ගතය ප්‍රතිස්ථාපනය කළ හැකිය. මෙම ටොරන්ට් එක සඳහා ඒවා භාවිත කරන්නද?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM මෙම ගොනු නිර්මාණය කළේ නැත. ටොරන්ට් එක ආරම්භ කිරීමෙන් ඒවායේ ප්‍රමාණය වෙනස් කළ හැකි අතර, කොටස් බෙදා ගන්නා සලකුණු නොකළ ගොනු ඇතුළුව ඒවායේ අන්තර්ගතය ප්‍රතිස්ථාපනය කළ හැකිය. මෙම ටොරන්ට් එක සඳහා ඒවා භාවිත කරන්නද?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM ප්‍රතිචාර නොදක්වයි. එය ක්‍රියාත්මක දැයි සහ එකම ජාලයේ තිබේදැයි පරීක්ෂා කරන්න.
+	MDM does not answer. Check that it is running and on the same network.	SDM ප්‍රතිචාර නොදක්වයි. එය ක්‍රියාත්මක දැයි සහ එකම ජාලයේ තිබේදැයි පරීක්ෂා කරන්න.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM ප්‍රතිචාර නොදක්වයි. නැවත උත්සාහ කරමින්...
+	MDM does not answer. Trying again...	SDM ප්‍රතිචාර නොදක්වයි. නැවත උත්සාහ කරමින්...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM මෙම වැඩසටහන් වල තමන්ගේම පිටපත් බාගත කරයි, ඒවායේ ප්‍රකාශකයන්ගේ අත්සන් වලට එරෙහිව පරීක්ෂා කර, ඒවා යාවත්කාලීනව තබා ගනී.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM මෙම වැඩසටහන් වල තමන්ගේම පිටපත් බාගත කරයි, ඒවායේ ප්‍රකාශකයන්ගේ අත්සන් වලට එරෙහිව පරීක්ෂා කර, ඒවා යාවත්කාලීනව තබා ගනී.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM හට මෙම පද්ධතිය සඳහා පිටපතක් නොමැත: එය ස්ථාපනය කරන්න, නැතහොත් වෙනත් වැඩසටහනක් භාවිත කරන්න
+	MDM has no copy for this system: install it, or use another program	SDM හට මෙම පද්ධතිය සඳහා පිටපතක් නොමැත: එය ස්ථාපනය කරන්න, නැතහොත් වෙනත් වැඩසටහනක් භාවිත කරන්න
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM හට මෙම පද්ධතිය සඳහා පිටපතක් නොමැත: Node.js හෝ Deno ස්ථාපනය කරන්න, නැතහොත් වෙනත් වැඩසටහනක් භාවිත කරන්න
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM හට මෙම පද්ධතිය සඳහා පිටපතක් නොමැත: Node.js හෝ Deno ස්ථාපනය කරන්න, නැතහොත් වෙනත් වැඩසටහනක් භාවිත කරන්න
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM හට දත්ත ෆෝල්ඩරයක් නොමැත
+	MDM has no data folder	SDM හට දත්ත ෆෝල්ඩරයක් නොමැත
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM දැන් කේතයක් නොපෙන්වයි. පළමුව එහි ඇති උපාංගයක් යුගල කරන්න ක්ලික් කරන්න.
+	MDM shows no code now. Click Pair a device there first.	SDM දැන් කේතයක් නොපෙන්වයි. පළමුව එහි ඇති උපාංගයක් යුගල කරන්න ක්ලික් කරන්න.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	MDM හි බ්‍රවුසරය තවමත් {site} වෙත පුරනය වී නැත. එහි පුරනය වන්න, ඉන්පසු පුරනය වී ඇත, නැවත උත්සාහ කරන්න තට්ටු කරන්න.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	SDM හි බ්‍රවුසරය තවමත් {site} වෙත පුරනය වී නැත. එහි පුරනය වන්න, ඉන්පසු පුරනය වී ඇත, නැවත උත්සාහ කරන්න තට්ටු කරන්න.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	MDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව කියවිය නොහැක ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	SDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව කියවිය නොහැක ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	MDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව බාගත කිරීමට නොහැකි විය: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	SDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව බාගත කිරීමට නොහැකි විය: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	MDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුවේ මෙම පරිගණකය සඳහා කිසිවක් නොමැත
+	MDM's list of checked ffmpeg builds has none for this computer	SDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුවේ මෙම පරිගණකය සඳහා කිසිවක් නොමැත
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	MDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව දැනටමත් භාවිතා කළ එකකට වඩා පැරණි බැවින් ffmpeg ස්ථාපනය කර නැත
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	SDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව දැනටමත් භාවිතා කළ එකකට වඩා පැරණි බැවින් ffmpeg ස්ථාපනය කර නැත
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	MDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව MDM හි යතුරෙන් අත්සන් කර නැති බැවින් ffmpeg ස්ථාපනය කර නැත
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	SDM හි පරීක්ෂා කරන ලද ffmpeg බිල්ඩ් ලැයිස්තුව SDM හි යතුරෙන් අත්සන් කර නැති බැවින් ffmpeg ස්ථාපනය කර නැත
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	MDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව කියවිය නොහැක ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	SDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව කියවිය නොහැක ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	MDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව බාගත කිරීමට නොහැකි විය: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	SDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව බාගත කිරීමට නොහැකි විය: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	MDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුවේ මෙම පරිගණකය සඳහා කිසිවක් නොමැත
+	MDM's list of checked software renderers has none for this computer	SDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුවේ මෙම පරිගණකය සඳහා කිසිවක් නොමැත
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	MDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව දැනටමත් භාවිතා කර ඇති එකකට වඩා පැරණි බැවින් කිසිවක් ස්ථාපනය කර නොමැත
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	SDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව දැනටමත් භාවිතා කර ඇති එකකට වඩා පැරණි බැවින් කිසිවක් ස්ථාපනය කර නොමැත
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	MDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව MDM හි යතුරෙන් අත්සන් කර නොමැති බැවින් කිසිවක් ස්ථාපනය කර නොමැත
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	SDM හි පරීක්ෂා කරන ලද මෘදුකාංග විදැහුම්කරණ ලැයිස්තුව SDM හි යතුරෙන් අත්සන් කර නොමැති බැවින් කිසිවක් ස්ථාපනය කර නොමැත
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	MDM හිම
+	MDM's own	SDM හිම
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4319,7 +4319,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	Mesa හි මෘදුකාංග විදැහුම්කරණය ස්ථාපනය කර ඇත. MDM එය එහි ඊළඟ ආරම්භයේ සිට එය සමඟ අඳිනු ඇත.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	Mesa හි මෘදුකාංග විදැහුම්කරණය ස්ථාපනය කර ඇත. SDM එය එහි ඊළඟ ආරම්භයේ සිට එය සමඟ අඳිනු ඇත.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4746,7 +4746,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	MDM හට සම්බන්ධ විය හැකි බ්‍රවුසරයක් හමු නොවීය
+	No browser MDM can connect to was found	SDM හට සම්බන්ධ විය හැකි බ්‍රවුසරයක් හමු නොවීය
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4832,7 +4832,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	මෙහි කිසිදු ග්‍රැෆික් කාඩ්පතකට MDM සමඟ ඇඳීමට හැකි ධාවකයක් නොමැති බැවින්, Windows හි මෘදුකාංග විදැහුම්කරණය (WARP) එහි කවුළු අඳින අතර ප්‍රොසෙසරය කාර්යබහුලව තබයි. Mesa හි මෘදුකාංග විදැහුම්කරණය (llvmpipe) ඒවා බෙහෙවින් අඩු ප්‍රමාණයකින් අඳිනු ඇත. එය එක් වරක් බාගන්නද ({size}, GitHub හි Mesa හි ගොඩනැගීම් වලින්)? MDM එය එහි ඊළඟ ආරම්භයේ සිට එය සමඟ අඳිනු ඇත.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	මෙහි කිසිදු ග්‍රැෆික් කාඩ්පතකට SDM සමඟ ඇඳීමට හැකි ධාවකයක් නොමැති බැවින්, Windows හි මෘදුකාංග විදැහුම්කරණය (WARP) එහි කවුළු අඳින අතර ප්‍රොසෙසරය කාර්යබහුලව තබයි. Mesa හි මෘදුකාංග විදැහුම්කරණය (llvmpipe) ඒවා බෙහෙවින් අඩු ප්‍රමාණයකින් අඳිනු ඇත. එය එක් වරක් බාගන්නද ({size}, GitHub හි Mesa හි ගොඩනැගීම් වලින්)? SDM එය එහි ඊළඟ ආරම්භයේ සිට එය සමඟ අඳිනු ඇත.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4899,7 +4899,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	පද්ධති යතුරු මුද්‍රාව ප්‍රතිචාර නොදැක්වූ බැවින්, පිවිසුම් සහ මුරපද MDM හි සැකසුම් තුළ තබා ඇත, ඒවා කියවිය හැක්කේ ඔබට පමණි.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	පද්ධති යතුරු මුද්‍රාව ප්‍රතිචාර නොදැක්වූ බැවින්, පිවිසුම් සහ මුරපද SDM හි සැකසුම් තුළ තබා ඇත, ඒවා කියවිය හැක්කේ ඔබට පමණි.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5143,7 +5143,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	අක්‍රිය: ජාලයේ කිසිවකට MDM වෙත ළඟා විය නොහැක.
+	Off: nothing on the network can reach MDM.	අක්‍රිය: ජාලයේ කිසිවකට SDM වෙත ළඟා විය නොහැක.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5224,7 +5224,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	එක් පේළියකට එක් මුරපදයක් ඇතුළත් කරන්න. MDM විමසීමට පෙර, සංකේතනය කළ සංරක්ෂිතය සඳහා මේවා මෙම අනුපිළිවෙලට උත්සාහ කරයි. ගැළපෙන මුරපදය ලැයිස්තුවේ ඉහළට යයි.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	එක් පේළියකට එක් මුරපදයක් ඇතුළත් කරන්න. SDM විමසීමට පෙර, සංකේතනය කළ සංරක්ෂිතය සඳහා මේවා මෙම අනුපිළිවෙලට උත්සාහ කරයි. ගැළපෙන මුරපදය ලැයිස්තුවේ ඉහළට යයි.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	එක් වරක් බාගැනීම
@@ -5255,7 +5255,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	කිසියම් දෙයක් බැලීමට හෝ වෙනස් කිරීමට හැක්කේ යුගල කළ උපාංගවලට පමණි. පළමු අවස්ථාවේදී, දුරකථනයේ බ්‍රවුසරය MDM හිම සහතිකය පිළිබඳව අනතුරු අඟවයි: එහි ඇඟිලි සලකුණ ඉහත දැක්වෙන්නේය.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	කිසියම් දෙයක් බැලීමට හෝ වෙනස් කිරීමට හැක්කේ යුගල කළ උපාංගවලට පමණි. පළමු අවස්ථාවේදී, දුරකථනයේ බ්‍රවුසරය SDM හිම සහතිකය පිළිබඳව අනතුරු අඟවයි: එහි ඇඟිලි සලකුණ ඉහත දැක්වෙන්නේය.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5693,7 +5693,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	aria2 සඳහා සාදන ලද වැඩසටහන් (AriaNg, aria2 වෙත බාගැනීම් යවන බ්‍රවුසර ඇඩෝන, ස්ක්‍රිප්ට්) ඒවායේ බාගැනීම් MDM වෙත යැවිය හැකිය. ඒවාට පහත ලිපිනය සහ රහස ලබා දෙන්න.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	aria2 සඳහා සාදන ලද වැඩසටහන් (AriaNg, aria2 වෙත බාගැනීම් යවන බ්‍රවුසර ඇඩෝන, ස්ක්‍රිප්ට්) ඒවායේ බාගැනීම් SDM වෙත යැවිය හැකිය. ඒවාට පහත ලිපිනය සහ රහස ලබා දෙන්න.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5986,7 +5986,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	MDM නැවත ආරම්භ කරන්න
+	Restart MDM	SDM නැවත ආරම්භ කරන්න
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	පෙරනිමි ප්‍රවර්ග යළි පිහිටුවන්න
@@ -6266,7 +6266,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	මෙම ජාලයේ MDM සමඟ දුරකථනයකට හෝ වෙනත් පරිගණකයකට බාගැනීම් යවන්න. එහි, දුරස්ථ පාලනය ක්‍රියාත්මක කර උපාංගයක් යුගල කරන්න ක්ලික් කරන්න, ඉන්පසු එහි කේතය මෙහි ටයිප් කරන්න.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	මෙම ජාලයේ SDM සමඟ දුරකථනයකට හෝ වෙනත් පරිගණකයකට බාගැනීම් යවන්න. එහි, දුරස්ථ පාලනය ක්‍රියාත්මක කර උපාංගයක් යුගල කරන්න ක්ලික් කරන්න, ඉන්පසු එහි කේතය මෙහි ටයිප් කරන්න.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6548,11 +6548,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	MDM හි බ්‍රවුසරයෙන් {site} වෙත පුරනය වී, ආපසු පැමිණ “පුරනය වී ඇත, නැවත උත්සාහ කරන්න” තට්ටු කරන්න. MDM ලබා ගන්නේ එම වෙබ් අඩවියේ කුකීස් පමණයි; ඔබේ මුරපදය කිසිවිටෙක ලබාගන්නේ නැහැ.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	SDM හි බ්‍රවුසරයෙන් {site} වෙත පුරනය වී, ආපසු පැමිණ “පුරනය වී ඇත, නැවත උත්සාහ කරන්න” තට්ටු කරන්න. SDM ලබා ගන්නේ එම වෙබ් අඩවියේ කුකීස් පමණයි; ඔබේ මුරපදය කිසිවිටෙක ලබාගන්නේ නැහැ.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	MDM හි බ්‍රවුසරය සමඟ පුරනය වන්න
+	Sign in with MDM's browser	SDM හි බ්‍රවුසරය සමඟ පුරනය වන්න
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6596,19 +6596,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	{date} සිට: ධාවක යාවත්කාලීන කිරීමෙන් පසු MDM එය නැවත උත්සාහ කරයි
+	Since {date}: MDM tries it again after a driver update	{date} සිට: ධාවක යාවත්කාලීන කිරීමෙන් පසු SDM එය නැවත උත්සාහ කරයි
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	{date} සිට: MDM එහි ඊළඟ ආරම්භයේදී එය නැවත උත්සාහ කරයි
+	Since {date}: MDM tries it again at its next start	{date} සිට: SDM එහි ඊළඟ ආරම්භයේදී එය නැවත උත්සාහ කරයි
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	{date} සිට: MDM එය {retry} දින නැවත උත්සාහ කරයි
+	Since {date}: MDM tries it again on {retry}	{date} සිට: SDM එය {retry} දින නැවත උත්සාහ කරයි
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	{date} සිට: MDM එය {retry} දින හෝ ධාවක යාවත්කාලීන කිරීමෙන් පසු නැවත උත්සාහ කරයි
+	Since {date}: MDM tries it again on {retry}, or after a driver update	{date} සිට: SDM එය {retry} දින හෝ ධාවක යාවත්කාලීන කිරීමෙන් පසු නැවත උත්සාහ කරයි
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6665,7 +6665,7 @@
 	Sites Logins	අඩවි පුරනයවීම්
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	අඩවි ඒවායේ හොඳම ගුණාත්මකභාවය වෙන වෙනම වීඩියෝ සහ ශ්‍රව්‍ය ලෙස එවයි, සහ ffmpeg ඒවා එක් කරයි. මෙම පද්ධතියේදී MDM ඔබ සතු එක භාවිත කරයි: ඔබේ පැකේජ කළමනාකරු සමඟ ffmpeg ස්ථාපනය කරන්න.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	අඩවි ඒවායේ හොඳම ගුණාත්මකභාවය වෙන වෙනම වීඩියෝ සහ ශ්‍රව්‍ය ලෙස එවයි, සහ ffmpeg ඒවා එක් කරයි. මෙම පද්ධතියේදී SDM ඔබ සතු එක භාවිත කරයි: ඔබේ පැකේජ කළමනාකරු සමඟ ffmpeg ස්ථාපනය කරන්න.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	අඩවි ඒවායේ හොඳම ගුණාත්මකභාවය වෙන වෙනම වීඩියෝ සහ ශ්‍රව්‍ය ලෙස එවයි. ffmpeg ඕනෑම තැනක ධාවනය කළ හැකි එක් ගොනුවකට ඒවා එකතු කරයි.
@@ -7082,7 +7082,7 @@
 	Sunday	ඉරිදා
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	GitHub Sponsors ඔස්සේ MDM වෙත සහය වන්න
+	Support MDM on GitHub Sponsors	GitHub Sponsors ඔස්සේ SDM වෙත සහය වන්න
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7256,7 +7256,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	හොඳම ගුණාත්මක භාවයන්, MP3, Opus සහ FLAC සඳහා ffmpeg අවශ්‍ය වේ, එය 32-bit Windows සඳහා MDM සතුව නොමැත: Helpers... සමඟින් ඔබගේම තෝරන්න...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	හොඳම ගුණාත්මක භාවයන්, MP3, Opus සහ FLAC සඳහා ffmpeg අවශ්‍ය වේ, එය 32-bit Windows සඳහා SDM සතුව නොමැත: Helpers... සමඟින් ඔබගේම තෝරන්න...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7395,7 +7395,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	බාගැනීම් ලැයිස්තුව සුරැකීමට නොහැකි විය: {error}. MDM ධාවනය වන අතරතුර වෙනස්කම් තබා ගැනේ.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	බාගැනීම් ලැයිස්තුව සුරැකීමට නොහැකි විය: {error}. SDM ධාවනය වන අතරතුර වෙනස්කම් තබා ගැනේ.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	ඔබ දැනටමත් දන්නා, වේගවත් වන ලෙස නැවත ගොඩනැඟූ බාගැනීම් කළමනාකරු. GNU GPL, අනුවාදය 3 හෝ ඊට පසු යටතේ නිදහස් සහ විවෘත මූලාශ්‍ර වේ. වීඩියෝ yt-dlp මඟින් සොයාගනු ලැබේ; torrent ධාවනය වන්නේ librqbit මත ය.
@@ -7405,14 +7405,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	බාගත කළ ffmpeg යනු MDM හි පරීක්ෂා කරන ලද බිල්ඩ් ලැයිස්තුවේ නම් කර ඇති බිල්ඩ් එක නොවන බැවින් එය ස්ථාපනය කර නැත
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	බාගත කළ ffmpeg යනු SDM හි පරීක්ෂා කරන ලද බිල්ඩ් ලැයිස්තුවේ නම් කර ඇති බිල්ඩ් එක නොවන බැවින් එය ස්ථාපනය කර නැත
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	බාගත කළ වැඩසටහන එහි අත්සන් කළ පිරික්සුම් අගයට නොගැලපේ
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	බාගත කළ මෘදුකාංග විදැහුම්කරණය MDM හි පරීක්ෂා කරන ලද ගොඩනැගීම් ලැයිස්තුවේ නම් කර ඇති ගොඩනැගීම නොවන බැවින් එය ස්ථාපනය කර නොමැත
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	බාගත කළ මෘදුකාංග විදැහුම්කරණය SDM හි පරීක්ෂා කරන ලද ගොඩනැගීම් ලැයිස්තුවේ නම් කර ඇති ගොඩනැගීම නොවන බැවින් එය ස්ථාපනය කර නොමැත
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7679,7 +7679,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	වෙබ් අඩවිය ගොනුව වෙනුවට වෙබ් පිටුවක් යවා ඇත (රැඳී සිටීමේ පිටුවක්, කැප්චා එකක් හෝ පුරනය වීමේ පිටුවක්): ඔබේ බ්‍රවුසරයේ සබැඳුම විවෘත කර, එහි අවශ්‍ය පියවර සම්පූර්ණ කරන්න; එවිට බාගැනීම MDM වෙත නැවත ලැබේ
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	වෙබ් අඩවිය ගොනුව වෙනුවට වෙබ් පිටුවක් යවා ඇත (රැඳී සිටීමේ පිටුවක්, කැප්චා එකක් හෝ පුරනය වීමේ පිටුවක්): ඔබේ බ්‍රවුසරයේ සබැඳුම විවෘත කර, එහි අවශ්‍ය පියවර සම්පූර්ණ කරන්න; එවිට බාගැනීම SDM වෙත නැවත ලැබේ
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7714,27 +7714,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	වෙබ් අඩවියේ සහතිකය yt-dlp හෝ මෙම පරිගණකය විසින් විශ්වාස නොකරයි: ප්‍රති-වයිරසයක වෙබ් පෙරහනක් හෝ HTTPS සම්බන්ධතාවය පරීක්ෂා කරන ප්‍රොක්සියක් බාධාවක් විය හැක. එහි HTTPS පරීක්ෂාව අක්‍රිය කරන්න, නැතහොත් එහි සහතිකය පරිගණකයේ සහතිකවලට එක් කරන්න; ඉන්පසු පිටුව නැවත සොයන්න.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	අඩවියේ ආරක්ෂක සහතිකය {date} දින කල් ඉකුත් විය, එබැවින් MDM හට එය සැබෑ අඩවිය බව තහවුරු කළ නොහැක (ඔබගේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	අඩවියේ ආරක්ෂක සහතිකය {date} දින කල් ඉකුත් විය, එබැවින් SDM හට එය සැබෑ අඩවිය බව තහවුරු කළ නොහැක (ඔබගේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	වෙබ් අඩවියේ ආරක්ෂක සහතිකය කල් ඉකුත් වී ඇත, එබැවින් එය සැබෑ වෙබ් අඩවිය බව MDM හට සහතික විය නොහැක (ඔබේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	වෙබ් අඩවියේ ආරක්ෂක සහතිකය කල් ඉකුත් වී ඇත, එබැවින් එය සැබෑ වෙබ් අඩවිය බව SDM හට සහතික විය නොහැක (ඔබේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	වෙබ් අඩවියේ ආරක්ෂක සහතිකය වෙනත් වෙබ් අඩවි නාම සඳහා වේ, එබැවින් එය සැබෑ වෙබ් අඩවිය බව MDM හට සහතික විය නොහැක (ඔබේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	වෙබ් අඩවියේ ආරක්ෂක සහතිකය වෙනත් වෙබ් අඩවි නාම සඳහා වේ, එබැවින් එය සැබෑ වෙබ් අඩවිය බව SDM හට සහතික විය නොහැක (ඔබේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	අඩවියේ ආරක්ෂක සහතිකය ස්වයං-අත්සන් කර ඇත, එබැවින් MDM හට එය සැබෑ අඩවිය බව තහවුරු කළ නොහැක (ඔබගේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	අඩවියේ ආරක්ෂක සහතිකය ස්වයං-අත්සන් කර ඇත, එබැවින් SDM හට එය සැබෑ අඩවිය බව තහවුරු කළ නොහැක (ඔබගේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	වෙබ් අඩවියේ ආරක්ෂක සහතිකය වෙබ් අඩවි සඳහා නිකුත් කර නැත, එබැවින් එය සැබෑ වෙබ් අඩවිය බව MDM හට සහතික විය නොහැක
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	වෙබ් අඩවියේ ආරක්ෂක සහතිකය වෙබ් අඩවි සඳහා නිකුත් කර නැත, එබැවින් එය සැබෑ වෙබ් අඩවිය බව SDM හට සහතික විය නොහැක
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	වෙබ් අඩවියේ ආරක්ෂක සහතිකය විශ්වාස නොකරයි (එය ස්වයං-අත්සන් කර ඇත හෝ නොදන්නා නිකුත් කරන්නෙකුගෙන්), එබැවින් එය සැබෑ වෙබ් අඩවිය බව MDM හට සහතික විය නොහැක (ඔබේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	වෙබ් අඩවියේ ආරක්ෂක සහතිකය විශ්වාස නොකරයි (එය ස්වයං-අත්සන් කර ඇත හෝ නොදන්නා නිකුත් කරන්නෙකුගෙන්), එබැවින් එය සැබෑ වෙබ් අඩවිය බව SDM හට සහතික විය නොහැක (ඔබේ බ්‍රවුසරය ද ඒ ගැන අනතුරු අඟවයි)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7742,11 +7742,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	වෙබ් අඩවියේ ආරක්ෂක සහතිකය ප්‍රතික්ෂේප කර ඇත, එබැවින් එය සැබෑ වෙබ් අඩවිය බව MDM හට සහතික විය නොහැක
+	the site's security certificate was refused, so MDM can't be sure it's the real site	වෙබ් අඩවියේ ආරක්ෂක සහතිකය ප්‍රතික්ෂේප කර ඇත, එබැවින් එය සැබෑ වෙබ් අඩවිය බව SDM හට සහතික විය නොහැක
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	වෙබ් අඩවියේ ආරක්ෂක සහතිකය එහි නිකුත් කරන්නා විසින් අවලංගු කර ඇත, එබැවින් MDM එය විශ්වාස නොකරයි
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	වෙබ් අඩවියේ ආරක්ෂක සහතිකය එහි නිකුත් කරන්නා විසින් අවලංගු කර ඇත, එබැවින් SDM එය විශ්වාස නොකරයි
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7754,7 +7754,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	පද්ධති keyring අගුළු දමා ඇති අතර MDM එය අගුළු හරින්නේ නැත, එබැවින් පුරනයවීම් සහ මුරපද MDM හි සැකසුම් තුළ තබා ඇති අතර ඒවා කියවිය හැක්කේ ඔබට පමණි.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	පද්ධති keyring අගුළු දමා ඇති අතර SDM එය අගුළු හරින්නේ නැත, එබැවින් පුරනයවීම් සහ මුරපද SDM හි සැකසුම් තුළ තබා ඇති අතර ඒවා කියවිය හැක්කේ ඔබට පමණි.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7936,7 +7936,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	මෙම ගොනුව MDM හට සේවාදායකයෙන් ({method}) ඉවත් කළ නොහැකි ආකාරයකින් ඇසුරුම් කර ඇත: සම්පූර්ණ සංරක්ෂිතය බාගන්න
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	මෙම ගොනුව SDM හට සේවාදායකයෙන් ({method}) ඉවත් කළ නොහැකි ආකාරයකින් ඇසුරුම් කර ඇත: සම්පූර්ණ සංරක්ෂිතය බාගන්න
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7978,7 +7978,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	මෙය MDM හට සේවාදායකයේ ඇතුළත බැලිය හැකි ZIP සංරක්ෂිතයක් නොවේ: සම්පූර්ණ ගොනුව බාගන්න
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	මෙය SDM හට සේවාදායකයේ ඇතුළත බැලිය හැකි ZIP සංරක්ෂිතයක් නොවේ: සම්පූර්ණ ගොනුව බාගන්න
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -8040,7 +8040,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	මෙම අඩවියට මෙම වීඩියෝව නැරඹීමට අවසර දෙන්නේ පුරනය වූ නරඹන්නන්ට පමණි. MDM හි බ්‍රවුසරය සමඟ එයට පුරනය වී, නැවත උත්සාහ කරන්න.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	මෙම අඩවියට මෙම වීඩියෝව නැරඹීමට අවසර දෙන්නේ පුරනය වූ නරඹන්නන්ට පමණි. SDM හි බ්‍රවුසරය සමඟ එයට පුරනය වී, නැවත උත්සාහ කරන්න.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8125,7 +8125,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	{service} හරහා: සේවාව මඟින් torrent බාගත කරනු ලබන අතර, පසුව MDM මඟින් එහි ගොනු බාගත කරයි
+	Through {service}: the service downloads the torrent, then MDM its files	{service} හරහා: සේවාව මඟින් torrent බාගත කරනු ලබන අතර, පසුව SDM මඟින් එහි ගොනු බාගත කරයි
 #. text in the Scheduler window
 #, machine
 	Thursday	බ්‍රහස්පතින්දා
@@ -8417,7 +8417,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	{page} හි මෙම කේතය ටයිප් කර MDM වෙත අවසර දෙන්න; ඔබගේ ප්‍රතිචාරය අපේක්ෂාවෙන් (කේතය {time} කින් කල් ඉකුත් වේ).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	{page} හි මෙම කේතය ටයිප් කර SDM වෙත අවසර දෙන්න; ඔබගේ ප්‍රතිචාරය අපේක්ෂාවෙන් (කේතය {time} කින් කල් ඉකුත් වේ).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8482,7 +8482,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	MDM නැවත ආරම්භ වන තුරු
+	Until MDM restarts	SDM නැවත ආරම්භ වන තුරු
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8608,13 +8608,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	MDM හිම පිටපත භාවිත කරන්න
+	Use MDM's own copy	SDM හිම පිටපත භාවිත කරන්න
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	MDM සතු {name} පිටපත භාවිත කරන්න
+	Use MDM's own copy of {name}	SDM සතු {name} පිටපත භාවිත කරන්න
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8981,7 +8981,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows Credential Manager ප්‍රතිචාර නොදැක්වූ බැවින්, පුරනය වීම් සහ මුරපද ඔබගේ Windows ගිණුම සඳහා සංකේතනය කර MDM සැකසීම් තුළ තබා ඇත.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows Credential Manager ප්‍රතිචාර නොදැක්වූ බැවින්, පුරනය වීම් සහ මුරපද ඔබගේ Windows ගිණුම සඳහා සංකේතනය කර SDM සැකසීම් තුළ තබා ඇත.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -9016,7 +9016,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	වැරදි කේතයකි. MDM හි නව කේතයක් පෙන්වා නැවත උත්සාහ කරන්න.
+	Wrong code. Show a new code in MDM and try again.	වැරදි කේතයකි. SDM හි නව කේතයක් පෙන්වා නැවත උත්සාහ කරන්න.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9078,7 +9078,7 @@
 	Your browser	ඔබගේ බ්‍රවුසරය
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	ඔබගේ පෙරනිමි බ්‍රවුසරය MDM දන්නා එකක් නොවේ: වත්මන් Chrome හි User-Agent
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	ඔබගේ පෙරනිමි බ්‍රවුසරය SDM දන්නා එකක් නොවේ: වත්මන් Chrome හි User-Agent
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9095,7 +9095,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	ඔබගේ වැඩසටහන ({version}) පැරණි වැඩිය: MDM සඳහා {oldest} හෝ ඊට වඩා අලුත් අනුවාදයක් අවශ්‍ය වේ
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	ඔබගේ වැඩසටහන ({version}) පැරණි වැඩිය: SDM සඳහා {oldest} හෝ ඊට වඩා අලුත් අනුවාදයක් අවශ්‍ය වේ
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9119,7 +9119,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp එහිම වින්‍යාස ගොනු ද කියවයි (Windows හි %APPDATA%\\yt-dlp\\config.txt, Linux සහ macOS හි ~/.config/yt-dlp/config). MDM තෝරා ගන්නා බොහෝ දේ, ෆෝල්ඩරය, නම සහ ගුණාත්මකභාවය තවමත් ජය ගනී, නමුත් වීඩියෝ මඟ හරින හෝ පෙරහන් කරන විකල්ප ද අදාළ වේ.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp එහිම වින්‍යාස ගොනු ද කියවයි (Windows හි %APPDATA%\\yt-dlp\\config.txt, Linux සහ macOS හි ~/.config/yt-dlp/config). SDM තෝරා ගන්නා බොහෝ දේ, ෆෝල්ඩරය, නම සහ ගුණාත්මකභාවය තවමත් ජය ගනී, නමුත් වීඩියෝ මඟ හරින හෝ පෙරහන් කරන විකල්ප ද අදාළ වේ.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9238,7 +9238,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} යුගලනය කරන ලදී. දැන් එයට MDM පාලනය කළ හැක.
+	{device} is paired. It can control MDM now.	{device} යුගලනය කරන ලදී. දැන් එයට SDM පාලනය කළ හැක.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9305,7 +9305,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} මෙම පෝලිමෙන් ඉවත් වේ. එය බාගැනීම් වල පවතී, එහිදී ඔබට එය ඔබම ආරම්භ කළ හැක.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} MDM වෙතින් ඇදගෙන යාමෙන් වෙනත් තැනකට ගෙන යන ලදී, MDM හට එය කොහේදැයි දැන ගැනීමට නොහැකි විය. ඔබ එය දැමූ තැන සොයන්න.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} SDM වෙතින් ඇදගෙන යාමෙන් වෙනත් තැනකට ගෙන යන ලදී, SDM හට එය කොහේදැයි දැන ගැනීමට නොහැකි විය. ඔබ එය දැමූ තැන සොයන්න.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9317,7 +9317,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: මෙම ගොනු තැටියේ රැඳී ඇත, මන්ද MDM ඒවා නිර්මාණය නොකළ නිසා හෝ වෙනත් බාගැනීමක් ඒවා භාවිත කරන නිසා:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: මෙම ගොනු තැටියේ රැඳී ඇත, මන්ද SDM ඒවා නිර්මාණය නොකළ නිසා හෝ වෙනත් බාගැනීමක් ඒවා භාවිත කරන නිසා:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9436,7 +9436,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} යනු 7z හෝ RAR සංරක්ෂිතයකි. MDM මඟින් ඒවා උපුටා ගනු ලබන්නේ 7-Zip මඟින් වන අතර, එය ස්ථාපනය කර නොමැත.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} යනු 7z හෝ RAR සංරක්ෂිතයකි. SDM මඟින් ඒවා උපුටා ගනු ලබන්නේ 7-Zip මඟින් වන අතර, එය ස්ථාපනය කර නොමැත.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9486,7 +9486,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} පැරණි වැඩිය: MDM සඳහා {oldest} හෝ ඊට වඩා අලුත් අනුවාදයක් අවශ්‍ය වේ
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} පැරණි වැඩිය: SDM සඳහා {oldest} හෝ ඊට වඩා අලුත් අනුවාදයක් අවශ්‍ය වේ
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9578,7 +9578,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, MDM හි පෙර පිටපත: ඊළඟ යාවත්කාලීනයේදී Node.js එහි ස්ථානය ගනී
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, SDM හි පෙර පිටපත: ඊළඟ යාවත්කාලීනයේදී Node.js එහි ස්ථානය ගනී
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9594,7 +9594,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} වේගය අඩු කරන ලෙස ඉල්ලයි; MDM මිනිත්තුවකින් නැවත උත්සාහ කරනු ඇත
+	{service} asks to slow down; MDM will try again in a minute	{service} වේගය අඩු කරන ලෙස ඉල්ලයි; SDM මිනිත්තුවකින් නැවත උත්සාහ කරනු ඇත
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9604,7 +9604,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} හට මෙම torrent ලබා ගත නොහැක: කිසිවෙකු එය බෙදා නොගනී, නැතහොත් එහි සබැඳුම කියවිය නොහැක
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} හට දැන් මෙම ගොනු සත්කාරකය වෙත ළඟා විය නොහැක; MDM පසුව නැවත උත්සාහ කරනු ඇත
+	{service} can't reach this file host right now; MDM will try again later	{service} හට දැන් මෙම ගොනු සත්කාරකය වෙත ළඟා විය නොහැක; SDM පසුව නැවත උත්සාහ කරනු ඇත
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9643,7 +9643,7 @@
 	{service}: this needs a premium account	{service}: මේ සඳහා premium ගිණුමක් අවශ්‍ය වේ
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: ඔබගේ ගිණුම හරහා එකවර බාගැනීම් ගණන වැඩිය; MDM නැවත උත්සාහ කරනු ඇත
+	{service}: too many downloads at once through your account; MDM will try again	{service}: ඔබගේ ගිණුම හරහා එකවර බාගැනීම් ගණන වැඩිය; SDM නැවත උත්සාහ කරනු ඇත
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9825,7 +9825,7 @@ extension	Add it from the Chrome Web Store	Chrome Web Store වෙතින් �
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	MDM වෙත එක් කරන ලදී
+extension	Added to MDM	SDM වෙත එක් කරන ලදී
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10072,7 +10072,7 @@ extension	Forget	අමතක කරන්න
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	MDM ලබා ගන්න
+extension	Get MDM	SDM ලබා ගන්න
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10196,7 +10196,7 @@ extension	Looking up took too long	සොයා බැලීමට වැඩි 
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM පිළිතුරු දුන්නේ නැත
+extension	MDM didn't answer	SDM පිළිතුරු දුන්නේ නැත
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10466,7 +10466,7 @@ extension	Send to Link grabber	Link grabber වෙත යවන්න
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	MDM වෙත යවමින්...
+extension	Sending to MDM...	SDM වෙත යවමින්...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10547,7 +10547,7 @@ extension	Subtitles	උපසිරැසි
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	MDM වෙත සහය වන්න
+extension	Support MDM	SDM වෙත සහය වන්න
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -11041,7 +11041,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	MDM ඊළඟ වර ආරම්භ වන විට යෙදේ
+menu	Applies the next time MDM starts	SDM ඊළඟ වර ආරම්භ වන විට යෙදේ
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11337,7 +11337,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL මෙහි ග්‍�
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	MDM ඇඳීමට මෙහි OpenGL ඉතා පැරණි ය
+menu	OpenGL here is too old to draw MDM	SDM ඇඳීමට මෙහි OpenGL ඉතා පැරණි ය
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11449,7 +11449,7 @@ menu	Software (llvmpipe) draws from the next start	මෘදුකාංගය (
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	මෘදුකාංගය (llvmpipe): මෙහි කිසිදු ග්‍රැෆික් කාඩ්පතකට MDM සඳහා ධාවකයක් නොමැත
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	මෘදුකාංගය (llvmpipe): මෙහි කිසිදු ග්‍රැෆික් කාඩ්පතකට SDM සඳහා ධාවකයක් නොමැත
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11471,7 +11471,7 @@ menu	Stop Download	බාගැනීම නවත්වන්න
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	&MDM වෙත සහය වන්න
+menu	Support &MDM	&SDM වෙත සහය වන්න
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

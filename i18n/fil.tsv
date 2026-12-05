@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Ang "Kumpleto na ang pag-download" at ang iba pang window na awtomatikong binubuksan ng MDM ay maghihintay habang may full-screen na laro, app o video, presentasyon o naka-lock na screen, at ipapakita kapag bumalik ka. Ang mga window na ikaw mismo ang nagbubukas, at mga link mula sa iyong browser, ay palaging ipinapakita
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Ang "Kumpleto na ang pag-download" at ang iba pang window na awtomatikong binubuksan ng SDM ay maghihintay habang may full-screen na laro, app o video, presentasyon o naka-lock na screen, at ipapakita kapag bumalik ka. Ang mga window na ikaw mismo ang nagbubukas, at mga link mula sa iyong browser, ay palaging ipinapakita
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Dina-download ng serbisyo ng debrid ang link ng host ng file gamit ang sarili mong binayarang account at binibigyan ang MDM ng direktang link. Gamitin lang ang sarili mong account: ang pagbabahagi ng account o mga link nito ay lumalabag sa mga tuntunin ng serbisyo at maaaring masuspinde ito. Mananatili ang mga download na sinimulan na ng browser.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Dina-download ng serbisyo ng debrid ang link ng host ng file gamit ang sarili mong binayarang account at binibigyan ang SDM ng direktang link. Gamitin lang ang sarili mong account: ang pagbabahagi ng account o mga link nito ay lumalabag sa mga tuntunin ng serbisyo at maaaring masuspinde ito. Mananatili ang mga download na sinimulan na ng browser.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	Nahinto ang paglipat nang magsara ang MDM: nasa {folder} na ang download
+	A move was cut short when MDM closed: the download is in {folder}	Nahinto ang paglipat nang magsara ang SDM: nasa {folder} na ang download
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	Idagdag sa MDM
+	Add to MDM	Idagdag sa SDM
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	Naidagdag. Binabasa ng MDM ang torrent: sasama ito sa listahan sa ilang sandali.
+	Added. MDM is reading the torrent: it joins the list in a moment.	Naidagdag. Binabasa ng SDM ang torrent: sasama ito sa listahan sa ilang sandali.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	Lahat ng wika ng nag-upload
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Lahat ng tatlo ay open source. Kinukuha ng MDM ang mga ito mula sa kanilang opisyal na release gamit ang sarili nitong downloader at sinusuri ang signature ng bawat file bago ito patakbuhin. Humigit-kumulang 140 MB, isang beses.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Lahat ng tatlo ay open source. Kinukuha ng SDM ang mga ito mula sa kanilang opisyal na release gamit ang sarili nitong downloader at sinusuri ang signature ng bawat file bago ito patakbuhin. Humigit-kumulang 140 MB, isang beses.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1260,7 +1260,7 @@
 	Bosnia and Herzegovina	Bosnia at Herzegovina
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Parehong open source. Kinukuha ng MDM ang mga ito mula sa kanilang opisyal na release gamit ang sarili nitong downloader at sinusuri ang signature ng bawat file bago ito patakbuhin. Humigit-kumulang 100 MB, isang beses.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Parehong open source. Kinukuha ng SDM ang mga ito mula sa kanilang opisyal na release gamit ang sarili nitong downloader at sinusuri ang signature ng bawat file bago ito patakbuhin. Humigit-kumulang 100 MB, isang beses.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1482,15 +1482,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Kapag naka-check, ipinapakita ng pag-click sa icon ng MDM ang mga kasalukuyang dina-download, kasama ang I-pause at Kanselahin, at binubuksan ng double-click ang window; kapag hindi naka-check, ipinapakita o itinatago ng pag-click ang window
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Kapag naka-check, ipinapakita ng pag-click sa icon ng SDM ang mga kasalukuyang dina-download, kasama ang I-pause at Kanselahin, at binubuksan ng double-click ang window; kapag hindi naka-check, ipinapakita o itinatago ng pag-click ang window
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Kapag naka-check, mananatiling tumatakbo ang MDM kapag isinara ang window: maitatago ito sa notification area kung available ito, o mami-minimize sa taskbar kung hindi, at magpapatuloy ang mga download; kapag hindi naka-check, magsasara ang MDM kapag isinara ang window
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Kapag naka-check, mananatiling tumatakbo ang SDM kapag isinara ang window: maitatago ito sa notification area kung available ito, o mami-minimize sa taskbar kung hindi, at magpapatuloy ang mga download; kapag hindi naka-check, magsasara ang SDM kapag isinara ang window
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Kung naka-check, ang mga download mula sa pribadong window ng browser ay ise-save sa listahan at naroon pa rin kapag nag-restart ang MDM; kung naka-uncheck, mananatili lang ang mga ito sa memorya at mawawala kapag nagsara ang MDM. Hindi kailanman ise-save ang kanilang cookies.
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Kung naka-check, ang mga download mula sa pribadong window ng browser ay ise-save sa listahan at naroon pa rin kapag nag-restart ang SDM; kung naka-uncheck, mananatili lang ang mga ito sa memorya at mawawala kapag nagsara ang SDM. Hindi kailanman ise-save ang kanilang cookies.
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1881,7 +1881,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	Hindi masuri ang mga update: Susubukan ulit ng MDM mamaya
+	Couldn't check for updates: MDM tries again later	Hindi masuri ang mga update: Susubukan ulit ng SDM mamaya
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1928,13 +1928,13 @@
 	Customize "Download progress" dialog	I-customize ang dialog ng “Pag-usad ng download”
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	I-customize ang mga key para pigilan o pilitin ang pag-download gamit ang MDM
+	Customize keys to prevent or force downloading with MDM	I-customize ang mga key para pigilan o pilitin ang pag-download gamit ang SDM
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	I-customize ang mga panel ng MDM Download sa mga browser
+	Customize MDM Download panels in browsers	I-customize ang mga panel ng SDM Download sa mga browser
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	I-customize ang mga item ng menu ng MDM sa mga context menu ng browser
+	Customize MDM menu items in context menu of browsers	I-customize ang mga item ng menu ng SDM sa mga context menu ng browser
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2079,7 +2079,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	Mga device na pinagsesendan ng MDM na ito:
+	Devices this MDM sends to:	Mga device na pinagsesendan ng SDM na ito:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2208,7 +2208,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	Na-snooze ang pagkumpleto ng download hanggang sa muling pag-restart ng MDM
+	Download complete is snoozed until MDM restarts	Na-snooze ang pagkumpleto ng download hanggang sa muling pag-restart ng SDM
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2372,11 +2372,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	Dina-download ang sariling kopya ng MDM...
+	Downloading MDM's own copy...	Dina-download ang sariling kopya ng SDM...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	Nagda-download ng sariling kopya ng MDM... {percent}%
+	Downloading MDM's own copy... {percent}%	Nagda-download ng sariling kopya ng SDM... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2428,7 +2428,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Nananatili sa listahan ng MDM ang mga download mula sa pribadong window ng browser, tulad ng iba pang download, kahit mag-restart ang MDM; hindi kailanman sine-save ang mga cookie ng mga ito. Para panatilihin lang ang mga ito sa memorya, alisin ang tsek sa {options} → {general} → {checkbox}.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Nananatili sa listahan ng SDM ang mga download mula sa pribadong window ng browser, tulad ng iba pang download, kahit mag-restart ang SDM; hindi kailanman sine-save ang mga cookie ng mga ito. Para panatilihin lang ang mga ito sa memorya, alisin ang tsek sa {options} → {general} → {checkbox}.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2463,14 +2463,14 @@
 	Drag the file into a folder or an app	I-drag ang file sa isang folder o app
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	Inalis sa Mga nakumpletong download at inilipat sa lugar na hindi alam ng MDM
+	Dragged out of Download complete and moved to a place MDM couldn't learn	Inalis sa Mga nakumpletong download at inilipat sa lugar na hindi alam ng SDM
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	Inalis sa Mga nakumpletong download at inilipat sa {folder}
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	Kinaladkad palabas ng listahan at inilipat sa lugar na hindi matukoy ng MDM
+	Dragged out of the list and moved to a place MDM couldn't learn	Kinaladkad palabas ng listahan at inilipat sa lugar na hindi matukoy ng SDM
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2553,7 +2553,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	Tapusin at i-restart ang MDM
+	End and restart MDM	Tapusin at i-restart ang SDM
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	Maglagay ng magnet link o pumili ng .torrent file
@@ -3054,7 +3054,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	Mula sa pribadong window: nasa memorya lang, mawawala sa listahan kapag isinara ang MDM
+	From a private window: in memory only, gone from the list when MDM closes	Mula sa pribadong window: nasa memorya lang, mawawala sa listahan kapag isinara ang SDM
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3113,7 +3113,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Kailangan ng mga gallery ang gallery-dl, na hindi pa mai-install ng MDM sa telepono. Idagdag ang mga larawan bilang mga file sa halip (Magdagdag ng link).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Kailangan ng mga gallery ang gallery-dl, na hindi pa mai-install ng SDM sa telepono. Idagdag ang mga larawan bilang mga file sa halip (Magdagdag ng link).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3488,7 +3488,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Hindi ibinigay ng Instagram ang video na ito: maaaring gusto nitong naka-sign in ka, o nililimitahan nito ang mga kahilingan sa loob ng ilang sandali. Mag-sign in gamit ang browser ng MDM, o hanapin itong muli mamaya.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Hindi ibinigay ng Instagram ang video na ito: maaaring gusto nitong naka-sign in ka, o nililimitahan nito ang mga kahilingan sa loob ng ilang sandali. Mag-sign in gamit ang browser ng SDM, o hanapin itong muli mamaya.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3584,7 +3584,7 @@
 	It could not start: {error}	Hindi ito makapagsimula: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	Hindi ito tumutugon. Tingnan kung tumatakbo ang MDM doon at nasa parehong network.
+	it does not answer. Check that MDM runs there, on the same network.	Hindi ito tumutugon. Tingnan kung tumatakbo ang SDM doon at nasa parehong network.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3600,7 +3600,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	hindi ito archive na ini-extract ng MDM
+	it is not an archive MDM extracts	hindi ito archive na ini-extract ng SDM
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3640,7 +3640,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Posibleng magdagdag ng grupo ng mga sunud-sunod na filename tulad ng img001.jpg, img002.jpg, atbp.,\nimg100.jpg sa MDM download queue. Gamitin ang asterisk wildcard para sa pattern ng filename.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Posibleng magdagdag ng grupo ng mga sunud-sunod na filename tulad ng img001.jpg, img002.jpg, atbp.,\nimg100.jpg sa SDM download queue. Gamitin ang asterisk wildcard para sa pattern ng filename.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3744,7 +3744,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	Awtomatikong i-update ang mga helper ng MDM
+	Keep MDM's helpers up to date automatically	Awtomatikong i-update ang mga helper ng SDM
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3752,7 +3752,7 @@
 #. text in the Options window
 #. checkbox: closing keeps MDM running, in the notification area when available or else the taskbar, instead of quitting
 #, machine
-	Keep running when closing the window	Mananatiling tumatakbo ang MDM kapag isinara ang window
+	Keep running when closing the window	Mananatiling tumatakbo ang SDM kapag isinara ang window
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #, machine
 	Keep sharing torrents after they finish	Ipagpatuloy ang pagbabahagi ng mga torrent pagkatapos nilang matapos
@@ -3849,7 +3849,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	Hayaan ang mga telepono at computer sa lokal na network na kontrolin ang MDM
+	Let phones and computers on the local network control MDM	Hayaan ang mga telepono at computer sa lokal na network na kontrolin ang SDM
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4114,7 +4114,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	Maraming peer ang tumatanggap lang ng uTP. Kung wala ito, hindi sila maaabot ng MDM.
+	Many peers take only uTP. Without it, MDM can't reach them.	Maraming peer ang tumatanggap lang ng uTP. Kung wala ito, hindi sila maaabot ng SDM.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4176,102 +4176,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	Hindi maabot ang MDM sa network ngayon: Sinasabi ng Mga Opsyon → Remote kung bakit.
+	MDM can't be reached on the network now: Options → Remote says why.	Hindi maabot ang SDM sa network ngayon: Sinasabi ng Mga Opsyon → Remote kung bakit.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	Hindi mada-download ng MDM ang address na ito.
+	MDM cannot download this address.	Hindi mada-download ng SDM ang address na ito.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	Hindi ito maidagdag ng MDM.
+	MDM could not add it.	Hindi ito maidagdag ng SDM.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	Hindi ito magawa ng MDM.
+	MDM could not do it.	Hindi ito magawa ng SDM.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	Hindi ginawa ng MDM ang mga file na ito. Ang pagsisimula ng torrent ay maaaring magbago ng laki ng mga ito at palitan ang kanilang nilalaman, kasama ang mga file na hindi naka-tick na may kaparehong bahagi. Gamitin ang mga ito para sa torrent na ito?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	Hindi ginawa ng SDM ang mga file na ito. Ang pagsisimula ng torrent ay maaaring magbago ng laki ng mga ito at palitan ang kanilang nilalaman, kasama ang mga file na hindi naka-tick na may kaparehong bahagi. Gamitin ang mga ito para sa torrent na ito?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	Hindi sumasagot ang MDM. Suriin kung tumatakbo ito at nasa parehong network.
+	MDM does not answer. Check that it is running and on the same network.	Hindi sumasagot ang SDM. Suriin kung tumatakbo ito at nasa parehong network.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	Hindi sumasagot ang MDM. Sinusubukan ulit...
+	MDM does not answer. Trying again...	Hindi sumasagot ang SDM. Sinusubukan ulit...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	Dina-download ng MDM ang sarili nitong kopya ng mga programang ito, na sinuri laban sa mga lagda ng kanilang publisher, at pinananatili itong napapanahon.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	Dina-download ng SDM ang sarili nitong kopya ng mga programang ito, na sinuri laban sa mga lagda ng kanilang publisher, at pinananatili itong napapanahon.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	Walang kopya ang MDM para sa system na ito: i-install ito, o gumamit ng ibang program
+	MDM has no copy for this system: install it, or use another program	Walang kopya ang SDM para sa system na ito: i-install ito, o gumamit ng ibang program
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	Walang kopya ang MDM para sa system na ito: i-install ang Node.js o Deno, o gumamit ng ibang program
+	MDM has no copy for this system: install Node.js or Deno, or use another program	Walang kopya ang SDM para sa system na ito: i-install ang Node.js o Deno, o gumamit ng ibang program
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	Walang data folder ang MDM
+	MDM has no data folder	Walang data folder ang SDM
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	Walang code na ipinapakita ang MDM ngayon. I-click muna ang Ipares ang device doon.
+	MDM shows no code now. Click Pair a device there first.	Walang code na ipinapakita ang SDM ngayon. I-click muna ang Ipares ang device doon.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	Hindi pa naka-sign in ang browser ng MDM sa {site}. Mag-sign in doon, pagkatapos ay i-tap ang Naka-sign in, subukang muli.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	Hindi pa naka-sign in ang browser ng SDM sa {site}. Mag-sign in doon, pagkatapos ay i-tap ang Naka-sign in, subukang muli.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	Hindi mabasa ang listahan ng MDM ng mga nasuring build ng ffmpeg ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	Hindi mabasa ang listahan ng SDM ng mga nasuring build ng ffmpeg ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Hindi ma-download ang listahan ng MDM ng mga nasuring build ng ffmpeg: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Hindi ma-download ang listahan ng SDM ng mga nasuring build ng ffmpeg: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	Walang build para sa computer na ito ang listahan ng MDM ng mga nasuring build ng ffmpeg
+	MDM's list of checked ffmpeg builds has none for this computer	Walang build para sa computer na ito ang listahan ng SDM ng mga nasuring build ng ffmpeg
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Mas luma ang listahan ng MDM ng mga nasuring build ng ffmpeg kaysa sa nagamit na, kaya hindi na-install ang ffmpeg
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Mas luma ang listahan ng SDM ng mga nasuring build ng ffmpeg kaysa sa nagamit na, kaya hindi na-install ang ffmpeg
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Hindi pirmado ng key ng MDM ang listahan ng MDM ng mga nasuring build ng ffmpeg, kaya hindi na-install ang ffmpeg
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Hindi pirmado ng key ng SDM ang listahan ng SDM ng mga nasuring build ng ffmpeg, kaya hindi na-install ang ffmpeg
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	Hindi mabasa ang listahan ng MDM ng mga nasuring software renderer ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	Hindi mabasa ang listahan ng SDM ng mga nasuring software renderer ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	Hindi ma-download ang listahan ng MDM ng mga nasuring software renderer: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	Hindi ma-download ang listahan ng SDM ng mga nasuring software renderer: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	Walang software renderer para sa computer na ito ang listahan ng MDM ng mga nasuring software renderer
+	MDM's list of checked software renderers has none for this computer	Walang software renderer para sa computer na ito ang listahan ng SDM ng mga nasuring software renderer
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	Mas luma ang listahan ng MDM ng mga nasuring software renderer kaysa sa ginamit na, kaya walang na-install
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	Mas luma ang listahan ng SDM ng mga nasuring software renderer kaysa sa ginamit na, kaya walang na-install
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Hindi pirmado ng key ng MDM ang listahan ng MDM ng mga nasuring software renderer, kaya walang na-install
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Hindi pirmado ng key ng SDM ang listahan ng SDM ng mga nasuring software renderer, kaya walang na-install
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	Default ng MDM
+	MDM's own	Default ng SDM
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4305,7 +4305,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	Naka-install ang software renderer ng Mesa. Gagamitin ito ng MDM sa susunod nitong pag-start.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	Naka-install ang software renderer ng Mesa. Gagamitin ito ng SDM sa susunod nitong pag-start.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4732,7 +4732,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	Walang nakitang browser na maaaring ikonekta ng MDM
+	No browser MDM can connect to was found	Walang nakitang browser na maaaring ikonekta ng SDM
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4818,7 +4818,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Walang graphics card dito na may driver na magagamit ng MDM, kaya ang software renderer ng Windows (WARP) ang nagda-drawing ng mga window nito at pinananatiling abala ang processor. Ang software renderer ng Mesa (llvmpipe) ang nagda-drawing sa mga ito nang mas kaunti. I-download ito nang isang beses ({size}, mula sa mga build ng Mesa sa GitHub)? Gagamitin ito ng MDM sa susunod nitong pag-start.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Walang graphics card dito na may driver na magagamit ng SDM, kaya ang software renderer ng Windows (WARP) ang nagda-drawing ng mga window nito at pinananatiling abala ang processor. Ang software renderer ng Mesa (llvmpipe) ang nagda-drawing sa mga ito nang mas kaunti. I-download ito nang isang beses ({size}, mula sa mga build ng Mesa sa GitHub)? Gagamitin ito ng SDM sa susunod nitong pag-start.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4885,7 +4885,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Walang sumagot na system keyring, kaya ang mga pag-sign in at password ay pinananatili sa mga setting ng MDM, na ikaw lang ang makakabasa.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Walang sumagot na system keyring, kaya ang mga pag-sign in at password ay pinananatili sa mga setting ng SDM, na ikaw lang ang makakabasa.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5129,7 +5129,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	Naka-off: walang sinuman sa network ang makakaabot sa MDM.
+	Off: nothing on the network can reach MDM.	Naka-off: walang sinuman sa network ang makakaabot sa SDM.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5210,7 +5210,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Isang password bawat linya, susubukan sa ganitong ayos sa naka-encrypt na archive bago magtanong ang MDM. Ang akma ay lilipat sa itaas.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Isang password bawat linya, susubukan sa ganitong ayos sa naka-encrypt na archive bago magtanong ang SDM. Ang akma ay lilipat sa itaas.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	Isahang beses na pag-download
@@ -5241,7 +5241,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Tanging ang mga ipinares na device ang makakakita o makakapagbago ng anuman. Sa unang pagkakataon, magbibigay ng babala ang browser ng telepono tungkol sa sariling certificate ng MDM: ang fingerprint nito ay ang nasa itaas.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Tanging ang mga ipinares na device ang makakakita o makakapagbago ng anuman. Sa unang pagkakataon, magbibigay ng babala ang browser ng telepono tungkol sa sariling certificate ng SDM: ang fingerprint nito ay ang nasa itaas.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5678,7 +5678,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Maaaring magpadala sa MDM ng mga download ang mga programang ginawa para sa aria2 (AriaNg, mga add-on ng browser na nagpapadala ng mga download sa aria2, mga script). Ibigay sa kanila ang address at ang lihim sa ibaba.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Maaaring magpadala sa SDM ng mga download ang mga programang ginawa para sa aria2 (AriaNg, mga add-on ng browser na nagpapadala ng mga download sa aria2, mga script). Ibigay sa kanila ang address at ang lihim sa ibaba.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5971,7 +5971,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	I-restart ang MDM
+	Restart MDM	I-restart ang SDM
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	Ibalik ang mga built-in na kategorya
@@ -6251,7 +6251,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Magpadala ng mga download sa isang telepono o ibang computer na may MDM sa network na ito. Dito, i-on ang Remote at i-click ang Ipares ang isang device, pagkatapos ay i-type ang code nito rito.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Magpadala ng mga download sa isang telepono o ibang computer na may SDM sa network na ito. Dito, i-on ang Remote at i-click ang Ipares ang isang device, pagkatapos ay i-type ang code nito rito.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6533,11 +6533,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Mag-sign in sa {site} sa browser ng MDM, pagkatapos ay bumalik at i-tap ang Naka-sign in, subukan muli. Kinukuha lang ng MDM ang cookies ng site na iyon, hindi ang iyong password.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Mag-sign in sa {site} sa browser ng SDM, pagkatapos ay bumalik at i-tap ang Naka-sign in, subukan muli. Kinukuha lang ng SDM ang cookies ng site na iyon, hindi ang iyong password.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	Mag-sign in gamit ang browser ng MDM
+	Sign in with MDM's browser	Mag-sign in gamit ang browser ng SDM
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6581,19 +6581,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	Mula {date}: susubukan itong muli ng MDM pagkatapos ng update sa driver
+	Since {date}: MDM tries it again after a driver update	Mula {date}: susubukan itong muli ng SDM pagkatapos ng update sa driver
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	Mula {date}: susubukan itong muli ng MDM sa susunod nitong pagsisimula
+	Since {date}: MDM tries it again at its next start	Mula {date}: susubukan itong muli ng SDM sa susunod nitong pagsisimula
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	Mula {date}: susubukan itong muli ng MDM sa {retry}
+	Since {date}: MDM tries it again on {retry}	Mula {date}: susubukan itong muli ng SDM sa {retry}
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	Mula {date}: susubukan itong muli ng MDM sa {retry}, o pagkatapos ng update sa driver
+	Since {date}: MDM tries it again on {retry}, or after a driver update	Mula {date}: susubukan itong muli ng SDM sa {retry}, o pagkatapos ng update sa driver
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6650,7 +6650,7 @@
 	Sites Logins	Mga Login sa Site
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Ipinapadala ng mga site ang kanilang pinakamahusay na kalidad bilang hiwalay na video at audio, at pinagsasama ang mga ito ng ffmpeg. Sa system na ito, ginagamit ng MDM ang sa iyo: i-install ang ffmpeg gamit ang iyong package manager.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Ipinapadala ng mga site ang kanilang pinakamahusay na kalidad bilang hiwalay na video at audio, at pinagsasama ang mga ito ng ffmpeg. Sa system na ito, ginagamit ng SDM ang sa iyo: i-install ang ffmpeg gamit ang iyong package manager.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	Ipinapadala ng mga site ang kanilang pinakamahusay na kalidad bilang hiwalay na video at audio. Pinagsasama ng ffmpeg ang mga ito sa isang file na puwedeng i-play kahit saan.
@@ -7071,7 +7071,7 @@
 	Sunday	Linggo
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	Suportahan ang MDM sa GitHub Sponsors
+	Support MDM on GitHub Sponsors	Suportahan ang SDM sa GitHub Sponsors
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7245,7 +7245,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Ang pinakamahusay na kalidad, MP3, Opus at FLAC ay nangangailangan ng ffmpeg, na walang kopya ang MDM para sa 32-bit na Windows: piliin ang sarili mo gamit ang Mga Helper...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Ang pinakamahusay na kalidad, MP3, Opus at FLAC ay nangangailangan ng ffmpeg, na walang kopya ang SDM para sa 32-bit na Windows: piliin ang sarili mo gamit ang Mga Helper...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7384,7 +7384,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	Hindi na-save ang listahan ng download: {error}. Mananatili ang mga pagbabago habang tumatakbo ang MDM.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	Hindi na-save ang listahan ng download: {error}. Mananatili ang mga pagbabago habang tumatakbo ang SDM.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	Ang download manager na kilala mo na, muling binuo upang maging mas mabilis. Libre at open source sa ilalim ng GNU GPL, bersyon 3 o mas bago. Ang mga video ay matatagpuan ng yt-dlp; ang mga torrent ay tumatakbo sa librqbit.
@@ -7394,14 +7394,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	Ang na-download na ffmpeg ay hindi ang build na pinangalanan sa listahan ng MDM ng mga nasuring build, kaya hindi ito na-install
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	Ang na-download na ffmpeg ay hindi ang build na pinangalanan sa listahan ng SDM ng mga nasuring build, kaya hindi ito na-install
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	hindi tumutugma ang na-download na program sa nilagdaang checksum nito
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	Ang na-download na software renderer ay hindi ang build na pinangalanan sa listahan ng MDM ng mga nasuring build, kaya hindi ito na-install
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	Ang na-download na software renderer ay hindi ang build na pinangalanan sa listahan ng SDM ng mga nasuring build, kaya hindi ito na-install
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7655,7 +7655,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	nagpadala ang site ng web page sa halip na ang file (isang pahina ng paghihintay, isang captcha o isang pag-sign in): buksan ang link sa iyong browser, tapusin doon, at babalik ang download sa MDM
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	nagpadala ang site ng web page sa halip na ang file (isang pahina ng paghihintay, isang captcha o isang pag-sign in): buksan ang link sa iyong browser, tapusin doon, at babalik ang download sa SDM
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7690,27 +7690,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	Hindi pinagkakatiwalaan ang certificate ng site, ng yt-dlp o ng computer na ito: maaaring nakaharang ang web filter ng antivirus o isang proxy na nagbabasa ng HTTPS. I-off ang HTTPS scanning nito, o idagdag ang certificate nito sa computer, pagkatapos ay hanapin muli ang page.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	nag-expire ang security certificate ng site noong {date}, kaya hindi matiyak ng MDM na totoong site ito (nagbabala rin ang browser mo tungkol dito)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	nag-expire ang security certificate ng site noong {date}, kaya hindi matiyak ng SDM na totoong site ito (nagbabala rin ang browser mo tungkol dito)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	nag-expire na ang security certificate ng site, kaya hindi makakasiguro ang MDM na totoong site ito (nagbabala rin ang browser tungkol dito)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	nag-expire na ang security certificate ng site, kaya hindi makakasiguro ang SDM na totoong site ito (nagbabala rin ang browser tungkol dito)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	ang security certificate ng site ay para sa ibang pangalan ng site, kaya hindi makakasiguro ang MDM na totoong site ito (nagbabala rin ang browser tungkol dito)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	ang security certificate ng site ay para sa ibang pangalan ng site, kaya hindi makakasiguro ang SDM na totoong site ito (nagbabala rin ang browser tungkol dito)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	self-signed ang security certificate ng site, kaya hindi matiyak ng MDM na totoong site ito (nagbabala rin ang browser mo tungkol dito)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	self-signed ang security certificate ng site, kaya hindi matiyak ng SDM na totoong site ito (nagbabala rin ang browser mo tungkol dito)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	ang security certificate ng site ay hindi ginawa para sa mga website, kaya hindi makakasiguro ang MDM na ito ang totoong site
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	ang security certificate ng site ay hindi ginawa para sa mga website, kaya hindi makakasiguro ang SDM na ito ang totoong site
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	hindi pinagkakatiwalaan ang security certificate ng site (self-signed ito o mula sa hindi kilalang issuer), kaya hindi makakasiguro ang MDM na totoong site ito (nagbabala rin ang browser tungkol dito)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	hindi pinagkakatiwalaan ang security certificate ng site (self-signed ito o mula sa hindi kilalang issuer), kaya hindi makakasiguro ang SDM na totoong site ito (nagbabala rin ang browser tungkol dito)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7718,11 +7718,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	tinanggihan ang security certificate ng site, kaya hindi makakasiguro ang MDM na totoong site ito
+	the site's security certificate was refused, so MDM can't be sure it's the real site	tinanggihan ang security certificate ng site, kaya hindi makakasiguro ang SDM na totoong site ito
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	binawi ng issuer ang security certificate ng site, kaya hindi ito pagkakatiwalaan ng MDM
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	binawi ng issuer ang security certificate ng site, kaya hindi ito pagkakatiwalaan ng SDM
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7730,7 +7730,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Naka-lock ang system keyring at hindi ito ina-unlock ng MDM, kaya ang mga pag-sign in at password ay pinananatili sa mga setting ng MDM, na ikaw lang ang makakabasa.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Naka-lock ang system keyring at hindi ito ina-unlock ng SDM, kaya ang mga pag-sign in at password ay pinananatili sa mga setting ng SDM, na ikaw lang ang makakabasa.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7912,7 +7912,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	naka-pack ang file na ito sa paraang hindi kayang i-unpack ng MDM mula sa server ({method}): i-download ang buong archive
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	naka-pack ang file na ito sa paraang hindi kayang i-unpack ng SDM mula sa server ({method}): i-download ang buong archive
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7954,7 +7954,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	hindi ito isang ZIP archive na kayang tingnan ng MDM sa server: i-download ang buong file
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	hindi ito isang ZIP archive na kayang tingnan ng SDM sa server: i-download ang buong file
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -8016,7 +8016,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Pinapayagan lang ng site na ito ang mga naka-sign in na manonood na makakuha ng video na ito. Mag-sign in dito gamit ang browser ng MDM, pagkatapos ay subukan muli.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Pinapayagan lang ng site na ito ang mga naka-sign in na manonood na makakuha ng video na ito. Mag-sign in dito gamit ang browser ng SDM, pagkatapos ay subukan muli.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8101,7 +8101,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	Sa pamamagitan ng {service}: dina-download ng serbisyo ang torrent, pagkatapos ay dina-download ng MDM ang mga file nito
+	Through {service}: the service downloads the torrent, then MDM its files	Sa pamamagitan ng {service}: dina-download ng serbisyo ang torrent, pagkatapos ay dina-download ng SDM ang mga file nito
 #. text in the Scheduler window
 #, machine
 	Thursday	Huwebes
@@ -8390,7 +8390,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	I-type ang code na ito sa {page} at payagan ang MDM; naghihintay sa iyo (mag-e-expire ang code sa {time}).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	I-type ang code na ito sa {page} at payagan ang SDM; naghihintay sa iyo (mag-e-expire ang code sa {time}).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8455,7 +8455,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	Hanggang sa muling pag-restart ng MDM
+	Until MDM restarts	Hanggang sa muling pag-restart ng SDM
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8581,13 +8581,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	Gamitin ang sariling kopya ng MDM
+	Use MDM's own copy	Gamitin ang sariling kopya ng SDM
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	Gamitin ang sariling kopya ng {name} ng MDM
+	Use MDM's own copy of {name}	Gamitin ang sariling kopya ng {name} ng SDM
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8954,7 +8954,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Hindi sumagot ang Windows Credential Manager, kaya ang mga pag-sign in at password ay pinananatili sa mga setting ng MDM, naka-encrypt para sa iyong Windows account.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Hindi sumagot ang Windows Credential Manager, kaya ang mga pag-sign in at password ay pinananatili sa mga setting ng SDM, naka-encrypt para sa iyong Windows account.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8989,7 +8989,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	Maling code. Magpakita ng bagong code sa MDM at subukang muli.
+	Wrong code. Show a new code in MDM and try again.	Maling code. Magpakita ng bagong code sa SDM at subukang muli.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9051,7 +9051,7 @@
 	Your browser	Ang iyong browser
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	Hindi alam ng MDM ang iyong default na browser: isang kasalukuyang User-Agent ng Chrome
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	Hindi alam ng SDM ang iyong default na browser: isang kasalukuyang User-Agent ng Chrome
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9068,7 +9068,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	Masyadong luma ang sarili mong program ({version}): Kailangan ng MDM ng {oldest} o mas bago
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	Masyadong luma ang sarili mong program ({version}): Kailangan ng SDM ng {oldest} o mas bago
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9092,7 +9092,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	Binabasa rin ng yt-dlp ang sarili nitong config file (sa Windows %APPDATA%\\yt-dlp\\config.txt, sa Linux at macOS ~/.config/yt-dlp/config). Mas nangingibabaw pa rin ang karamihan sa pinipili ng MDM, ang folder, ang pangalan at ang kalidad, ngunit nalalapat din ang mga opsyong nandoon na naglalaktaw o nagsasala ng mga video.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	Binabasa rin ng yt-dlp ang sarili nitong config file (sa Windows %APPDATA%\\yt-dlp\\config.txt, sa Linux at macOS ~/.config/yt-dlp/config). Mas nangingibabaw pa rin ang karamihan sa pinipili ng SDM, ang folder, ang pangalan at ang kalidad, ngunit nalalapat din ang mga opsyong nandoon na naglalaktaw o nagsasala ng mga video.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9211,7 +9211,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	Naipares na ang {device}. Makokontrol na nito ang MDM.
+	{device} is paired. It can control MDM now.	Naipares na ang {device}. Makokontrol na nito ang SDM.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9270,7 +9270,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	Aalis ang {file} sa pilang ito. Mananatili ito sa Mga Download, kung saan mo ito masisimulan nang mag-isa.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	Inilipat ang {file} sa ibang lugar sa pamamagitan ng pag-drag nito palabas ng MDM, at hindi nalaman ng MDM kung saan. Hanapin ito kung saan mo ito ibinaba.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	Inilipat ang {file} sa ibang lugar sa pamamagitan ng pag-drag nito palabas ng SDM, at hindi nalaman ng SDM kung saan. Hanapin ito kung saan mo ito ibinaba.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9282,7 +9282,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: nanatili ang mga file na ito sa disk, dahil hindi ginawa ng MDM ang mga ito o ginagamit ang mga ito ng ibang download:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: nanatili ang mga file na ito sa disk, dahil hindi ginawa ng SDM ang mga ito o ginagamit ang mga ito ng ibang download:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9401,7 +9401,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	Ang {name} ay isang 7z o RAR archive. Kinukuha ng MDM ang mga iyon gamit ang 7-Zip, na hindi naka-install.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	Ang {name} ay isang 7z o RAR archive. Kinukuha ng SDM ang mga iyon gamit ang 7-Zip, na hindi naka-install.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9451,7 +9451,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	Masyadong luma ang {name} {version}: Kailangan ng MDM ng {oldest} o mas bago
+	{name} {version} is too old: MDM needs {oldest} or newer	Masyadong luma ang {name} {version}: Kailangan ng SDM ng {oldest} o mas bago
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9543,7 +9543,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, mas naunang kopya ng MDM: papalitan ng Node.js sa susunod na update
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, mas naunang kopya ng SDM: papalitan ng Node.js sa susunod na update
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9559,7 +9559,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	Hinihiling ng {service} na bagalan; susubukan ulit ng MDM sa isang minuto
+	{service} asks to slow down; MDM will try again in a minute	Hinihiling ng {service} na bagalan; susubukan ulit ng SDM sa isang minuto
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9569,7 +9569,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	Hindi makuha ng {service} ang torrent na ito: walang nagbabahagi nito, o hindi mabasa ang link nito
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	Hindi maabot ng {service} ang file host na ito ngayon; susubukan ulit ng MDM mamaya
+	{service} can't reach this file host right now; MDM will try again later	Hindi maabot ng {service} ang file host na ito ngayon; susubukan ulit ng SDM mamaya
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9608,7 +9608,7 @@
 	{service}: this needs a premium account	{service}: kailangan nito ng premium account
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: napakaraming download nang sabay-sabay sa iyong account; susubukan ulit ng MDM
+	{service}: too many downloads at once through your account; MDM will try again	{service}: napakaraming download nang sabay-sabay sa iyong account; susubukan ulit ng SDM
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9790,7 +9790,7 @@ extension	Add it from the Chrome Web Store	Idagdag ito mula sa Chrome Web Store
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	Idinagdag sa MDM
+extension	Added to MDM	Idinagdag sa SDM
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10037,7 +10037,7 @@ extension	Forget	Kalimutan
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	Kunin ang MDM
+extension	Get MDM	Kunin ang SDM
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10161,7 +10161,7 @@ extension	Looking up took too long	Masyadong natagalan ang paghahanap
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	Hindi sumagot ang MDM
+extension	MDM didn't answer	Hindi sumagot ang SDM
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10431,7 +10431,7 @@ extension	Send to Link grabber	Ipadala sa Link grabber
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	Ipinapadala sa MDM...
+extension	Sending to MDM...	Ipinapadala sa SDM...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10512,7 +10512,7 @@ extension	Subtitles	Mga subtitle
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	Suportahan ang MDM
+extension	Support MDM	Suportahan ang SDM
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -11006,7 +11006,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	Magkakabisa sa susunod na pagsisimula ng MDM
+menu	Applies the next time MDM starts	Magkakabisa sa susunod na pagsisimula ng SDM
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11302,7 +11302,7 @@ menu	OpenGL froze inside the graphics driver here	Nag-freeze ang window ng OpenG
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	Masyadong luma ang OpenGL dito para mag-drawing ng MDM
+menu	OpenGL here is too old to draw MDM	Masyadong luma ang OpenGL dito para mag-drawing ng SDM
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11410,7 +11410,7 @@ menu	Software (llvmpipe) draws from the next start	Nagda-drawing ang software (l
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	Software (llvmpipe): walang graphics card dito na may driver para sa MDM
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	Software (llvmpipe): walang graphics card dito na may driver para sa SDM
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11432,7 +11432,7 @@ menu	Stop Download	Ihinto ang download
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	Suportahan ang &MDM
+menu	Support &MDM	Suportahan ang &SDM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Вікна «Завантаження завершено» та інші вікна, які MDM відкриває самостійно, чекають, поки працює повноекранна гра, програма чи відео, презентація або заблокований екран, і з’являються, коли ви повертаєтеся. Вікна, які ви відкриваєте самостійно, та посилання з вашого браузера завжди відображаються.
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Вікна «Завантаження завершено» та інші вікна, які SDM відкриває самостійно, чекають, поки працює повноекранна гра, програма чи відео, презентація або заблокований екран, і з’являються, коли ви повертаєтеся. Вікна, які ви відкриваєте самостійно, та посилання з вашого браузера завжди відображаються.
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Служба дебридування завантажує посилання файлового хостингу за допомогою вашого власного платного облікового запису та надає MDM пряме посилання. Використовуйте лише свій обліковий запис: спільне використання облікового запису або його посилань порушує умови надання послуг і може призвести до його призупинення. Завантаження, які вже розпочав браузер, залишаються без змін.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Служба дебридування завантажує посилання файлового хостингу за допомогою вашого власного платного облікового запису та надає SDM пряме посилання. Використовуйте лише свій обліковий запис: спільне використання облікового запису або його посилань порушує умови надання послуг і може призвести до його призупинення. Завантаження, які вже розпочав браузер, залишаються без змін.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	Переміщення перервано через закриття MDM: завантаження міститься в папці «{folder}».
+	A move was cut short when MDM closed: the download is in {folder}	Переміщення перервано через закриття SDM: завантаження міститься в папці «{folder}».
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	Додати до MDM
+	Add to MDM	Додати до SDM
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	Додано. MDM читає торрент: він з’явиться у списку за мить.
+	Added. MDM is reading the torrent: it joins the list in a moment.	Додано. SDM читає торрент: він з’явиться у списку за мить.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	Усі субтитри від автора
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Усі три є відкритим вихідним кодом. MDM отримує їх з офіційних випусків за допомогою власного завантажувача та перевіряє підпис кожного файлу перед запуском. Приблизно 140 МБ, одноразово.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Усі три є відкритим вихідним кодом. SDM отримує їх з офіційних випусків за допомогою власного завантажувача та перевіряє підпис кожного файлу перед запуском. Приблизно 140 МБ, одноразово.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1251,7 +1251,7 @@
 	Bosnia and Herzegovina	Боснія і Герцеговина
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Обидві програми є відкритим кодом. MDM завантажує їх з офіційних релізів за допомогою власного завантажувача та перевіряє підпис кожного файлу перед запуском. Приблизно 100 МБ, одноразово.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Обидві програми є відкритим кодом. SDM завантажує їх з офіційних релізів за допомогою власного завантажувача та перевіряє підпис кожного файлу перед запуском. Приблизно 100 МБ, одноразово.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1473,15 +1473,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Якщо встановлено, клацання піктограми MDM показує поточні завантаження з кнопками «Призупинити» та «Скасувати», а подвійне клацання відкриває вікно; якщо не встановлено, клацання показує або приховує вікно
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Якщо встановлено, клацання піктограми SDM показує поточні завантаження з кнопками «Призупинити» та «Скасувати», а подвійне клацання відкриває вікно; якщо не встановлено, клацання показує або приховує вікно
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Якщо встановлено прапорець, закриття вікна залишає MDM працювати: він ховається в області сповіщень, якщо доступно, або згортається на панель завдань, і завантаження продовжуються; якщо прапорець не встановлено, закриття завершує роботу MDM
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Якщо встановлено прапорець, закриття вікна залишає SDM працювати: він ховається в області сповіщень, якщо доступно, або згортається на панель завдань, і завантаження продовжуються; якщо прапорець не встановлено, закриття завершує роботу SDM
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Якщо встановлено прапорець, завантаження з приватного вікна браузера зберігаються у списку та залишаються там після перезапуску MDM; якщо прапорець не встановлено, вони зберігаються лише в пам’яті та зникають після закриття MDM. Їхні файли cookie ніколи не зберігаються.
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Якщо встановлено прапорець, завантаження з приватного вікна браузера зберігаються у списку та залишаються там після перезапуску SDM; якщо прапорець не встановлено, вони зберігаються лише в пам’яті та зникають після закриття SDM. Їхні файли cookie ніколи не зберігаються.
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1867,7 +1867,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	Не вдалося перевірити наявність оновлень: MDM спробує пізніше
+	Couldn't check for updates: MDM tries again later	Не вдалося перевірити наявність оновлень: SDM спробує пізніше
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1914,13 +1914,13 @@
 	Customize "Download progress" dialog	Налаштувати діалогове вікно «Прогрес завантаження»
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	Налаштувати клавіші для запобігання завантаженню за допомогою MDM або його примусового запуску
+	Customize keys to prevent or force downloading with MDM	Налаштувати клавіші для запобігання завантаженню за допомогою SDM або його примусового запуску
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	Налаштувати панелі завантаження MDM у браузерах
+	Customize MDM Download panels in browsers	Налаштувати панелі завантаження SDM у браузерах
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	Налаштувати пункти меню MDM у контекстному меню браузерів
+	Customize MDM menu items in context menu of browsers	Налаштувати пункти меню SDM у контекстному меню браузерів
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2065,7 +2065,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	Пристрої, яким цей MDM надсилає файли:
+	Devices this MDM sends to:	Пристрої, яким цей SDM надсилає файли:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2194,7 +2194,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	Діалогове вікно «Завантаження завершено» відкладено до перезапуску MDM
+	Download complete is snoozed until MDM restarts	Діалогове вікно «Завантаження завершено» відкладено до перезапуску SDM
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2358,11 +2358,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	Завантаження власної копії MDM...
+	Downloading MDM's own copy...	Завантаження власної копії SDM...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	Завантаження власної копії MDM... {percent}%
+	Downloading MDM's own copy... {percent}%	Завантаження власної копії SDM... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2414,7 +2414,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Завантаження з приватного вікна браузера залишаються у списку MDM, як і будь-які інші, навіть після перезапуску MDM; їхні файли cookie ніколи не зберігаються. Щоб зберігати їх лише в пам’яті, зніміть прапорець {options} → {general} → {checkbox}.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Завантаження з приватного вікна браузера залишаються у списку SDM, як і будь-які інші, навіть після перезапуску SDM; їхні файли cookie ніколи не зберігаються. Щоб зберігати їх лише в пам’яті, зніміть прапорець {options} → {general} → {checkbox}.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2449,14 +2449,14 @@
 	Drag the file into a folder or an app	Перетягніть файл у папку або програму
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	Перетягнуто з «Завантаження завершено» та переміщено в місце, яке MDM не зміг визначити
+	Dragged out of Download complete and moved to a place MDM couldn't learn	Перетягнуто з «Завантаження завершено» та переміщено в місце, яке SDM не зміг визначити
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	Перетягнуто з «Завантаження завершено» та переміщено до {folder}
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	Витягнуто зі списку та переміщено в місце, яке MDM не зміг визначити
+	Dragged out of the list and moved to a place MDM couldn't learn	Витягнуто зі списку та переміщено в місце, яке SDM не зміг визначити
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2539,7 +2539,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	Завершити та перезапустити MDM
+	End and restart MDM	Завершити та перезапустити SDM
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	Введіть magnet-посилання або виберіть файл .torrent
@@ -3040,7 +3040,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	З приватного вікна: лише в пам'яті, зникне зі списку після закриття MDM
+	From a private window: in memory only, gone from the list when MDM closes	З приватного вікна: лише в пам'яті, зникне зі списку після закриття SDM
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3099,7 +3099,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Для галерей потрібен gallery-dl, який MDM поки що не може встановити на телефон. Замість цього додайте зображення як файли (Додати посилання).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Для галерей потрібен gallery-dl, який SDM поки що не може встановити на телефон. Замість цього додайте зображення як файли (Додати посилання).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3474,7 +3474,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Не вдалося отримати це відео з Instagram: можливо, потрібно увійти в обліковий запис або Instagram тимчасово обмежує запити. Увійдіть за допомогою браузера MDM або спробуйте ще раз пізніше.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Не вдалося отримати це відео з Instagram: можливо, потрібно увійти в обліковий запис або Instagram тимчасово обмежує запити. Увійдіть за допомогою браузера SDM або спробуйте ще раз пізніше.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3570,7 +3570,7 @@
 	It could not start: {error}	Не вдалося запустити: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	MDM не відповідає. Перевірте, чи запущено його там і чи він у тій самій мережі.
+	it does not answer. Check that MDM runs there, on the same network.	SDM не відповідає. Перевірте, чи запущено його там і чи він у тій самій мережі.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3586,7 +3586,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	це не архів, який MDM видобуває
+	it is not an archive MDM extracts	це не архів, який SDM видобуває
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3626,7 +3626,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Можна додати до черги завантажень MDM групу файлів із послідовними іменами, наприклад img001.jpg, img002.jpg тощо,\nimg100.jpg. Використовуйте зірочку як символ узагальнення в шаблоні імені файлу.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Можна додати до черги завантажень SDM групу файлів із послідовними іменами, наприклад img001.jpg, img002.jpg тощо,\nimg100.jpg. Використовуйте зірочку як символ узагальнення в шаблоні імені файлу.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3730,7 +3730,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	Автоматично оновлювати допоміжні програми MDM
+	Keep MDM's helpers up to date automatically	Автоматично оновлювати допоміжні програми SDM
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3835,7 +3835,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	Дозволити телефонам і комп’ютерам у локальній мережі керувати MDM
+	Let phones and computers on the local network control MDM	Дозволити телефонам і комп’ютерам у локальній мережі керувати SDM
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4100,7 +4100,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	Багато пірів приймають лише uTP. Без нього MDM не може до них дістатися.
+	Many peers take only uTP. Without it, MDM can't reach them.	Багато пірів приймають лише uTP. Без нього SDM не може до них дістатися.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4162,102 +4162,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM зараз недоступний у мережі: у розділі «Параметри → Віддалений доступ» вказано причину.
+	MDM can't be reached on the network now: Options → Remote says why.	SDM зараз недоступний у мережі: у розділі «Параметри → Віддалений доступ» вказано причину.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM не може завантажити цю адресу.
+	MDM cannot download this address.	SDM не може завантажити цю адресу.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM не вдалося додати його.
+	MDM could not add it.	SDM не вдалося додати його.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM не вдалося це зробити.
+	MDM could not do it.	SDM не вдалося це зробити.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM не створював ці файли. Запуск торрента може змінити їх розмір і замінити їх вміст, включно з невідміченими файлами, які мають спільні частини. Використати їх для цього торрента?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM не створював ці файли. Запуск торрента може змінити їх розмір і замінити їх вміст, включно з невідміченими файлами, які мають спільні частини. Використати їх для цього торрента?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM не відповідає. Перевірте, чи він запущений і знаходиться в тій самій мережі.
+	MDM does not answer. Check that it is running and on the same network.	SDM не відповідає. Перевірте, чи він запущений і знаходиться в тій самій мережі.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM не відповідає. Повторна спроба...
+	MDM does not answer. Trying again...	SDM не відповідає. Повторна спроба...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM завантажує власні копії цих програм, перевірені за підписами їхніх видавців, і підтримує їх в актуальному стані.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM завантажує власні копії цих програм, перевірені за підписами їхніх видавців, і підтримує їх в актуальному стані.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM не має копії для цієї системи: встановіть її або використовуйте іншу програму
+	MDM has no copy for this system: install it, or use another program	SDM не має копії для цієї системи: встановіть її або використовуйте іншу програму
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM не має копії для цієї системи: інсталюйте Node.js або Deno, або скористайтеся іншою програмою
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM не має копії для цієї системи: інсталюйте Node.js або Deno, або скористайтеся іншою програмою
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM не має папки даних
+	MDM has no data folder	SDM не має папки даних
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM зараз не показує код. Спершу натисніть «Підключити пристрій».
+	MDM shows no code now. Click Pair a device there first.	SDM зараз не показує код. Спершу натисніть «Підключити пристрій».
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	У браузері MDM ще не виконано вхід на сайт {site}. Увійдіть на ньому, а потім натисніть «Увійшли, спробуйте ще раз».
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	У браузері SDM ще не виконано вхід на сайт {site}. Увійдіть на ньому, а потім натисніть «Увійшли, спробуйте ще раз».
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	Не вдалося прочитати список перевірених збірок ffmpeg для MDM ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	Не вдалося прочитати список перевірених збірок ffmpeg для SDM ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Не вдалося завантажити список перевірених збірок ffmpeg для MDM: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Не вдалося завантажити список перевірених збірок ffmpeg для SDM: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	Список перевірених збірок ffmpeg для MDM не містить жодної для цього комп’ютера
+	MDM's list of checked ffmpeg builds has none for this computer	Список перевірених збірок ffmpeg для SDM не містить жодної для цього комп’ютера
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Список перевірених збірок ffmpeg для MDM старіший за вже використаний, тому ffmpeg не було встановлено
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Список перевірених збірок ffmpeg для SDM старіший за вже використаний, тому ffmpeg не було встановлено
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Список перевірених збірок ffmpeg для MDM не підписаний ключем MDM, тому ffmpeg не було встановлено
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Список перевірених збірок ffmpeg для SDM не підписаний ключем SDM, тому ffmpeg не було встановлено
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	Не вдалося прочитати список перевірених програмних візуалізаторів MDM ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	Не вдалося прочитати список перевірених програмних візуалізаторів SDM ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	Не вдалося завантажити список перевірених програмних візуалізаторів MDM: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	Не вдалося завантажити список перевірених програмних візуалізаторів SDM: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	У списку перевірених програмних візуалізаторів MDM немає збірки для цього комп’ютера
+	MDM's list of checked software renderers has none for this computer	У списку перевірених програмних візуалізаторів SDM немає збірки для цього комп’ютера
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	Список перевірених програмних візуалізаторів MDM старіший за вже використаний, тому нічого не встановлено
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	Список перевірених програмних візуалізаторів SDM старіший за вже використаний, тому нічого не встановлено
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Список перевірених програмних візуалізаторів MDM не підписаний ключем MDM, тому нічого не встановлено
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Список перевірених програмних візуалізаторів SDM не підписаний ключем SDM, тому нічого не встановлено
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	Власний MDM
+	MDM's own	Власний SDM
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4291,7 +4291,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	Програмний візуалізатор Mesa встановлено. MDM використовуватиме його з наступного запуску.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	Програмний візуалізатор Mesa встановлено. SDM використовуватиме його з наступного запуску.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4718,7 +4718,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	Не знайдено браузера, до якого MDM може підключитися
+	No browser MDM can connect to was found	Не знайдено браузера, до якого SDM може підключитися
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4804,7 +4804,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Жодна відеокарта тут не має драйвера, з яким MDM може працювати, тому програмний візуалізатор Windows (WARP) відображає його вікна та завантажує процесор. Програмний візуалізатор Mesa (llvmpipe) відображає їх зі значно меншим навантаженням. Завантажити його один раз ({size}, зі збірок Mesa на GitHub)? MDM використовуватиме його з наступного запуску.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Жодна відеокарта тут не має драйвера, з яким SDM може працювати, тому програмний візуалізатор Windows (WARP) відображає його вікна та завантажує процесор. Програмний візуалізатор Mesa (llvmpipe) відображає їх зі значно меншим навантаженням. Завантажити його один раз ({size}, зі збірок Mesa на GitHub)? SDM використовуватиме його з наступного запуску.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4871,7 +4871,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Системна зв’язка ключів не відповіла, тому дані для входу та паролі зберігаються в налаштуваннях MDM, які можете прочитати лише ви.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Системна зв’язка ключів не відповіла, тому дані для входу та паролі зберігаються в налаштуваннях SDM, які можете прочитати лише ви.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5115,7 +5115,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	Вимкнено: ніщо в мережі не може дістатися до MDM.
+	Off: nothing on the network can reach MDM.	Вимкнено: ніщо в мережі не може дістатися до SDM.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5196,7 +5196,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Один пароль на рядок. Паролі перевіряються в цьому порядку на зашифрованих архівах, перш ніж MDM запитає пароль. Пароль, який підійде, переміститься вгору.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Один пароль на рядок. Паролі перевіряються в цьому порядку на зашифрованих архівах, перш ніж SDM запитає пароль. Пароль, який підійде, переміститься вгору.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	Одноразове завантаження
@@ -5227,7 +5227,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Лише парні пристрої можуть бачити або змінювати щось. Вперше браузер телефону попередить про власний сертифікат MDM: його відбиток є тим, що вище.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Лише парні пристрої можуть бачити або змінювати щось. Вперше браузер телефону попередить про власний сертифікат SDM: його відбиток є тим, що вище.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5664,7 +5664,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Програми, створені для aria2 (AriaNg, розширення браузера, що надсилають завантаження до aria2, скрипти), можуть надсилати свої завантаження до MDM. Надайте їм адресу та секрет, зазначені нижче.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Програми, створені для aria2 (AriaNg, розширення браузера, що надсилають завантаження до aria2, скрипти), можуть надсилати свої завантаження до SDM. Надайте їм адресу та секрет, зазначені нижче.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5957,7 +5957,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	Перезапустити MDM
+	Restart MDM	Перезапустити SDM
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	Відновити вбудовані категорії
@@ -6233,7 +6233,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Надсилайте завантаження на телефон або інший комп’ютер із MDM у цій мережі. На ньому ввімкніть «Віддалене керування» та натисніть «Зв’язати пристрій», а потім введіть тут його код.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Надсилайте завантаження на телефон або інший комп’ютер із SDM у цій мережі. На ньому ввімкніть «Віддалене керування» та натисніть «Зв’язати пристрій», а потім введіть тут його код.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6515,11 +6515,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Увійдіть на {site} у браузері MDM, потім поверніться та натисніть «Увійшли, спробуйте ще раз». MDM бере лише файли cookie цього сайту, а не ваш пароль.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Увійдіть на {site} у браузері SDM, потім поверніться та натисніть «Увійшли, спробуйте ще раз». SDM бере лише файли cookie цього сайту, а не ваш пароль.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	Увійти за допомогою браузера MDM
+	Sign in with MDM's browser	Увійти за допомогою браузера SDM
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6563,19 +6563,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	З {date}: MDM спробує знову після оновлення драйвера
+	Since {date}: MDM tries it again after a driver update	З {date}: SDM спробує знову після оновлення драйвера
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	З {date}: MDM спробує знову під час наступного запуску
+	Since {date}: MDM tries it again at its next start	З {date}: SDM спробує знову під час наступного запуску
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	З {date}: MDM спробує знову {retry}
+	Since {date}: MDM tries it again on {retry}	З {date}: SDM спробує знову {retry}
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	З {date}: MDM спробує знову {retry} або після оновлення драйвера
+	Since {date}: MDM tries it again on {retry}, or after a driver update	З {date}: SDM спробує знову {retry} або після оновлення драйвера
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6632,7 +6632,7 @@
 	Sites Logins	Входи на сайти
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Сайти надсилають свою найкращу якість як окреме відео та аудіо, а ffmpeg об’єднує їх. У цій системі MDM використовує вашу: встановіть ffmpeg за допомогою вашого менеджера пакетів.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Сайти надсилають свою найкращу якість як окреме відео та аудіо, а ffmpeg об’єднує їх. У цій системі SDM використовує вашу: встановіть ffmpeg за допомогою вашого менеджера пакетів.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	Сайти надсилають свою найкращу якість як окреме відео та аудіо. ffmpeg об’єднує їх в один файл, який відтворюється будь-де.
@@ -7053,7 +7053,7 @@
 	Sunday	Неділя
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	Підтримайте MDM на GitHub Sponsors
+	Support MDM on GitHub Sponsors	Підтримайте SDM на GitHub Sponsors
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7227,7 +7227,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Найкращі якості, MP3, Opus і FLAC потребують ffmpeg, копії якого MDM не має для 32-розрядної Windows: виберіть свій власний за допомогою Допоміжних програм...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Найкращі якості, MP3, Opus і FLAC потребують ffmpeg, копії якого SDM не має для 32-розрядної Windows: виберіть свій власний за допомогою Допоміжних програм...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7366,7 +7366,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	Не вдалося зберегти список завантажень: {error}. Зміни зберігаються, поки працює MDM.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	Не вдалося зберегти список завантажень: {error}. Зміни зберігаються, поки працює SDM.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	Менеджер завантажень, який ви вже знаєте, перероблений для прискорення. Безкоштовний і з відкритим вихідним кодом за ліцензією GNU GPL, версія 3 або пізніша. Відео знаходяться за допомогою yt-dlp; торренти працюють на librqbit.
@@ -7376,14 +7376,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	Завантажений ffmpeg не є збіркою, зазначеною в списку перевірених збірок MDM, тому його не було встановлено
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	Завантажений ffmpeg не є збіркою, зазначеною в списку перевірених збірок SDM, тому його не було встановлено
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	завантажена програма не відповідає підписаній контрольній сумі
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	Завантажений програмний візуалізатор не є збіркою, зазначеною у списку перевірених збірок MDM, тому його не встановлено
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	Завантажений програмний візуалізатор не є збіркою, зазначеною у списку перевірених збірок SDM, тому його не встановлено
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7637,7 +7637,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	сайт надіслав вебсторінку замість файлу (сторінку очікування, капчу або сторінку входу): відкрийте посилання у своєму браузері, завершіть там, і завантаження повернеться до MDM
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	сайт надіслав вебсторінку замість файлу (сторінку очікування, капчу або сторінку входу): відкрийте посилання у своєму браузері, завершіть там, і завантаження повернеться до SDM
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7672,27 +7672,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	Сертифікат сайту не довірений ні yt-dlp, ні цим комп'ютером: можливо, заважає вебфільтр антивірусу або проксі, який читає HTTPS. Вимкніть сканування HTTPS або додайте його сертифікат до комп'ютера, потім знову перегляньте сторінку.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	термін дії сертифіката безпеки сайту закінчився {date}, тому MDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	термін дії сертифіката безпеки сайту закінчився {date}, тому SDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	термін дії сертифіката безпеки сайту закінчився, тому MDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	термін дії сертифіката безпеки сайту закінчився, тому SDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	сертифікат безпеки сайту призначений для іншої назви сайту, тому MDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	сертифікат безпеки сайту призначений для іншої назви сайту, тому SDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	сертифікат безпеки сайту є самопідписаним, тому MDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	сертифікат безпеки сайту є самопідписаним, тому SDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	сертифікат безпеки сайту не призначений для вебсайтів, тому MDM не може бути впевнений, що це справжній сайт
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	сертифікат безпеки сайту не призначений для вебсайтів, тому SDM не може бути впевнений, що це справжній сайт
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	сертифікат безпеки сайту не є довіреним (він самопідписаний або від невідомого видавця), тому MDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	сертифікат безпеки сайту не є довіреним (він самопідписаний або від невідомого видавця), тому SDM не може бути впевнений, що це справжній сайт (ваш браузер також попереджає про це)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7700,11 +7700,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	сертифікат безпеки сайту було відхилено з іншої причини, тому MDM не може бути впевнений, що це справжній сайт
+	the site's security certificate was refused, so MDM can't be sure it's the real site	сертифікат безпеки сайту було відхилено з іншої причини, тому SDM не може бути впевнений, що це справжній сайт
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	сертифікат безпеки сайту було відкликано його видавцем, тому MDM не довірятиме йому
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	сертифікат безпеки сайту було відкликано його видавцем, тому SDM не довірятиме йому
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7712,7 +7712,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Системна зв’язка ключів заблокована, і MDM її не розблоковує, тому дані для входу та паролі зберігаються в налаштуваннях MDM, які можете прочитати лише ви.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Системна зв’язка ключів заблокована, і SDM її не розблоковує, тому дані для входу та паролі зберігаються в налаштуваннях SDM, які можете прочитати лише ви.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7894,7 +7894,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	цей файл упакований таким чином, що MDM не може розпакувати його з сервера ({method}): завантажте весь архів
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	цей файл упакований таким чином, що SDM не може розпакувати його з сервера ({method}): завантажте весь архів
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7936,7 +7936,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	це не ZIP-архів, який MDM може переглядати на сервері: завантажте весь файл
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	це не ZIP-архів, який SDM може переглядати на сервері: завантажте весь файл
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -7998,7 +7998,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Цей сайт дозволяє переглядати відео лише авторизованим користувачам. Увійдіть до нього за допомогою браузера MDM, а потім повторіть спробу.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Цей сайт дозволяє переглядати відео лише авторизованим користувачам. Увійдіть до нього за допомогою браузера SDM, а потім повторіть спробу.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8083,7 +8083,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	Через {service}: служба завантажує торрент, а потім MDM завантажує його файли
+	Through {service}: the service downloads the torrent, then MDM its files	Через {service}: служба завантажує торрент, а потім SDM завантажує його файли
 #. text in the Scheduler window
 #, machine
 	Thursday	Четвер
@@ -8372,7 +8372,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	Введіть цей код на {page} і дозвольте MDM; очікування (термін дії коду закінчується через {time}).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	Введіть цей код на {page} і дозвольте SDM; очікування (термін дії коду закінчується через {time}).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8437,7 +8437,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	До перезапуску MDM
+	Until MDM restarts	До перезапуску SDM
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8563,13 +8563,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	Використати власну копію MDM
+	Use MDM's own copy	Використати власну копію SDM
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	Використовувати власну копію {name} від MDM
+	Use MDM's own copy of {name}	Використовувати власну копію {name} від SDM
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8928,7 +8928,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Диспетчер облікових даних Windows не відповів, тому дані для входу та паролі зберігаються в налаштуваннях MDM, зашифрованих для вашого облікового запису Windows.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Диспетчер облікових даних Windows не відповів, тому дані для входу та паролі зберігаються в налаштуваннях SDM, зашифрованих для вашого облікового запису Windows.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8963,7 +8963,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	Неправильний код. Покажіть новий код у MDM і спробуйте ще раз.
+	Wrong code. Show a new code in MDM and try again.	Неправильний код. Покажіть новий код у SDM і спробуйте ще раз.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9025,7 +9025,7 @@
 	Your browser	Ваш браузер
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	MDM не розпізнає ваш браузер за замовчуванням: поточний User-Agent Chrome
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	SDM не розпізнає ваш браузер за замовчуванням: поточний User-Agent Chrome
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9042,7 +9042,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	Ваша програма ({version}) застаріла: MDM потрібна версія {oldest} або новіша
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	Ваша програма ({version}) застаріла: SDM потрібна версія {oldest} або новіша
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9066,7 +9066,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp також читає власні файли конфігурації (у Windows %APPDATA%\\yt-dlp\\config.txt, у Linux та macOS ~/.config/yt-dlp/config). Більшість того, що вибирає MDM, папка, назва та якість, все ще переважає, але параметри, які пропускають або фільтрують відео, також застосовуються.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp також читає власні файли конфігурації (у Windows %APPDATA%\\yt-dlp\\config.txt, у Linux та macOS ~/.config/yt-dlp/config). Більшість того, що вибирає SDM, папка, назва та якість, все ще переважає, але параметри, які пропускають або фільтрують відео, також застосовуються.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9185,7 +9185,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} створено пару. Тепер він може керувати MDM.
+	{device} is paired. It can control MDM now.	{device} створено пару. Тепер він може керувати SDM.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9244,7 +9244,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} залишає цю чергу. Він залишається в «Завантаженнях», де ви можете запустити його самостійно.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} було переміщено в інше місце шляхом перетягування з MDM, і MDM не зміг дізнатися, куди. Шукайте його там, куди ви його перетягнули.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} було переміщено в інше місце шляхом перетягування з SDM, і SDM не зміг дізнатися, куди. Шукайте його там, куди ви його перетягнули.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9256,7 +9256,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: ці файли залишилися на диску, оскільки MDM їх не створював або їх використовує інше завантаження:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: ці файли залишилися на диску, оскільки SDM їх не створював або їх використовує інше завантаження:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9375,7 +9375,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} — це архів 7z або RAR. MDM розпаковує такі архіви за допомогою 7-Zip, який не встановлено.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} — це архів 7z або RAR. SDM розпаковує такі архіви за допомогою 7-Zip, який не встановлено.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9425,7 +9425,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} застаріла: MDM потрібна версія {oldest} або новіша
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} застаріла: SDM потрібна версія {oldest} або новіша
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9517,7 +9517,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, попередня копія MDM: Node.js замінить її під час наступного оновлення
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, попередня копія SDM: Node.js замінить її під час наступного оновлення
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9533,7 +9533,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} просить сповільнитися; MDM спробує знову через хвилину
+	{service} asks to slow down; MDM will try again in a minute	{service} просить сповільнитися; SDM спробує знову через хвилину
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9543,7 +9543,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} не може отримати цей торрент: його ніхто не роздає, або його посилання неможливо прочитати
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} не може зв’язатися з цим файловим хостом зараз; MDM спробує знову пізніше
+	{service} can't reach this file host right now; MDM will try again later	{service} не може зв’язатися з цим файловим хостом зараз; SDM спробує знову пізніше
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9582,7 +9582,7 @@
 	{service}: this needs a premium account	{service}: для цього потрібен преміум-обліковий запис
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: забагато завантажень одночасно через ваш обліковий запис; MDM спробує знову
+	{service}: too many downloads at once through your account; MDM will try again	{service}: забагато завантажень одночасно через ваш обліковий запис; SDM спробує знову
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9764,7 +9764,7 @@ extension	Add it from the Chrome Web Store	Додати з Chrome Web Store
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	Додано до MDM
+extension	Added to MDM	Додано до SDM
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10011,7 +10011,7 @@ extension	Forget	Забути
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	Отримати MDM
+extension	Get MDM	Отримати SDM
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10135,7 +10135,7 @@ extension	Looking up took too long	Пошук тривав надто довго
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM не відповідає
+extension	MDM didn't answer	SDM не відповідає
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10405,7 +10405,7 @@ extension	Send to Link grabber	Надіслати до Link grabber
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	Надсилання до MDM...
+extension	Sending to MDM...	Надсилання до SDM...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10486,7 +10486,7 @@ extension	Subtitles	Субтитри
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	Підтримати MDM
+extension	Support MDM	Підтримати SDM
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -10970,7 +10970,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	Застосовується під час наступного запуску MDM
+menu	Applies the next time MDM starts	Застосовується під час наступного запуску SDM
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11266,7 +11266,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL завис у граф�
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	Версія OpenGL на цьому комп’ютері надто стара для відображення MDM
+menu	OpenGL here is too old to draw MDM	Версія OpenGL на цьому комп’ютері надто стара для відображення SDM
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11374,7 +11374,7 @@ menu	Software (llvmpipe) draws from the next start	Програмний візу
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	Програмний візуалізатор (llvmpipe): жодна відеокарта тут не має драйвера для MDM
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	Програмний візуалізатор (llvmpipe): жодна відеокарта тут не має драйвера для SDM
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11396,7 +11396,7 @@ menu	Stop Download	Зупинити завантаження
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	Підтримати &MDM
+menu	Support &MDM	Підтримати &SDM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

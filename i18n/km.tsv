@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	បង្អួច «ការទាញយកបានបញ្ចប់» និងបង្អួចផ្សេងទៀតដែល MDM បើកដោយខ្លួនឯង នឹងរង់ចាំនៅពេលហ្គេមពេញអេក្រង់ កម្មវិធី ឬវីដេអូ ការបង្ហាញ ឬអេក្រង់ចាក់សោរកំពុងដំណើរការ ហើយនឹងបង្ហាញនៅពេលអ្នកត្រឡប់មកវិញ។ បង្អួចដែលអ្នកបើកដោយខ្លួនឯង និងតំណពីកម្មវិធីរុករករបស់អ្នក តែងតែបង្ហាញ។
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	បង្អួច «ការទាញយកបានបញ្ចប់» និងបង្អួចផ្សេងទៀតដែល SDM បើកដោយខ្លួនឯង នឹងរង់ចាំនៅពេលហ្គេមពេញអេក្រង់ កម្មវិធី ឬវីដេអូ ការបង្ហាញ ឬអេក្រង់ចាក់សោរកំពុងដំណើរការ ហើយនឹងបង្ហាញនៅពេលអ្នកត្រឡប់មកវិញ។ បង្អួចដែលអ្នកបើកដោយខ្លួនឯង និងតំណពីកម្មវិធីរុករករបស់អ្នក តែងតែបង្ហាញ។
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	សេវាកម្ម​ដឺប្រ៊ីដ​ទាញយក​តំណ​របស់​ម៉ាស៊ីន​ឯកសារ​ដោយ​ប្រើ​គណនី​បង់ប្រាក់​ផ្ទាល់ខ្លួន​របស់​អ្នក ហើយ​ផ្ដល់​តំណ​ផ្ទាល់​ទៅ MDM។ ប្រើ​តែ​គណនី​ផ្ទាល់ខ្លួន​របស់​អ្នក​ប៉ុណ្ណោះ៖ ការ​ចែករំលែក​គណនី ឬ​តំណ​របស់​វា​បំពាន​លក្ខខណ្ឌ​របស់​សេវាកម្ម ហើយ​អាច​បណ្ដាល​ឲ្យ​គណនី​ត្រូវ​បាន​ផ្អាក។ ការ​ទាញយក​ដែល​កម្មវិធី​រុករក​បាន​ចាប់ផ្ដើម​រួច​ហើយ​នៅ​តែ​ដដែល។
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	សេវាកម្ម​ដឺប្រ៊ីដ​ទាញយក​តំណ​របស់​ម៉ាស៊ីន​ឯកសារ​ដោយ​ប្រើ​គណនី​បង់ប្រាក់​ផ្ទាល់ខ្លួន​របស់​អ្នក ហើយ​ផ្ដល់​តំណ​ផ្ទាល់​ទៅ SDM។ ប្រើ​តែ​គណនី​ផ្ទាល់ខ្លួន​របស់​អ្នក​ប៉ុណ្ណោះ៖ ការ​ចែករំលែក​គណនី ឬ​តំណ​របស់​វា​បំពាន​លក្ខខណ្ឌ​របស់​សេវាកម្ម ហើយ​អាច​បណ្ដាល​ឲ្យ​គណនី​ត្រូវ​បាន​ផ្អាក។ ការ​ទាញយក​ដែល​កម្មវិធី​រុករក​បាន​ចាប់ផ្ដើម​រួច​ហើយ​នៅ​តែ​ដដែល។
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	ការផ្លាស់ទីត្រូវបានផ្អាកនៅពេល MDM បិទ៖ ការទាញយកស្ថិតនៅក្នុង {folder}
+	A move was cut short when MDM closed: the download is in {folder}	ការផ្លាស់ទីត្រូវបានផ្អាកនៅពេល SDM បិទ៖ ការទាញយកស្ថិតនៅក្នុង {folder}
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	បន្ថែមទៅ MDM
+	Add to MDM	បន្ថែមទៅ SDM
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	បានបន្ថែម។ MDM កំពុងអាន torrent៖ វានឹងចូលរួមក្នុងបញ្ជីក្នុងពេលបន្តិចទៀត។
+	Added. MDM is reading the torrent: it joins the list in a moment.	បានបន្ថែម។ SDM កំពុងអាន torrent៖ វានឹងចូលរួមក្នុងបញ្ជីក្នុងពេលបន្តិចទៀត។
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	ទាំងអស់ដែលអ្នកបង្ហោះបានផ្ដល់
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	ទាំងបីជាកម្មវិធីប្រភពបើកចំហ។ MDM ទាញយកពួកវាពីកំណែចេញផ្សាយផ្លូវការរបស់ពួកវា ដោយប្រើកម្មវិធីទាញយកផ្ទាល់ខ្លួន ហើយពិនិត្យហត្ថលេខារបស់ឯកសារនីមួយៗ មុនពេលដំណើរការឯកសារ។ ទំហំប្រហែល 140 MB ម្តងប៉ុណ្ណោះ។
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	ទាំងបីជាកម្មវិធីប្រភពបើកចំហ។ SDM ទាញយកពួកវាពីកំណែចេញផ្សាយផ្លូវការរបស់ពួកវា ដោយប្រើកម្មវិធីទាញយកផ្ទាល់ខ្លួន ហើយពិនិត្យហត្ថលេខារបស់ឯកសារនីមួយៗ មុនពេលដំណើរការឯកសារ។ ទំហំប្រហែល 140 MB ម្តងប៉ុណ្ណោះ។
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1251,7 +1251,7 @@
 	Bosnia and Herzegovina	បូស្នី និងហឺហ្សេហ្គោវីណា
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	ទាំងពីរជាប្រភពបើកចំហ។ MDM ទទួលបានពួកវាពីការចេញផ្សាយផ្លូវការរបស់ពួកគេជាមួយនឹងកម្មវិធីទាញយកផ្ទាល់ខ្លួនរបស់វា ហើយពិនិត្យមើលហត្ថលេខារបស់ឯកសារនីមួយៗ មុនពេលវាដំណើរការ។ ប្រហែល 100 MB តែម្ដង។
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	ទាំងពីរជាប្រភពបើកចំហ។ SDM ទទួលបានពួកវាពីការចេញផ្សាយផ្លូវការរបស់ពួកគេជាមួយនឹងកម្មវិធីទាញយកផ្ទាល់ខ្លួនរបស់វា ហើយពិនិត្យមើលហត្ថលេខារបស់ឯកសារនីមួយៗ មុនពេលវាដំណើរការ។ ប្រហែល 100 MB តែម្ដង។
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1473,15 +1473,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	ប្រសិនបើធីក ការចុចលើរូបតំណាង MDM បង្ហាញអ្វីដែលកំពុងទាញយក ជាមួយនឹងផ្អាក និងបោះបង់ ហើយការចុចពីរដងបើកបង្អួច។ ប្រសិនបើមិនធីក ការចុចបង្ហាញ ឬលាក់បង្អួច។
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	ប្រសិនបើធីក ការចុចលើរូបតំណាង SDM បង្ហាញអ្វីដែលកំពុងទាញយក ជាមួយនឹងផ្អាក និងបោះបង់ ហើយការចុចពីរដងបើកបង្អួច។ ប្រសិនបើមិនធីក ការចុចបង្ហាញ ឬលាក់បង្អួច។
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	នៅពេលធីក ការបិទបង្អួចនឹងរក្សា MDM ឱ្យដំណើរការ៖ វានឹងលាក់នៅក្នុងតំបន់ជូនដំណឹង ប្រសិនបើមាន ឬបង្រួមទៅរបារភារកិច្ច បើមិនដូច្នោះទេ ហើយការទាញយកនឹងបន្ត។ នៅពេលមិនធីក ការបិទបង្អួចនឹងចេញពី MDM។
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	នៅពេលធីក ការបិទបង្អួចនឹងរក្សា SDM ឱ្យដំណើរការ៖ វានឹងលាក់នៅក្នុងតំបន់ជូនដំណឹង ប្រសិនបើមាន ឬបង្រួមទៅរបារភារកិច្ច បើមិនដូច្នោះទេ ហើយការទាញយកនឹងបន្ត។ នៅពេលមិនធីក ការបិទបង្អួចនឹងចេញពី SDM។
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	នៅពេលធីក ការទាញយកពីបង្អួចឯកជនរបស់កម្មវិធីរុករកត្រូវបានរក្សាទុកក្នុងបញ្ជី ហើយនៅតែមាននៅពេល MDM ចាប់ផ្ដើមឡើងវិញ។ នៅពេលមិនធីក ពួកវាត្រូវបានរក្សាទុកក្នុងអង្គចងចាំតែប៉ុណ្ណោះ ហើយបាត់ទៅវិញនៅពេល MDM បិទ។ ឃុកឃីរបស់ពួកវា មិនត្រូវបានរក្សាទុកឡើយ។
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	នៅពេលធីក ការទាញយកពីបង្អួចឯកជនរបស់កម្មវិធីរុករកត្រូវបានរក្សាទុកក្នុងបញ្ជី ហើយនៅតែមាននៅពេល SDM ចាប់ផ្ដើមឡើងវិញ។ នៅពេលមិនធីក ពួកវាត្រូវបានរក្សាទុកក្នុងអង្គចងចាំតែប៉ុណ្ណោះ ហើយបាត់ទៅវិញនៅពេល SDM បិទ។ ឃុកឃីរបស់ពួកវា មិនត្រូវបានរក្សាទុកឡើយ។
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1867,7 +1867,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	មិនអាចពិនិត្យរកមើលបច្ចុប្បន្នភាពបានទេ៖ MDM នឹងព្យាយាមម្ដងទៀតនៅពេលក្រោយ
+	Couldn't check for updates: MDM tries again later	មិនអាចពិនិត្យរកមើលបច្ចុប្បន្នភាពបានទេ៖ SDM នឹងព្យាយាមម្ដងទៀតនៅពេលក្រោយ
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1914,13 +1914,13 @@
 	Customize "Download progress" dialog	ប្ដូរតាមបំណងប្រអប់ "វឌ្ឍនភាពទាញយក"
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	ប្ដូរតាមបំណងគ្រាប់ចុចដើម្បីការពារ ឬបង្ខំការទាញយកជាមួយ MDM
+	Customize keys to prevent or force downloading with MDM	ប្ដូរតាមបំណងគ្រាប់ចុចដើម្បីការពារ ឬបង្ខំការទាញយកជាមួយ SDM
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	ប្ដូរតាមបំណងផ្ទាំងទាញយក MDM នៅក្នុងកម្មវិធីរុករក
+	Customize MDM Download panels in browsers	ប្ដូរតាមបំណងផ្ទាំងទាញយក SDM នៅក្នុងកម្មវិធីរុករក
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	ប្ដូរតាមបំណងធាតុម៉ឺនុយ MDM នៅក្នុងម៉ឺនុយបរិបទនៃកម្មវិធីរុករក
+	Customize MDM menu items in context menu of browsers	ប្ដូរតាមបំណងធាតុម៉ឺនុយ SDM នៅក្នុងម៉ឺនុយបរិបទនៃកម្មវិធីរុករក
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2065,7 +2065,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	ឧបករណ៍ដែល MDM នេះផ្ញើទៅ៖
+	Devices this MDM sends to:	ឧបករណ៍ដែល SDM នេះផ្ញើទៅ៖
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2194,7 +2194,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	ការទាញយកបានបញ្ចប់ត្រូវបានផ្អាករហូតដល់ MDM ចាប់ផ្តើមឡើងវិញ
+	Download complete is snoozed until MDM restarts	ការទាញយកបានបញ្ចប់ត្រូវបានផ្អាករហូតដល់ SDM ចាប់ផ្តើមឡើងវិញ
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2358,11 +2358,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	កំពុងទាញយកច្បាប់ចម្លងរបស់ MDM...
+	Downloading MDM's own copy...	កំពុងទាញយកច្បាប់ចម្លងរបស់ SDM...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	កំពុងទាញយកច្បាប់ចម្លងរបស់ MDM... {percent}%
+	Downloading MDM's own copy... {percent}%	កំពុងទាញយកច្បាប់ចម្លងរបស់ SDM... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2414,7 +2414,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	ការទាញយកពីបង្អួចឯកជនរបស់កម្មវិធីរុករកនៅតែមានក្នុងបញ្ជីរបស់ MDM ដូចការទាញយកផ្សេងទៀតដែរ ទោះបីជា MDM ចាប់ផ្ដើមឡើងវិញក៏ដោយ។ ឃុកឃីរបស់វាមិនត្រូវបានរក្សាទុកទេ។ ដើម្បីរក្សាទុកការទាញយកទាំងនេះក្នុងអង្គចងចាំតែប៉ុណ្ណោះ សូមដោះធីក {options} → {general} → {checkbox}។
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	ការទាញយកពីបង្អួចឯកជនរបស់កម្មវិធីរុករកនៅតែមានក្នុងបញ្ជីរបស់ SDM ដូចការទាញយកផ្សេងទៀតដែរ ទោះបីជា SDM ចាប់ផ្ដើមឡើងវិញក៏ដោយ។ ឃុកឃីរបស់វាមិនត្រូវបានរក្សាទុកទេ។ ដើម្បីរក្សាទុកការទាញយកទាំងនេះក្នុងអង្គចងចាំតែប៉ុណ្ណោះ សូមដោះធីក {options} → {general} → {checkbox}។
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2449,14 +2449,14 @@
 	Drag the file into a folder or an app	អូសឯកសារទៅក្នុងថតឯកសារ ឬកម្មវិធី
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	បានអូសចេញពី «ការទាញយកបានបញ្ចប់» ហើយបានផ្លាស់ទីទៅទីតាំងដែល MDM មិនអាចស្វែងរកបាន
+	Dragged out of Download complete and moved to a place MDM couldn't learn	បានអូសចេញពី «ការទាញយកបានបញ្ចប់» ហើយបានផ្លាស់ទីទៅទីតាំងដែល SDM មិនអាចស្វែងរកបាន
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	បានអូសចេញពី «ការទាញយកបានបញ្ចប់» ហើយបានផ្លាស់ទីទៅ {folder}
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	បានអូសចេញពីបញ្ជី ហើយផ្លាស់ទីទៅកន្លែងដែល MDM មិនអាចដឹងបាន
+	Dragged out of the list and moved to a place MDM couldn't learn	បានអូសចេញពីបញ្ជី ហើយផ្លាស់ទីទៅកន្លែងដែល SDM មិនអាចដឹងបាន
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2539,7 +2539,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	បញ្ចប់ និងចាប់ផ្ដើម MDM ឡើងវិញ
+	End and restart MDM	បញ្ចប់ និងចាប់ផ្ដើម SDM ឡើងវិញ
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	បញ្ចូលតំណ magnet ឬជ្រើសរើសឯកសារ .torrent
@@ -3040,7 +3040,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	ពីបង្អួចឯកជន៖ រក្សាទុកក្នុងអង្គចងចាំតែប៉ុណ្ណោះ បាត់ពីបញ្ជីនៅពេល MDM បិទ
+	From a private window: in memory only, gone from the list when MDM closes	ពីបង្អួចឯកជន៖ រក្សាទុកក្នុងអង្គចងចាំតែប៉ុណ្ណោះ បាត់ពីបញ្ជីនៅពេល SDM បិទ
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3099,7 +3099,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	វិចិត្រសាលត្រូវការ gallery-dl ដែល MDM មិនទាន់អាចដំឡើងនៅលើទូរស័ព្ទបានទេ។ បន្ថែមរូបភាពជាឯកសារវិញ (បន្ថែមតំណ)។
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	វិចិត្រសាលត្រូវការ gallery-dl ដែល SDM មិនទាន់អាចដំឡើងនៅលើទូរស័ព្ទបានទេ។ បន្ថែមរូបភាពជាឯកសារវិញ (បន្ថែមតំណ)។
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3474,7 +3474,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram មិនបានផ្តល់វីដេអូនេះទេ៖ វាអាចចង់ឱ្យអ្នកចូលគណនី ឬវាកំពុងកំណត់សំណើមួយរយៈ។ សូមចូលគណនីជាមួយកម្មវិធីរុករករបស់ MDM ឬស្វែងរកវាម្តងទៀតនៅពេលក្រោយ។
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram មិនបានផ្តល់វីដេអូនេះទេ៖ វាអាចចង់ឱ្យអ្នកចូលគណនី ឬវាកំពុងកំណត់សំណើមួយរយៈ។ សូមចូលគណនីជាមួយកម្មវិធីរុករករបស់ SDM ឬស្វែងរកវាម្តងទៀតនៅពេលក្រោយ។
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3570,7 +3570,7 @@
 	It could not start: {error}	វាមិនអាចចាប់ផ្ដើមបានទេ៖ {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	វាមិនឆ្លើយតបទេ។ សូមពិនិត្យមើលថា MDM កំពុងដំណើរការនៅទីនោះ នៅលើបណ្តាញតែមួយ។
+	it does not answer. Check that MDM runs there, on the same network.	វាមិនឆ្លើយតបទេ។ សូមពិនិត្យមើលថា SDM កំពុងដំណើរការនៅទីនោះ នៅលើបណ្តាញតែមួយ។
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3586,7 +3586,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	វាមិនមែនជាបណ្ណសារដែល MDM ពន្លាបានទេ
+	it is not an archive MDM extracts	វាមិនមែនជាបណ្ណសារដែល SDM ពន្លាបានទេ
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3626,7 +3626,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	វាអាចបន្ថែមក្រុមនៃឈ្មោះឯកសារតាមលំដាប់លំដោយ ដូចជា img001.jpg, img002.jpg, ជាដើម,\nimg100.jpg ទៅក្នុងជួរទាញយក MDM។ ប្រើសញ្ញាផ្កាយសម្រាប់លំនាំឈ្មោះឯកសារ។
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	វាអាចបន្ថែមក្រុមនៃឈ្មោះឯកសារតាមលំដាប់លំដោយ ដូចជា img001.jpg, img002.jpg, ជាដើម,\nimg100.jpg ទៅក្នុងជួរទាញយក SDM។ ប្រើសញ្ញាផ្កាយសម្រាប់លំនាំឈ្មោះឯកសារ។
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3730,7 +3730,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	រក្សាទុកកម្មវិធីជំនួយរបស់ MDM ឱ្យទាន់សម័យដោយស្វ័យប្រវត្តិ
+	Keep MDM's helpers up to date automatically	រក្សាទុកកម្មវិធីជំនួយរបស់ SDM ឱ្យទាន់សម័យដោយស្វ័យប្រវត្តិ
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3738,7 +3738,7 @@
 #. text in the Options window
 #. checkbox: closing keeps MDM running, in the notification area when available or else the taskbar, instead of quitting
 #, machine
-	Keep running when closing the window	រក្សា MDM ឱ្យដំណើរការនៅពេលបិទបង្អួច
+	Keep running when closing the window	រក្សា SDM ឱ្យដំណើរការនៅពេលបិទបង្អួច
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #, machine
 	Keep sharing torrents after they finish	បន្តចែករំលែក torrents បន្ទាប់ពីពួកវាបញ្ចប់
@@ -3835,7 +3835,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	អនុញ្ញាតឱ្យទូរសព្ទ និងកុំព្យូទ័រនៅលើបណ្ដាញមូលដ្ឋានគ្រប់គ្រង MDM
+	Let phones and computers on the local network control MDM	អនុញ្ញាតឱ្យទូរសព្ទ និងកុំព្យូទ័រនៅលើបណ្ដាញមូលដ្ឋានគ្រប់គ្រង SDM
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4100,7 +4100,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	អ្នកចែករំលែកជាច្រើនប្រើតែ uTP ប៉ុណ្ណោះ។ បើគ្មានវាទេ MDM មិនអាចភ្ជាប់ទៅពួកគេបានទេ។
+	Many peers take only uTP. Without it, MDM can't reach them.	អ្នកចែករំលែកជាច្រើនប្រើតែ uTP ប៉ុណ្ណោះ។ បើគ្មានវាទេ SDM មិនអាចភ្ជាប់ទៅពួកគេបានទេ។
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4162,102 +4162,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM មិនអាចទៅដល់នៅលើបណ្ដាញឥឡូវនេះទេ៖ ជម្រើស → ពីចម្ងាយ ប្រាប់ពីមូលហេតុ។
+	MDM can't be reached on the network now: Options → Remote says why.	SDM មិនអាចទៅដល់នៅលើបណ្ដាញឥឡូវនេះទេ៖ ជម្រើស → ពីចម្ងាយ ប្រាប់ពីមូលហេតុ។
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM មិនអាចទាញយកអាសយដ្ឋាននេះបានទេ។
+	MDM cannot download this address.	SDM មិនអាចទាញយកអាសយដ្ឋាននេះបានទេ។
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM មិនអាចបន្ថែមវាបានទេ។
+	MDM could not add it.	SDM មិនអាចបន្ថែមវាបានទេ។
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM មិនអាចធ្វើវាបានទេ។
+	MDM could not do it.	SDM មិនអាចធ្វើវាបានទេ។
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM មិនបានបង្កើតឯកសារទាំងនេះទេ។ ការចាប់ផ្ដើម torrent អាចប្ដូរទំហំឯកសារ និងជំនួសខ្លឹមសាររបស់វា រួមទាំងឯកសារដែលមិនបានធីក ប៉ុន្តែចែករំលែកបំណែកជាមួយឯកសារផ្សេង។ តើអ្នកចង់ប្រើឯកសារទាំងនេះសម្រាប់ torrent នេះឬទេ?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM មិនបានបង្កើតឯកសារទាំងនេះទេ។ ការចាប់ផ្ដើម torrent អាចប្ដូរទំហំឯកសារ និងជំនួសខ្លឹមសាររបស់វា រួមទាំងឯកសារដែលមិនបានធីក ប៉ុន្តែចែករំលែកបំណែកជាមួយឯកសារផ្សេង។ តើអ្នកចង់ប្រើឯកសារទាំងនេះសម្រាប់ torrent នេះឬទេ?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM មិនឆ្លើយតបទេ។ ពិនិត្យមើលថាវាដំណើរការហើយនៅលើបណ្ដាញដូចគ្នា។
+	MDM does not answer. Check that it is running and on the same network.	SDM មិនឆ្លើយតបទេ។ ពិនិត្យមើលថាវាដំណើរការហើយនៅលើបណ្ដាញដូចគ្នា។
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM មិនឆ្លើយតបទេ។ កំពុងព្យាយាមម្ដងទៀត...
+	MDM does not answer. Trying again...	SDM មិនឆ្លើយតបទេ។ កំពុងព្យាយាមម្ដងទៀត...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM ទាញយកច្បាប់ចម្លងផ្ទាល់ខ្លួនរបស់កម្មវិធីទាំងនេះ ដែលបានពិនិត្យប្រឆាំងនឹងហត្ថលេខារបស់អ្នកបោះពុម្ពផ្សាយរបស់ពួកគេ ហើយរក្សាវាឱ្យទាន់សម័យ។
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM ទាញយកច្បាប់ចម្លងផ្ទាល់ខ្លួនរបស់កម្មវិធីទាំងនេះ ដែលបានពិនិត្យប្រឆាំងនឹងហត្ថលេខារបស់អ្នកបោះពុម្ពផ្សាយរបស់ពួកគេ ហើយរក្សាវាឱ្យទាន់សម័យ។
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM គ្មានច្បាប់ចម្លងសម្រាប់ប្រព័ន្ធនេះទេ៖ ដំឡើងវា ឬប្រើកម្មវិធីផ្សេងទៀត
+	MDM has no copy for this system: install it, or use another program	SDM គ្មានច្បាប់ចម្លងសម្រាប់ប្រព័ន្ធនេះទេ៖ ដំឡើងវា ឬប្រើកម្មវិធីផ្សេងទៀត
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM មិនមានច្បាប់ចម្លងសម្រាប់ប្រព័ន្ធនេះទេ៖ សូមដំឡើង Node.js ឬ Deno ឬប្រើកម្មវិធីផ្សេងទៀត
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM មិនមានច្បាប់ចម្លងសម្រាប់ប្រព័ន្ធនេះទេ៖ សូមដំឡើង Node.js ឬ Deno ឬប្រើកម្មវិធីផ្សេងទៀត
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM គ្មានថតទិន្នន័យទេ
+	MDM has no data folder	SDM គ្មានថតទិន្នន័យទេ
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM មិនបង្ហាញលេខកូដឥឡូវនេះទេ។ សូមចុច ផ្គូផ្គងឧបករណ៍ នៅទីនោះជាមុនសិន។
+	MDM shows no code now. Click Pair a device there first.	SDM មិនបង្ហាញលេខកូដឥឡូវនេះទេ។ សូមចុច ផ្គូផ្គងឧបករណ៍ នៅទីនោះជាមុនសិន។
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	កម្មវិធីរុករករបស់ MDM មិនទាន់បានចូលគណនី {site} នៅឡើយទេ។ សូមចូលគណនីនៅទីនោះ រួចចុច បានចូលគណនី, ព្យាយាមម្តងទៀត។
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	កម្មវិធីរុករករបស់ SDM មិនទាន់បានចូលគណនី {site} នៅឡើយទេ។ សូមចូលគណនីនៅទីនោះ រួចចុច បានចូលគណនី, ព្យាយាមម្តងទៀត។
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	មិនអាចអានបញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ MDM បានទេ ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	មិនអាចអានបញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ SDM បានទេ ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	មិនអាចទាញយកបញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ MDM បានទេ៖ {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	មិនអាចទាញយកបញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ SDM បានទេ៖ {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	បញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ MDM មិនមានសម្រាប់កុំព្យូទ័រនេះទេ
+	MDM's list of checked ffmpeg builds has none for this computer	បញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ SDM មិនមានសម្រាប់កុំព្យូទ័រនេះទេ
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	បញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ MDM ចាស់ជាងបញ្ជីដែលបានប្រើរួចហើយ ដូច្នេះ ffmpeg មិនត្រូវបានដំឡើងទេ
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	បញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ SDM ចាស់ជាងបញ្ជីដែលបានប្រើរួចហើយ ដូច្នេះ ffmpeg មិនត្រូវបានដំឡើងទេ
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	បញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ MDM មិនត្រូវបានចុះហត្ថលេខាដោយគន្លឹះរបស់ MDM ទេ ដូច្នេះ ffmpeg មិនត្រូវបានដំឡើងទេ
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	បញ្ជី build ffmpeg ដែលបានពិនិត្យរបស់ SDM មិនត្រូវបានចុះហត្ថលេខាដោយគន្លឹះរបស់ SDM ទេ ដូច្នេះ ffmpeg មិនត្រូវបានដំឡើងទេ
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	មិនអាចអានបញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល MDM បានពិនិត្យបានទេ ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	មិនអាចអានបញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល SDM បានពិនិត្យបានទេ ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	មិនអាចទាញយកបញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល MDM បានពិនិត្យបានទេ៖ {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	មិនអាចទាញយកបញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល SDM បានពិនិត្យបានទេ៖ {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	បញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល MDM បានពិនិត្យគ្មានកម្មវិធីសម្រាប់កុំព្យូទ័រនេះទេ
+	MDM's list of checked software renderers has none for this computer	បញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល SDM បានពិនិត្យគ្មានកម្មវិធីសម្រាប់កុំព្យូទ័រនេះទេ
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	បញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល MDM បានពិនិត្យចាស់ជាងបញ្ជីដែលបានប្រើរួចហើយ ដូច្នេះគ្មានអ្វីត្រូវបានដំឡើងទេ
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	បញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល SDM បានពិនិត្យចាស់ជាងបញ្ជីដែលបានប្រើរួចហើយ ដូច្នេះគ្មានអ្វីត្រូវបានដំឡើងទេ
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	បញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល MDM បានពិនិត្យមិនត្រូវបានចុះហត្ថលេខាដោយសោរបស់ MDM ទេ ដូច្នេះគ្មានអ្វីត្រូវបានដំឡើងទេ
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	បញ្ជីកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែល SDM បានពិនិត្យមិនត្រូវបានចុះហត្ថលេខាដោយសោរបស់ SDM ទេ ដូច្នេះគ្មានអ្វីត្រូវបានដំឡើងទេ
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	របស់ MDM ផ្ទាល់
+	MDM's own	របស់ SDM ផ្ទាល់
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4291,7 +4291,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	បានដំឡើងកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីរបស់ Mesa។ MDM នឹងប្រើវាចាប់ពីការចាប់ផ្តើមលើកក្រោយ។
+	Mesa's software renderer is installed. MDM draws with it from its next start.	បានដំឡើងកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីរបស់ Mesa។ SDM នឹងប្រើវាចាប់ពីការចាប់ផ្តើមលើកក្រោយ។
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4718,7 +4718,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	រកមិនឃើញកម្មវិធីរុករកដែល MDM អាចភ្ជាប់បាន
+	No browser MDM can connect to was found	រកមិនឃើញកម្មវិធីរុករកដែល SDM អាចភ្ជាប់បាន
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4804,7 +4804,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	កាតក្រាហ្វិកនៅទីនេះគ្មានកម្មវិធីបញ្ជាដែល MDM អាចប្រើដើម្បីគូរបង្អួចបានទេ ដូច្នេះកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីរបស់ Windows (WARP) គូរបង្អួចរបស់វា ហើយធ្វើឱ្យប្រព័ន្ធដំណើរការរវល់។ កម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីរបស់ Mesa (llvmpipe) គូរបង្អួចទាំងនោះដោយប្រើធនធានប្រព័ន្ធដំណើរការតិចជាងច្រើន។ តើអ្នកចង់ទាញយកវាម្តង ({size}, ពីការបង្កើតរបស់ Mesa នៅលើ GitHub) ឬទេ? MDM នឹងប្រើវាចាប់ពីការចាប់ផ្តើមលើកក្រោយ។
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	កាតក្រាហ្វិកនៅទីនេះគ្មានកម្មវិធីបញ្ជាដែល SDM អាចប្រើដើម្បីគូរបង្អួចបានទេ ដូច្នេះកម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីរបស់ Windows (WARP) គូរបង្អួចរបស់វា ហើយធ្វើឱ្យប្រព័ន្ធដំណើរការរវល់។ កម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីរបស់ Mesa (llvmpipe) គូរបង្អួចទាំងនោះដោយប្រើធនធានប្រព័ន្ធដំណើរការតិចជាងច្រើន។ តើអ្នកចង់ទាញយកវាម្តង ({size}, ពីការបង្កើតរបស់ Mesa នៅលើ GitHub) ឬទេ? SDM នឹងប្រើវាចាប់ពីការចាប់ផ្តើមលើកក្រោយ។
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4871,7 +4871,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	គ្មាន keyring ប្រព័ន្ធណាមួយឆ្លើយតបទេ ដូច្នេះព័ត៌មានចូល និងពាក្យសម្ងាត់ត្រូវបានរក្សាទុកក្នុងការកំណត់របស់ MDM ដែលមានតែអ្នកប៉ុណ្ណោះអាចអានបាន។
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	គ្មាន keyring ប្រព័ន្ធណាមួយឆ្លើយតបទេ ដូច្នេះព័ត៌មានចូល និងពាក្យសម្ងាត់ត្រូវបានរក្សាទុកក្នុងការកំណត់របស់ SDM ដែលមានតែអ្នកប៉ុណ្ណោះអាចអានបាន។
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5115,7 +5115,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	បិទ៖ គ្មានអ្វីនៅលើបណ្ដាញអាចទៅដល់ MDM បានទេ។
+	Off: nothing on the network can reach MDM.	បិទ៖ គ្មានអ្វីនៅលើបណ្ដាញអាចទៅដល់ SDM បានទេ។
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5196,7 +5196,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	ពាក្យសម្ងាត់មួយក្នុងមួយជួរ។ សាកល្បងតាមលំដាប់នេះលើបណ្ណសារដែលបានអ៊ិនគ្រីប មុនពេល MDM សួររកពាក្យសម្ងាត់។ ពាក្យសម្ងាត់ដែលត្រូវគ្នានឹងផ្លាស់ទីទៅខាងលើ។
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	ពាក្យសម្ងាត់មួយក្នុងមួយជួរ។ សាកល្បងតាមលំដាប់នេះលើបណ្ណសារដែលបានអ៊ិនគ្រីប មុនពេល SDM សួររកពាក្យសម្ងាត់។ ពាក្យសម្ងាត់ដែលត្រូវគ្នានឹងផ្លាស់ទីទៅខាងលើ។
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	ការទាញយកម្ដង
@@ -5227,7 +5227,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	មានតែឧបករណ៍ដែលបានផ្គូផ្គងប៉ុណ្ណោះដែលឃើញ ឬផ្លាស់ប្ដូរអ្វីទាំងអស់។ លើកទីមួយ កម្មវិធីរុករករបស់ទូរសព្ទនឹងព្រមានអំពីវិញ្ញាបនបត្រផ្ទាល់ខ្លួនរបស់ MDM៖ ស្នាមម្រាមដៃរបស់វាគឺជាអ្វីដែលនៅខាងលើ។
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	មានតែឧបករណ៍ដែលបានផ្គូផ្គងប៉ុណ្ណោះដែលឃើញ ឬផ្លាស់ប្ដូរអ្វីទាំងអស់។ លើកទីមួយ កម្មវិធីរុករករបស់ទូរសព្ទនឹងព្រមានអំពីវិញ្ញាបនបត្រផ្ទាល់ខ្លួនរបស់ SDM៖ ស្នាមម្រាមដៃរបស់វាគឺជាអ្វីដែលនៅខាងលើ។
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5664,7 +5664,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	កម្មវិធីដែលបង្កើតឡើងសម្រាប់ aria2 (AriaNg, កម្មវិធីបន្ថែមកម្មវិធីរុករកដែលផ្ញើការទាញយកទៅ aria2, scripts) អាចផ្ញើការទាញយករបស់ពួកគេទៅ MDM បាន។ ផ្តល់ឱ្យពួកគេនូវអាសយដ្ឋាន និងលេខសម្ងាត់ខាងក្រោម។
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	កម្មវិធីដែលបង្កើតឡើងសម្រាប់ aria2 (AriaNg, កម្មវិធីបន្ថែមកម្មវិធីរុករកដែលផ្ញើការទាញយកទៅ aria2, scripts) អាចផ្ញើការទាញយករបស់ពួកគេទៅ SDM បាន។ ផ្តល់ឱ្យពួកគេនូវអាសយដ្ឋាន និងលេខសម្ងាត់ខាងក្រោម។
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5957,7 +5957,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	ចាប់ផ្ដើម MDM ឡើងវិញ
+	Restart MDM	ចាប់ផ្ដើម SDM ឡើងវិញ
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	ស្ដារប្រភេទដែលបានបង្កើតឡើង
@@ -6233,7 +6233,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	ផ្ញើការទាញយកទៅទូរស័ព្ទ ឬកុំព្យូទ័រផ្សេងទៀតដែលមាន MDM នៅលើបណ្តាញនេះ។ នៅលើឧបករណ៍នោះ សូមបើក Remote ហើយចុច Pair a device បន្ទាប់មកវាយកូដរបស់វានៅទីនេះ។
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	ផ្ញើការទាញយកទៅទូរស័ព្ទ ឬកុំព្យូទ័រផ្សេងទៀតដែលមាន SDM នៅលើបណ្តាញនេះ។ នៅលើឧបករណ៍នោះ សូមបើក Remote ហើយចុច Pair a device បន្ទាប់មកវាយកូដរបស់វានៅទីនេះ។
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6515,11 +6515,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	ចូលទៅ {site} ក្នុងកម្មវិធីរុករករបស់ MDM រួចត្រឡប់មកវិញ ហើយចុច បានចូល សូមព្យាយាមម្ដងទៀត។ MDM យកតែខូគីរបស់គេហទំព័រនោះប៉ុណ្ណោះ មិនមែនពាក្យសម្ងាត់របស់អ្នកទេ។
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	ចូលទៅ {site} ក្នុងកម្មវិធីរុករករបស់ SDM រួចត្រឡប់មកវិញ ហើយចុច បានចូល សូមព្យាយាមម្ដងទៀត។ SDM យកតែខូគីរបស់គេហទំព័រនោះប៉ុណ្ណោះ មិនមែនពាក្យសម្ងាត់របស់អ្នកទេ។
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	ចូលដោយប្រើកម្មវិធីរុករករបស់ MDM
+	Sign in with MDM's browser	ចូលដោយប្រើកម្មវិធីរុករករបស់ SDM
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6563,19 +6563,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	ចាប់តាំងពី {date}៖ MDM ព្យាយាមម្ដងទៀតបន្ទាប់ពីការអាប់ដេតកម្មវិធីបញ្ជា
+	Since {date}: MDM tries it again after a driver update	ចាប់តាំងពី {date}៖ SDM ព្យាយាមម្ដងទៀតបន្ទាប់ពីការអាប់ដេតកម្មវិធីបញ្ជា
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	ចាប់តាំងពី {date}៖ MDM ព្យាយាមម្ដងទៀតនៅពេលចាប់ផ្ដើមបន្ទាប់
+	Since {date}: MDM tries it again at its next start	ចាប់តាំងពី {date}៖ SDM ព្យាយាមម្ដងទៀតនៅពេលចាប់ផ្ដើមបន្ទាប់
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	ចាប់តាំងពី {date}៖ MDM ព្យាយាមម្ដងទៀតនៅថ្ងៃ {retry}
+	Since {date}: MDM tries it again on {retry}	ចាប់តាំងពី {date}៖ SDM ព្យាយាមម្ដងទៀតនៅថ្ងៃ {retry}
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	ចាប់តាំងពី {date}៖ MDM ព្យាយាមម្ដងទៀតនៅថ្ងៃ {retry} ឬបន្ទាប់ពីការអាប់ដេតកម្មវិធីបញ្ជា
+	Since {date}: MDM tries it again on {retry}, or after a driver update	ចាប់តាំងពី {date}៖ SDM ព្យាយាមម្ដងទៀតនៅថ្ងៃ {retry} ឬបន្ទាប់ពីការអាប់ដេតកម្មវិធីបញ្ជា
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6632,7 +6632,7 @@
 	Sites Logins	ការចូលគេហទំព័រ
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	គេហទំព័រផ្ញើគុណភាពល្អបំផុតរបស់ពួកគេជាវីដេអូ និងសំឡេងដាច់ដោយឡែក ហើយ ffmpeg ភ្ជាប់ពួកវា។ នៅលើប្រព័ន្ធនេះ MDM ប្រើរបស់អ្នក៖ ដំឡើង ffmpeg ជាមួយកម្មវិធីគ្រប់គ្រងកញ្ចប់របស់អ្នក។
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	គេហទំព័រផ្ញើគុណភាពល្អបំផុតរបស់ពួកគេជាវីដេអូ និងសំឡេងដាច់ដោយឡែក ហើយ ffmpeg ភ្ជាប់ពួកវា។ នៅលើប្រព័ន្ធនេះ SDM ប្រើរបស់អ្នក៖ ដំឡើង ffmpeg ជាមួយកម្មវិធីគ្រប់គ្រងកញ្ចប់របស់អ្នក។
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	គេហទំព័រផ្ញើគុណភាពល្អបំផុតរបស់ពួកគេជាវីដេអូ និងសំឡេងដាច់ដោយឡែក។ ffmpeg ដាក់ពួកវាបញ្ចូលគ្នាទៅក្នុងឯកសារមួយដែលចាក់បានគ្រប់ទីកន្លែង។
@@ -7053,7 +7053,7 @@
 	Sunday	ថ្ងៃអាទិត្យ
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	គាំទ្រ MDM នៅលើ GitHub Sponsors
+	Support MDM on GitHub Sponsors	គាំទ្រ SDM នៅលើ GitHub Sponsors
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7227,7 +7227,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	គុណភាពល្អបំផុត MP3, Opus និង FLAC ត្រូវការ ffmpeg ដែល MDM គ្មានច្បាប់ចម្លងសម្រាប់ Windows 32-bit ទេ៖ ជ្រើសរើសដោយខ្លួនឯងជាមួយ Helpers...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	គុណភាពល្អបំផុត MP3, Opus និង FLAC ត្រូវការ ffmpeg ដែល SDM គ្មានច្បាប់ចម្លងសម្រាប់ Windows 32-bit ទេ៖ ជ្រើសរើសដោយខ្លួនឯងជាមួយ Helpers...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7366,7 +7366,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	មិនអាចរក្សាទុកបញ្ជីទាញយកបានទេ៖ {error}។ ការផ្លាស់ប្តូរនឹងត្រូវបានរក្សាទុកខណៈពេល MDM កំពុងដំណើរការ។
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	មិនអាចរក្សាទុកបញ្ជីទាញយកបានទេ៖ {error}។ ការផ្លាស់ប្តូរនឹងត្រូវបានរក្សាទុកខណៈពេល SDM កំពុងដំណើរការ។
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	កម្មវិធីគ្រប់គ្រងការទាញយកដែលអ្នកស្គាល់ស្រាប់ ត្រូវបានបង្កើតឡើងវិញឱ្យលឿនជាងមុន។ ឥតគិតថ្លៃ និងប្រភពបើកចំហក្រោមអាជ្ញាបណ្ណ GNU GPL កំណែ 3 ឬខ្ពស់ជាងនេះ។ វីដេអូត្រូវបានស្វែងរកដោយ yt-dlp; torrent ដំណើរការលើ librqbit។
@@ -7376,14 +7376,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg ដែលបានទាញយកមិនមែនជា build ដែលមានឈ្មោះនៅក្នុងបញ្ជី build ដែលបានពិនិត្យរបស់ MDM ទេ ដូច្នេះវាត្រូវបានលុបចោល
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg ដែលបានទាញយកមិនមែនជា build ដែលមានឈ្មោះនៅក្នុងបញ្ជី build ដែលបានពិនិត្យរបស់ SDM ទេ ដូច្នេះវាត្រូវបានលុបចោល
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	កម្មវិធីដែលបានទាញយកមិនត្រូវគ្នានឹងលេខត្រួតពិនិត្យដែលបានចុះហត្ថលេខារបស់វាទេ
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	កម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែលបានទាញយកមិនមែនជាកំណែដែលមានឈ្មោះក្នុងបញ្ជីកំណែដែល MDM បានពិនិត្យទេ ដូច្នេះវាមិនត្រូវបានដំឡើងទេ
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	កម្មវិធីបង្ហាញក្រាហ្វិកតាមកម្មវិធីដែលបានទាញយកមិនមែនជាកំណែដែលមានឈ្មោះក្នុងបញ្ជីកំណែដែល SDM បានពិនិត្យទេ ដូច្នេះវាមិនត្រូវបានដំឡើងទេ
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7637,7 +7637,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	គេហទំព័របានផ្ញើទំព័របណ្ដាញជំនួសឱ្យឯកសារ (ទំព័ររង់ចាំ, captcha ឬការចូល): បើកតំណក្នុងកម្មវិធីរុករករបស់អ្នក, បញ្ចប់នៅទីនោះ, ហើយការទាញយកនឹងត្រឡប់មក MDM វិញ
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	គេហទំព័របានផ្ញើទំព័របណ្ដាញជំនួសឱ្យឯកសារ (ទំព័ររង់ចាំ, captcha ឬការចូល): បើកតំណក្នុងកម្មវិធីរុករករបស់អ្នក, បញ្ចប់នៅទីនោះ, ហើយការទាញយកនឹងត្រឡប់មក SDM វិញ
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7672,27 +7672,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	វិញ្ញាបនបត្ររបស់គេហទំព័រមិនត្រូវបានជឿទុកចិត្តដោយ yt-dlp ឬដោយកុំព្យូទ័រនេះទេ៖ តម្រងគេហទំព័ររបស់កំចាត់មេរោគ ឬ proxy ដែលអាន HTTPS អាចនឹងរារាំង។ បិទការស្កេន HTTPS របស់វា ឬបន្ថែមវិញ្ញាបនបត្ររបស់វាទៅក្នុងកុំព្យូទ័រ បន្ទាប់មកស្វែងរកទំព័រឡើងវិញ។
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័របានផុតកំណត់នៅថ្ងៃ {date} ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដនោះទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័របានផុតកំណត់នៅថ្ងៃ {date} ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដនោះទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័របានផុតកំណត់ ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័របានផុតកំណត់ ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រគឺសម្រាប់ឈ្មោះគេហទំព័រផ្សេងទៀត ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រគឺសម្រាប់ឈ្មោះគេហទំព័រផ្សេងទៀត ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រត្រូវបានចុះហត្ថលេខាដោយខ្លួនឯង ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដនោះទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រត្រូវបានចុះហត្ថលេខាដោយខ្លួនឯង ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដនោះទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រមិនត្រូវបានបង្កើតឡើងសម្រាប់គេហទំព័រទេ ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដនោះទេ។
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រមិនត្រូវបានបង្កើតឡើងសម្រាប់គេហទំព័រទេ ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដនោះទេ។
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រមិនត្រូវបានជឿទុកចិត្តទេ (វាត្រូវបានចុះហត្ថលេខាដោយខ្លួនឯង ឬមកពីអ្នកចេញផ្សាយដែលមិនស្គាល់) ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រមិនត្រូវបានជឿទុកចិត្តទេ (វាត្រូវបានចុះហត្ថលេខាដោយខ្លួនឯង ឬមកពីអ្នកចេញផ្សាយដែលមិនស្គាល់) ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ (កម្មវិធីរុករករបស់អ្នកក៏ព្រមានអំពីវាដែរ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7700,11 +7700,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រត្រូវបានបដិសេធ ដូច្នេះ MDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ
+	the site's security certificate was refused, so MDM can't be sure it's the real site	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រត្រូវបានបដិសេធ ដូច្នេះ SDM មិនអាចប្រាកដថាវាជាគេហទំព័រពិតប្រាកដទេ
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រត្រូវបានដកហូតដោយអ្នកចេញផ្សាយរបស់វា ដូច្នេះ MDM នឹងមិនជឿទុកចិត្តវាទេ
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	វិញ្ញាបនបត្រសុវត្ថិភាពរបស់គេហទំព័រត្រូវបានដកហូតដោយអ្នកចេញផ្សាយរបស់វា ដូច្នេះ SDM នឹងមិនជឿទុកចិត្តវាទេ
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7712,7 +7712,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	កូនសោប្រព័ន្ធត្រូវបានចាក់សោ ហើយ MDM មិនដោះសោវាទេ ដូច្នេះការចូល និងពាក្យសម្ងាត់ត្រូវបានរក្សាទុកនៅក្នុងការកំណត់របស់ MDM ដែលមានតែអ្នកប៉ុណ្ណោះដែលអាចអានបាន។
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	កូនសោប្រព័ន្ធត្រូវបានចាក់សោ ហើយ SDM មិនដោះសោវាទេ ដូច្នេះការចូល និងពាក្យសម្ងាត់ត្រូវបានរក្សាទុកនៅក្នុងការកំណត់របស់ SDM ដែលមានតែអ្នកប៉ុណ្ណោះដែលអាចអានបាន។
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7894,7 +7894,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	ឯកសារនេះត្រូវបានបង្ហាប់តាមវិធីដែល MDM មិនអាចពន្លាចេញពីម៉ាស៊ីនមេបានទេ ({method})៖ ទាញយកបណ្ណសារទាំងមូល
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	ឯកសារនេះត្រូវបានបង្ហាប់តាមវិធីដែល SDM មិនអាចពន្លាចេញពីម៉ាស៊ីនមេបានទេ ({method})៖ ទាញយកបណ្ណសារទាំងមូល
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7936,7 +7936,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	នេះមិនមែនជាបណ្ណសារ ZIP ដែល MDM អាចមើលខាងក្នុងនៅលើម៉ាស៊ីនមេបានទេ៖ ទាញយកឯកសារទាំងមូល
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	នេះមិនមែនជាបណ្ណសារ ZIP ដែល SDM អាចមើលខាងក្នុងនៅលើម៉ាស៊ីនមេបានទេ៖ ទាញយកឯកសារទាំងមូល
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -7998,7 +7998,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	គេហទំព័រនេះអនុញ្ញាតឱ្យតែអ្នកមើលដែលបានចូលគណនីប៉ុណ្ណោះអាចមើលវីដេអូនេះបាន។ សូមចូលគណនីជាមួយកម្មវិធីរុករករបស់ MDM រួចព្យាយាមម្តងទៀត។
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	គេហទំព័រនេះអនុញ្ញាតឱ្យតែអ្នកមើលដែលបានចូលគណនីប៉ុណ្ណោះអាចមើលវីដេអូនេះបាន។ សូមចូលគណនីជាមួយកម្មវិធីរុករករបស់ SDM រួចព្យាយាមម្តងទៀត។
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8083,7 +8083,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	តាមរយៈ {service}៖ សេវាកម្ម​ទាញយក torrent រួច​ហើយ MDM ទាញយក​ឯកសារ​របស់​វា
+	Through {service}: the service downloads the torrent, then MDM its files	តាមរយៈ {service}៖ សេវាកម្ម​ទាញយក torrent រួច​ហើយ SDM ទាញយក​ឯកសារ​របស់​វា
 #. text in the Scheduler window
 #, machine
 	Thursday	ថ្ងៃព្រហស្បតិ៍
@@ -8372,7 +8372,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	វាយ​កូដ​នេះ​នៅ {page} ហើយ​អនុញ្ញាត MDM; កំពុង​រង់ចាំ​អ្នក (កូដ​ផុត​កំណត់​ក្នុង {time})។
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	វាយ​កូដ​នេះ​នៅ {page} ហើយ​អនុញ្ញាត SDM; កំពុង​រង់ចាំ​អ្នក (កូដ​ផុត​កំណត់​ក្នុង {time})។
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8437,7 +8437,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	រហូតដល់ MDM ចាប់ផ្តើមឡើងវិញ
+	Until MDM restarts	រហូតដល់ SDM ចាប់ផ្តើមឡើងវិញ
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8563,13 +8563,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	ប្រើច្បាប់ចម្លងផ្ទាល់ខ្លួនរបស់ MDM
+	Use MDM's own copy	ប្រើច្បាប់ចម្លងផ្ទាល់ខ្លួនរបស់ SDM
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	ប្រើច្បាប់ចម្លង {name} របស់ MDM
+	Use MDM's own copy of {name}	ប្រើច្បាប់ចម្លង {name} របស់ SDM
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8928,7 +8928,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	កម្មវិធីគ្រប់គ្រងព័ត៌មានសម្ងាត់របស់ Windows មិនបានឆ្លើយតបទេ ដូច្នេះការចូល និងពាក្យសម្ងាត់ត្រូវបានរក្សាទុកនៅក្នុងការកំណត់របស់ MDM ដែលបានអ៊ិនគ្រីបសម្រាប់គណនី Windows របស់អ្នក។
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	កម្មវិធីគ្រប់គ្រងព័ត៌មានសម្ងាត់របស់ Windows មិនបានឆ្លើយតបទេ ដូច្នេះការចូល និងពាក្យសម្ងាត់ត្រូវបានរក្សាទុកនៅក្នុងការកំណត់របស់ SDM ដែលបានអ៊ិនគ្រីបសម្រាប់គណនី Windows របស់អ្នក។
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8963,7 +8963,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	លេខកូដខុស។ បង្ហាញលេខកូដថ្មីក្នុង MDM ហើយព្យាយាមម្ដងទៀត។
+	Wrong code. Show a new code in MDM and try again.	លេខកូដខុស។ បង្ហាញលេខកូដថ្មីក្នុង SDM ហើយព្យាយាមម្ដងទៀត។
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9025,7 +9025,7 @@
 	Your browser	កម្មវិធីរុករករបស់អ្នក
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	កម្មវិធីរុករកលំនាំដើមរបស់អ្នកមិនមែនជាកម្មវិធីដែល MDM ស្គាល់ទេ៖ User-Agent របស់ Chrome ជំនាន់បច្ចុប្បន្ន
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	កម្មវិធីរុករកលំនាំដើមរបស់អ្នកមិនមែនជាកម្មវិធីដែល SDM ស្គាល់ទេ៖ User-Agent របស់ Chrome ជំនាន់បច្ចុប្បន្ន
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9042,7 +9042,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	កម្មវិធីរបស់អ្នក ({version}) ចាស់ពេកហើយ៖ MDM ត្រូវការ {oldest} ឬថ្មីជាងនេះ
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	កម្មវិធីរបស់អ្នក ({version}) ចាស់ពេកហើយ៖ SDM ត្រូវការ {oldest} ឬថ្មីជាងនេះ
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9066,7 +9066,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp ក៏អានឯកសារកំណត់រចនាសម្ព័ន្ធរបស់វាផ្ទាល់ផងដែរ (នៅលើ Windows %APPDATA%\\yt-dlp\\config.txt, នៅលើ Linux និង macOS ~/.config/yt-dlp/config)។ ជម្រើសភាគច្រើនដែល MDM កំណត់ ដូចជាថត ឈ្មោះ និងគុណភាព នៅតែមានអាទិភាព ប៉ុន្តែជម្រើសដែលរំលង ឬត្រងវីដេអូក៏ត្រូវបានអនុវត្តដែរ។
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp ក៏អានឯកសារកំណត់រចនាសម្ព័ន្ធរបស់វាផ្ទាល់ផងដែរ (នៅលើ Windows %APPDATA%\\yt-dlp\\config.txt, នៅលើ Linux និង macOS ~/.config/yt-dlp/config)។ ជម្រើសភាគច្រើនដែល SDM កំណត់ ដូចជាថត ឈ្មោះ និងគុណភាព នៅតែមានអាទិភាព ប៉ុន្តែជម្រើសដែលរំលង ឬត្រងវីដេអូក៏ត្រូវបានអនុវត្តដែរ។
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9185,7 +9185,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} ត្រូវបានផ្គូផ្គង។ ឥឡូវនេះវាអាចគ្រប់គ្រង MDM បានហើយ។
+	{device} is paired. It can control MDM now.	{device} ត្រូវបានផ្គូផ្គង។ ឥឡូវនេះវាអាចគ្រប់គ្រង SDM បានហើយ។
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9244,7 +9244,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} ចេញពីជួរនេះ។ វានៅតែមាននៅក្នុងការទាញយក ដែលអ្នកអាចចាប់ផ្តើមវាដោយខ្លួនឯងបាន។
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} ត្រូវបានផ្លាស់ទីទៅកន្លែងផ្សេងដោយអូសចេញពី MDM ហើយ MDM មិនអាចដឹងថាវានៅទីណាទេ។ រកមើលវានៅកន្លែងដែលអ្នកបានទម្លាក់វា។
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} ត្រូវបានផ្លាស់ទីទៅកន្លែងផ្សេងដោយអូសចេញពី SDM ហើយ SDM មិនអាចដឹងថាវានៅទីណាទេ។ រកមើលវានៅកន្លែងដែលអ្នកបានទម្លាក់វា។
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9256,7 +9256,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}៖ ឯកសារទាំងនេះនៅតែមាននៅលើថាស ដោយសារ MDM មិនបានបង្កើតពួកវា ឬការទាញយកផ្សេងទៀតកំពុងប្រើពួកវា៖
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}៖ ឯកសារទាំងនេះនៅតែមាននៅលើថាស ដោយសារ SDM មិនបានបង្កើតពួកវា ឬការទាញយកផ្សេងទៀតកំពុងប្រើពួកវា៖
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9371,7 +9371,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} គឺជាបណ្ណសារ 7z ឬ RAR។ MDM ប្រើ 7-Zip ដើម្បីពន្លាបណ្ណសារទាំងនោះ ប៉ុន្តែ 7-Zip មិនបានដំឡើងទេ។
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} គឺជាបណ្ណសារ 7z ឬ RAR។ SDM ប្រើ 7-Zip ដើម្បីពន្លាបណ្ណសារទាំងនោះ ប៉ុន្តែ 7-Zip មិនបានដំឡើងទេ។
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9421,7 +9421,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} ចាស់ពេកហើយ៖ MDM ត្រូវការ {oldest} ឬថ្មីជាងនេះ
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} ចាស់ពេកហើយ៖ SDM ត្រូវការ {oldest} ឬថ្មីជាងនេះ
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9513,7 +9513,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, ច្បាប់ចម្លងពីមុនរបស់ MDM៖ Node.js នឹងជំនួសវានៅពេលអាប់ដេតបន្ទាប់
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, ច្បាប់ចម្លងពីមុនរបស់ SDM៖ Node.js នឹងជំនួសវានៅពេលអាប់ដេតបន្ទាប់
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9529,7 +9529,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} ស្នើឱ្យបន្ថយល្បឿន៖ MDM នឹងព្យាយាមម្ដងទៀតក្នុងមួយនាទី
+	{service} asks to slow down; MDM will try again in a minute	{service} ស្នើឱ្យបន្ថយល្បឿន៖ SDM នឹងព្យាយាមម្ដងទៀតក្នុងមួយនាទី
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9539,7 +9539,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} មិនអាចទាញយក torrent នេះបានទេ៖ គ្មានអ្នកណាចែករំលែកវាទេ ឬមិនអាចអានតំណរបស់វាបាន
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} មិនអាចភ្ជាប់ទៅម៉ាស៊ីនបម្រើឯកសារនេះបានទេនៅពេលនេះ៖ MDM នឹងព្យាយាមម្ដងទៀតនៅពេលក្រោយ
+	{service} can't reach this file host right now; MDM will try again later	{service} មិនអាចភ្ជាប់ទៅម៉ាស៊ីនបម្រើឯកសារនេះបានទេនៅពេលនេះ៖ SDM នឹងព្យាយាមម្ដងទៀតនៅពេលក្រោយ
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9578,7 +9578,7 @@
 	{service}: this needs a premium account	{service}៖ នេះ​ត្រូវ​ការ​គណនី​ពិសេស
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}៖ ការ​ទាញយក​ច្រើន​ពេក​ក្នុង​ពេល​តែ​មួយ​តាមរយៈ​គណនី​របស់​អ្នក; MDM នឹង​ព្យាយាម​ម្ដង​ទៀត
+	{service}: too many downloads at once through your account; MDM will try again	{service}៖ ការ​ទាញយក​ច្រើន​ពេក​ក្នុង​ពេល​តែ​មួយ​តាមរយៈ​គណនី​របស់​អ្នក; SDM នឹង​ព្យាយាម​ម្ដង​ទៀត
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9760,7 +9760,7 @@ extension	Add it from the Chrome Web Store	បន្ថែមវាពី Chrome
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	បានបន្ថែមទៅ MDM
+extension	Added to MDM	បានបន្ថែមទៅ SDM
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10007,7 +10007,7 @@ extension	Forget	បំភ្លេច
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	ទទួល MDM
+extension	Get MDM	ទទួល SDM
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10131,7 +10131,7 @@ extension	Looking up took too long	ការស្វែងរកចំណាយ
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM មិនឆ្លើយតប
+extension	MDM didn't answer	SDM មិនឆ្លើយតប
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10397,7 +10397,7 @@ extension	Send to Link grabber	ផ្ញើទៅ Link grabber
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	កំពុងផ្ញើទៅ MDM...
+extension	Sending to MDM...	កំពុងផ្ញើទៅ SDM...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10474,7 +10474,7 @@ extension	Starting...	កំពុងចាប់ផ្តើម...
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	គាំទ្រ MDM
+extension	Support MDM	គាំទ្រ SDM
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -10958,7 +10958,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	អនុវត្តនៅពេល MDM ចាប់ផ្ដើមលើកក្រោយ
+menu	Applies the next time MDM starts	អនុវត្តនៅពេល SDM ចាប់ផ្ដើមលើកក្រោយ
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11250,7 +11250,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL បានគាំង�
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	OpenGL នៅទីនេះចាស់ពេកមិនអាចគូរ MDM បានទេ
+menu	OpenGL here is too old to draw MDM	OpenGL នៅទីនេះចាស់ពេកមិនអាចគូរ SDM បានទេ
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11358,7 +11358,7 @@ menu	Software (llvmpipe) draws from the next start	Software (llvmpipe) គូរ
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	Software (llvmpipe)៖ កាតក្រាហ្វិកនៅទីនេះគ្មានកម្មវិធីបញ្ជាសម្រាប់ MDM ទេ
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	Software (llvmpipe)៖ កាតក្រាហ្វិកនៅទីនេះគ្មានកម្មវិធីបញ្ជាសម្រាប់ SDM ទេ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11380,7 +11380,7 @@ menu	Stop Download	បញ្ឈប់ការទាញយក
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	គាំទ្រ &MDM
+menu	Support &MDM	គាំទ្រ &SDM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

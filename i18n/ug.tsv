@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	«چۈشۈرۈش تاماملاندى» ۋە MDM ئۆزلۈكىدىن ئاچىدىغان باشقا كۆزنەكلەر تولۇق ئېكرانلىق ئويۇن، ئەپ ياكى سىن ئىجرا بولۇۋاتقاندا، تونۇشتۇرۇش كۆرسىتىلىۋاتقاندا ياكى ئېكران قۇلۇپلانغاندا ساقلاپ تۇرىدۇ ۋە قايتىپ كەلگەندە كۆرسىتىلىدۇ. ئۆزىڭىز ئاچقان كۆزنەكلەر ۋە توركۆرگۈدىكى ئۇلىنىشلار ھەمىشە كۆرسىتىلىدۇ
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	«چۈشۈرۈش تاماملاندى» ۋە SDM ئۆزلۈكىدىن ئاچىدىغان باشقا كۆزنەكلەر تولۇق ئېكرانلىق ئويۇن، ئەپ ياكى سىن ئىجرا بولۇۋاتقاندا، تونۇشتۇرۇش كۆرسىتىلىۋاتقاندا ياكى ئېكران قۇلۇپلانغاندا ساقلاپ تۇرىدۇ ۋە قايتىپ كەلگەندە كۆرسىتىلىدۇ. ئۆزىڭىز ئاچقان كۆزنەكلەر ۋە توركۆرگۈدىكى ئۇلىنىشلار ھەمىشە كۆرسىتىلىدۇ
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	بىر چۈشۈرۈش مۇلازىمىتى ھۆججەت ساھىبىنىڭ ئۇلانمىسىنى ئۆزىڭىزنىڭ ھەقلىق ھېساباتى بىلەن چۈشۈرۈپ، MDM غا بىۋاسىتە ئۇلانما بېرىدۇ. پەقەت ئۆزىڭىزنىڭ ھېساباتىنى ئىشلىتىڭ: ھېسابات ياكى ئۇنىڭ ئۇلانمىلىرىنى ھەمبەھىرلەش مۇلازىمەتلەرنىڭ شەرتلىرىگە خىلاپلىق قىلىدۇ ھەمدە ئۇنىڭ توختىتىلىشىنى كەلتۈرۈپ چىقىرىدۇ. تور كۆرگۈچ باشلىغان چۈشۈرۈشلەر ئۆز پېتى قالىدۇ.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	بىر چۈشۈرۈش مۇلازىمىتى ھۆججەت ساھىبىنىڭ ئۇلانمىسىنى ئۆزىڭىزنىڭ ھەقلىق ھېساباتى بىلەن چۈشۈرۈپ، SDM غا بىۋاسىتە ئۇلانما بېرىدۇ. پەقەت ئۆزىڭىزنىڭ ھېساباتىنى ئىشلىتىڭ: ھېسابات ياكى ئۇنىڭ ئۇلانمىلىرىنى ھەمبەھىرلەش مۇلازىمەتلەرنىڭ شەرتلىرىگە خىلاپلىق قىلىدۇ ھەمدە ئۇنىڭ توختىتىلىشىنى كەلتۈرۈپ چىقىرىدۇ. تور كۆرگۈچ باشلىغان چۈشۈرۈشلەر ئۆز پېتى قالىدۇ.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	MDM تاقالغاندا يۆتكەش توختاپ قالدى: چۈشۈرۈش ھۆججىتى ھازىر {folder} ئىچىدە
+	A move was cut short when MDM closed: the download is in {folder}	SDM تاقالغاندا يۆتكەش توختاپ قالدى: چۈشۈرۈش ھۆججىتى ھازىر {folder} ئىچىدە
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	MDM غا قوشۇش
+	Add to MDM	SDM غا قوشۇش
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	قوشۇلدى. MDM توررېنتنى ئوقۇۋاتىدۇ: ئۇ بىر ئازدىن كېيىن تىزىملىككە قوشۇلىدۇ.
+	Added. MDM is reading the torrent: it joins the list in a moment.	قوشۇلدى. SDM توررېنتنى ئوقۇۋاتىدۇ: ئۇ بىر ئازدىن كېيىن تىزىملىككە قوشۇلىدۇ.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	يۈكلىگۈچىنىڭ ھەممىسى
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	بۇ ئۈچىنىڭ ھەممىسى ئوچۇق كودلۇق. MDM ئۇلارنى ئۆزىنىڭ چۈشۈرگۈچىسى ئارقىلىق رەسمىي تارقىتىلغان نۇسخىلىرىدىن ئالىدۇ ھەمدە ئىجرا قىلىشتىن بۇرۇن ھەر بىر ھۆججەتنىڭ ئىمزاسىنى تەكشۈرىدۇ. تەخمىنەن 140 MB، بىر قېتىم.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	بۇ ئۈچىنىڭ ھەممىسى ئوچۇق كودلۇق. SDM ئۇلارنى ئۆزىنىڭ چۈشۈرگۈچىسى ئارقىلىق رەسمىي تارقىتىلغان نۇسخىلىرىدىن ئالىدۇ ھەمدە ئىجرا قىلىشتىن بۇرۇن ھەر بىر ھۆججەتنىڭ ئىمزاسىنى تەكشۈرىدۇ. تەخمىنەن 140 MB، بىر قېتىم.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1251,7 +1251,7 @@
 	Bosnia and Herzegovina	بوسنىيە ۋە گېرتسېگوۋىنا
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	ھەر ئىككىسى ئوچۇق كودلۇق. MDM ئۇلارنى ئۆزىنىڭ چۈشۈرگۈچىسى ئارقىلىق رەسمىي نۇسخىسىدىن ئالىدۇ ھەمدە ھەر بىر ھۆججەتنىڭ ئىمزالىق ئىسپاتىنى ئىجرا قىلىشتىن بۇرۇن تەكشۈرىدۇ. تەخمىنەن 100 MB، بىر قېتىم.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	ھەر ئىككىسى ئوچۇق كودلۇق. SDM ئۇلارنى ئۆزىنىڭ چۈشۈرگۈچىسى ئارقىلىق رەسمىي نۇسخىسىدىن ئالىدۇ ھەمدە ھەر بىر ھۆججەتنىڭ ئىمزالىق ئىسپاتىنى ئىجرا قىلىشتىن بۇرۇن تەكشۈرىدۇ. تەخمىنەن 100 MB، بىر قېتىم.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1473,15 +1473,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	بەلگىلەنسە، MDM سىنبەلگىسىنى چەككەندە توختىتىش ۋە بىكار قىلىش تاللانمىلىرى بار چۈشۈرۈلۈۋاتقانلار كۆرسىتىلىدۇ، قوش چەككەندە كۆزنەك ئېچىلىدۇ؛ بەلگىلەنمىسە، چەككەندە كۆزنەك كۆرسىتىلىدۇ ياكى يوشۇرۇلىدۇ
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	بەلگىلەنسە، SDM سىنبەلگىسىنى چەككەندە توختىتىش ۋە بىكار قىلىش تاللانمىلىرى بار چۈشۈرۈلۈۋاتقانلار كۆرسىتىلىدۇ، قوش چەككەندە كۆزنەك ئېچىلىدۇ؛ بەلگىلەنمىسە، چەككەندە كۆزنەك كۆرسىتىلىدۇ ياكى يوشۇرۇلىدۇ
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	بۇ تاللاش تاللانسا، كۆزنەكنى تاقىغاندا MDM داۋاملىق ئىجرا قىلىنىدۇ: ئۇ ئەسكەرتىش رايونىدا يوشۇرۇنىدۇ ياكى ۋەزىپە بالدىقىغا كىچىكلىتىلىدۇ، ھەمدە چۈشۈرۈشلەر داۋاملىشىدۇ؛ تاللانمىسا، تاقىغاندا MDM تاقىلىدۇ.
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	بۇ تاللاش تاللانسا، كۆزنەكنى تاقىغاندا SDM داۋاملىق ئىجرا قىلىنىدۇ: ئۇ ئەسكەرتىش رايونىدا يوشۇرۇنىدۇ ياكى ۋەزىپە بالدىقىغا كىچىكلىتىلىدۇ، ھەمدە چۈشۈرۈشلەر داۋاملىشىدۇ؛ تاللانمىسا، تاقىغاندا SDM تاقىلىدۇ.
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	تاللانغاندا، توركۆرگۈچنىڭ شەخسىي كۆزنىكىدىن چۈشۈرۈلگەن ھۆججەتلەر تىزىملىكتە ساقلىنىدۇ ھەمدە MDM قايتا قوزغالغاندىن كېيىنمۇ شۇ يەردە تۇرىدۇ؛ تاللانمىغاندا، ئۇلار پەقەت ئىچكى ساقلىغۇچتا ساقلىنىدۇ ھەمدە MDM تاقالغاندا يوقىلىدۇ. ئۇلارنىڭ تور كوكىسلىرى ھەرگىز ساقلانمايدۇ
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	تاللانغاندا، توركۆرگۈچنىڭ شەخسىي كۆزنىكىدىن چۈشۈرۈلگەن ھۆججەتلەر تىزىملىكتە ساقلىنىدۇ ھەمدە SDM قايتا قوزغالغاندىن كېيىنمۇ شۇ يەردە تۇرىدۇ؛ تاللانمىغاندا، ئۇلار پەقەت ئىچكى ساقلىغۇچتا ساقلىنىدۇ ھەمدە SDM تاقالغاندا يوقىلىدۇ. ئۇلارنىڭ تور كوكىسلىرى ھەرگىز ساقلانمايدۇ
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1872,7 +1872,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	يېڭىلانمىلارنى تەكشۈرۈش مەغلۇپ بولدى: MDM كېيىن قايتا سىنايدۇ
+	Couldn't check for updates: MDM tries again later	يېڭىلانمىلارنى تەكشۈرۈش مەغلۇپ بولدى: SDM كېيىن قايتا سىنايدۇ
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1919,13 +1919,13 @@
 	Customize "Download progress" dialog	«چۈشۈرۈش جەريانى» سۆزلۈك رامكىسىنى خاسلاشتۇرۇش
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	MDM ئارقىلىق چۈشۈرۈشنى توسۇش ياكى مەجبۇرلاش كۇنۇپكىلىرىنى خاسلاشتۇرۇش
+	Customize keys to prevent or force downloading with MDM	SDM ئارقىلىق چۈشۈرۈشنى توسۇش ياكى مەجبۇرلاش كۇنۇپكىلىرىنى خاسلاشتۇرۇش
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	توركۆرگۈچلەردىكى MDM چۈشۈرۈش تاختىلىرىنى خاسلاشتۇرۇش
+	Customize MDM Download panels in browsers	توركۆرگۈچلەردىكى SDM چۈشۈرۈش تاختىلىرىنى خاسلاشتۇرۇش
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	توركۆرگۈچلەرنىڭ مەزمۇن تىزىملىكىدىكى MDM تىزىملىك تۈرلىرىنى خاسلاشتۇرۇش
+	Customize MDM menu items in context menu of browsers	توركۆرگۈچلەرنىڭ مەزمۇن تىزىملىكىدىكى SDM تىزىملىك تۈرلىرىنى خاسلاشتۇرۇش
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2070,7 +2070,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	بۇ MDM ئەۋەتىدىغان ئۈسكۈنىلەر:
+	Devices this MDM sends to:	بۇ SDM ئەۋەتىدىغان ئۈسكۈنىلەر:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2199,7 +2199,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	چۈشۈرۈش تاماملاندى كۆزنىكى MDM قايتا قوزغالغۇچە كېچىكتۈرۈلدى
+	Download complete is snoozed until MDM restarts	چۈشۈرۈش تاماملاندى كۆزنىكى SDM قايتا قوزغالغۇچە كېچىكتۈرۈلدى
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2363,11 +2363,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	MDM نىڭ ئۆزىنىڭ نۇسخىسىنى چۈشۈرۈۋاتىدۇ...
+	Downloading MDM's own copy...	SDM نىڭ ئۆزىنىڭ نۇسخىسىنى چۈشۈرۈۋاتىدۇ...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	MDM نىڭ ئۆزىنىڭ نۇسخىسى چۈشۈرۈلۈۋاتىدۇ... %{percent}
+	Downloading MDM's own copy... {percent}%	SDM نىڭ ئۆزىنىڭ نۇسخىسى چۈشۈرۈلۈۋاتىدۇ... %{percent}
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2419,7 +2419,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	تور كۆرگۈچنىڭ شەخسىي كۆزنىكىدىن چۈشۈرۈلگەن ھۆججەتلەر MDM تىزىملىكىدە باشقا ھۆججەتلەرگە ئوخشاش ساقلىنىدۇ، MDM قايتا قوزغالغاندىن كېيىنمۇ؛ ئۇلارنىڭ ساقلانمىلىرى ھەرگىز ساقلانمايدۇ. ئۇلارنى پەقەت ئىچكى ساقلىغۇچتىلا ساقلاش ئۈچۈن، {options} → {general} → {checkbox} نى تاللاشنى بىكار قىلىڭ.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	تور كۆرگۈچنىڭ شەخسىي كۆزنىكىدىن چۈشۈرۈلگەن ھۆججەتلەر SDM تىزىملىكىدە باشقا ھۆججەتلەرگە ئوخشاش ساقلىنىدۇ، SDM قايتا قوزغالغاندىن كېيىنمۇ؛ ئۇلارنىڭ ساقلانمىلىرى ھەرگىز ساقلانمايدۇ. ئۇلارنى پەقەت ئىچكى ساقلىغۇچتىلا ساقلاش ئۈچۈن، {options} → {general} → {checkbox} نى تاللاشنى بىكار قىلىڭ.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2454,14 +2454,14 @@
 	Drag the file into a folder or an app	ھۆججەتنى قىسقۇچقا ياكى ئەپكە سۆرەڭ
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	«چۈشۈرۈش تاماملاندى»دىن سۆرەپ چىقىرىلىپ، MDM تاپالمىغان جايغا يۆتكەلدى.
+	Dragged out of Download complete and moved to a place MDM couldn't learn	«چۈشۈرۈش تاماملاندى»دىن سۆرەپ چىقىرىلىپ، SDM تاپالمىغان جايغا يۆتكەلدى.
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	«چۈشۈرۈش تاماملاندى»دىن سۆرەپ چىقىرىلىپ، {folder} غا يۆتكەلدى.
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	تىزىمدىن سۆرەپ چىقىرىلىپ، MDM بىلەلمەيدىغان جايغا يۆتكەلدى
+	Dragged out of the list and moved to a place MDM couldn't learn	تىزىمدىن سۆرەپ چىقىرىلىپ، SDM بىلەلمەيدىغان جايغا يۆتكەلدى
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2544,7 +2544,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	MDM نى ئاخىرلاشتۇرۇپ قايتا قوزغىتىش
+	End and restart MDM	SDM نى ئاخىرلاشتۇرۇپ قايتا قوزغىتىش
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	ماگنىت ئۇلىنىشىنى كىرگۈزۈڭ ياكى .torrent ھۆججىتىنى تاللاڭ
@@ -3045,7 +3045,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	شەخسىي كۆزنەكتىن: پەقەت ئىچكى ساقلىغۇچتا ساقلىنىدۇ، MDM تاقالغاندا تىزىملىكتىن ئۆچۈرۈلىدۇ
+	From a private window: in memory only, gone from the list when MDM closes	شەخسىي كۆزنەكتىن: پەقەت ئىچكى ساقلىغۇچتا ساقلىنىدۇ، SDM تاقالغاندا تىزىملىكتىن ئۆچۈرۈلىدۇ
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3104,7 +3104,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	رەسىمخانىلارغا gallery-dl كېرەك، MDM تېخى ئۇنى تېلېفونغا قاچىلىيالمايدۇ. ئەكسىچە رەسىملەرنى ھۆججەت قىلىپ قوشۇڭ (ئۇلىنىش قوشۇش).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	رەسىمخانىلارغا gallery-dl كېرەك، SDM تېخى ئۇنى تېلېفونغا قاچىلىيالمايدۇ. ئەكسىچە رەسىملەرنى ھۆججەت قىلىپ قوشۇڭ (ئۇلىنىش قوشۇش).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3479,7 +3479,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram بۇ ۋىدېئونى بەرمىدى: ئۇ سىزنىڭ كىرىشىڭىزنى تەلەپ قىلىشى مۇمكىن، ياكى ئۇ بىر مەزگىل تەلەپلەرنى چەكلەۋاتىدۇ. MDM نىڭ تور كۆرگۈچى ئارقىلىق كىرىڭ، ياكى كېيىن قايتا ئىزدەڭ.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram بۇ ۋىدېئونى بەرمىدى: ئۇ سىزنىڭ كىرىشىڭىزنى تەلەپ قىلىشى مۇمكىن، ياكى ئۇ بىر مەزگىل تەلەپلەرنى چەكلەۋاتىدۇ. SDM نىڭ تور كۆرگۈچى ئارقىلىق كىرىڭ، ياكى كېيىن قايتا ئىزدەڭ.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3575,7 +3575,7 @@
 	It could not start: {error}	ئۇ باشلىنالمىدى: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	ئۇ جاۋاب بەرمىدى. MDM نىڭ شۇ يەردە، ئوخشاش توردا ئىجرا بولۇۋاتقانلىقىنى تەكشۈرۈڭ.
+	it does not answer. Check that MDM runs there, on the same network.	ئۇ جاۋاب بەرمىدى. SDM نىڭ شۇ يەردە، ئوخشاش توردا ئىجرا بولۇۋاتقانلىقىنى تەكشۈرۈڭ.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3591,7 +3591,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	ئۇ MDM چىقارمايدىغان ئارخىپ ئەمەس
+	it is not an archive MDM extracts	ئۇ SDM چىقارمايدىغان ئارخىپ ئەمەس
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3631,7 +3631,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	MDM چۈشۈرۈش ئۆچرېتىگە img001.jpg، img002.jpg قاتارلىق تەرتىپلىك ھۆججەت ئىسمى گۇرۇپپىسىنى قوشۇش مۇمكىن.\nimg100.jpg. ھۆججەت ئىسمى ئەندىزىسى ئۈچۈن يۇلتۇز بەلگىسىنى ئىشلىتىڭ.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	SDM چۈشۈرۈش ئۆچرېتىگە img001.jpg، img002.jpg قاتارلىق تەرتىپلىك ھۆججەت ئىسمى گۇرۇپپىسىنى قوشۇش مۇمكىن.\nimg100.jpg. ھۆججەت ئىسمى ئەندىزىسى ئۈچۈن يۇلتۇز بەلگىسىنى ئىشلىتىڭ.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3735,7 +3735,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	MDM نىڭ ياردەمچى پروگراممىلىرىنى ئاپتوماتىك يېڭىلاپ تۇرۇش
+	Keep MDM's helpers up to date automatically	SDM نىڭ ياردەمچى پروگراممىلىرىنى ئاپتوماتىك يېڭىلاپ تۇرۇش
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3840,7 +3840,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	يەرلىك تورلاردىكى تېلېفون ۋە كومپيۇتېرلارنىڭ MDM نى كونترول قىلىشىغا رۇخسەت قىلىش
+	Let phones and computers on the local network control MDM	يەرلىك تورلاردىكى تېلېفون ۋە كومپيۇتېرلارنىڭ SDM نى كونترول قىلىشىغا رۇخسەت قىلىش
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4105,7 +4105,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	نۇرغۇن تورداشلار پەقەت uTP نى ئىشلىتىدۇ. ئۇ بولمىسا، MDM ئۇلارغا ئۇلىنالمايدۇ.
+	Many peers take only uTP. Without it, MDM can't reach them.	نۇرغۇن تورداشلار پەقەت uTP نى ئىشلىتىدۇ. ئۇ بولمىسا، SDM ئۇلارغا ئۇلىنالمايدۇ.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4167,102 +4167,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM ھازىر توردا ئۇلىنىشقا بولمايدۇ: تاللاشلار → يىراقتىن كونترول قىلىش سەۋەبىنى كۆرسىتىدۇ.
+	MDM can't be reached on the network now: Options → Remote says why.	SDM ھازىر توردا ئۇلىنىشقا بولمايدۇ: تاللاشلار → يىراقتىن كونترول قىلىش سەۋەبىنى كۆرسىتىدۇ.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM بۇ ئادرېسنى چۈشۈرەلمەيدۇ.
+	MDM cannot download this address.	SDM بۇ ئادرېسنى چۈشۈرەلمەيدۇ.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM ئۇنى قوشالمىدى.
+	MDM could not add it.	SDM ئۇنى قوشالمىدى.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM ئۇنى قىلالمايدۇ.
+	MDM could not do it.	SDM ئۇنى قىلالمايدۇ.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM بۇ ھۆججەتلەرنى قۇرمىغان. توررېنتنى باشلاش ئۇلارنىڭ چوڭلۇقىنى ئۆزگەرتىپ، مەزمۇنىنى ئالماشتۇرۇۋېتىشى مۇمكىن؛ بۇنىڭ ئىچىدە تەكشۈرۈلمىگەن، ئورتاق بۆلەكلەرنى ئىشلىتىدىغان ھۆججەتلەرمۇ بار. بۇ ھۆججەتلەرنى بۇ توررېنت ئۈچۈن ئىشلىتەمسىز؟
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM بۇ ھۆججەتلەرنى قۇرمىغان. توررېنتنى باشلاش ئۇلارنىڭ چوڭلۇقىنى ئۆزگەرتىپ، مەزمۇنىنى ئالماشتۇرۇۋېتىشى مۇمكىن؛ بۇنىڭ ئىچىدە تەكشۈرۈلمىگەن، ئورتاق بۆلەكلەرنى ئىشلىتىدىغان ھۆججەتلەرمۇ بار. بۇ ھۆججەتلەرنى بۇ توررېنت ئۈچۈن ئىشلىتەمسىز؟
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM جاۋاب بەرمەيدۇ. ئۇنىڭ ئىجرا بولۇۋاتقانلىقىنى ۋە ئوخشاش توردا ئىكەنلىكىنى تەكشۈرۈڭ.
+	MDM does not answer. Check that it is running and on the same network.	SDM جاۋاب بەرمەيدۇ. ئۇنىڭ ئىجرا بولۇۋاتقانلىقىنى ۋە ئوخشاش توردا ئىكەنلىكىنى تەكشۈرۈڭ.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM جاۋاب بەرمەيدۇ. قايتا سىناۋاتىدۇ...
+	MDM does not answer. Trying again...	SDM جاۋاب بەرمەيدۇ. قايتا سىناۋاتىدۇ...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM بۇ پروگراممىلارنىڭ ئۆزىگە تەۋە نۇسخىلىرىنى چۈشۈرۈپ، نەشر قىلغۇچىلارنىڭ ئىمزالىرى بىلەن دەلىللەيدۇ ۋە ئۇلارنى ئەڭ يېڭى ھالەتتە ساقلايدۇ.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM بۇ پروگراممىلارنىڭ ئۆزىگە تەۋە نۇسخىلىرىنى چۈشۈرۈپ، نەشر قىلغۇچىلارنىڭ ئىمزالىرى بىلەن دەلىللەيدۇ ۋە ئۇلارنى ئەڭ يېڭى ھالەتتە ساقلايدۇ.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM نىڭ بۇ سىستېما ئۈچۈن نۇسخىسى يوق: ئۇنى قاچىلاڭ ياكى باشقا پروگرامما ئىشلىتىڭ
+	MDM has no copy for this system: install it, or use another program	SDM نىڭ بۇ سىستېما ئۈچۈن نۇسخىسى يوق: ئۇنى قاچىلاڭ ياكى باشقا پروگرامما ئىشلىتىڭ
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM نىڭ بۇ سىستېما ئۈچۈن نۇسخىسى يوق: Node.js ياكى Deno نى قاچىلاڭ ياكى باشقا پروگرامما ئىشلىتىڭ
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM نىڭ بۇ سىستېما ئۈچۈن نۇسخىسى يوق: Node.js ياكى Deno نى قاچىلاڭ ياكى باشقا پروگرامما ئىشلىتىڭ
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM نىڭ سانلىق مەلۇمات قىسقۇچى يوق
+	MDM has no data folder	SDM نىڭ سانلىق مەلۇمات قىسقۇچى يوق
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM ھازىر كود كۆرسەتمەيدۇ. ئالدى بىلەن «ئۈسكۈنە جۈپلەش» نى چېكىڭ.
+	MDM shows no code now. Click Pair a device there first.	SDM ھازىر كود كۆرسەتمەيدۇ. ئالدى بىلەن «ئۈسكۈنە جۈپلەش» نى چېكىڭ.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	MDM نىڭ تور كۆرگۈچىسى تېخى {site} قا كىرمىگەن. ئۇ يەرگە كىرىپ، ئاندىن «كىردىم، قايتا سىناڭ»نى چېكىڭ.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	SDM نىڭ تور كۆرگۈچىسى تېخى {site} قا كىرمىگەن. ئۇ يەرگە كىرىپ، ئاندىن «كىردىم، قايتا سىناڭ»نى چېكىڭ.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	MDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكىنى ئوقۇغىلى بولمىدى ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	SDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكىنى ئوقۇغىلى بولمىدى ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	MDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكىنى چۈشۈرگىلى بولمىدى: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	SDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكىنى چۈشۈرگىلى بولمىدى: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	MDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكىدە بۇ كومپيۇتېرغا ماس كېلىدىغىنى يوق
+	MDM's list of checked ffmpeg builds has none for this computer	SDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكىدە بۇ كومپيۇتېرغا ماس كېلىدىغىنى يوق
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	MDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكى ئاللىبۇرۇن ئىشلىتىلگەن تىزىملىكتىن كونا بولغاچقا، ffmpeg قاچىلانمىدى
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	SDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكى ئاللىبۇرۇن ئىشلىتىلگەن تىزىملىكتىن كونا بولغاچقا، ffmpeg قاچىلانمىدى
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	MDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكى MDM نىڭ ئۆزىنىڭ ئىمزالىق ئاچقۇچى بىلەن ئىمزالانمىغاچقا، ffmpeg قاچىلانمىدى
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	SDM نىڭ تەكشۈرۈلگەن ffmpeg قۇرۇلمىلىرى تىزىملىكى SDM نىڭ ئۆزىنىڭ ئىمزالىق ئاچقۇچى بىلەن ئىمزالانمىغاچقا، ffmpeg قاچىلانمىدى
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	MDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكىنى ئوقۇغىلى بولمىدى ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	SDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكىنى ئوقۇغىلى بولمىدى ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	MDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكىنى چۈشۈرگىلى بولمىدى: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	SDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكىنى چۈشۈرگىلى بولمىدى: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	MDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكىدە بۇ كومپيۇتېرغا ماس كېلىدىغان يوق
+	MDM's list of checked software renderers has none for this computer	SDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكىدە بۇ كومپيۇتېرغا ماس كېلىدىغان يوق
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	MDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكى ئاللىبۇرۇن ئىشلىتىلگەن تىزىملىكتىن كونا، شۇڭا ھېچنېمە قاچىلانمىدى
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	SDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكى ئاللىبۇرۇن ئىشلىتىلگەن تىزىملىكتىن كونا، شۇڭا ھېچنېمە قاچىلانمىدى
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	MDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكى MDM نىڭ ئاچقۇچى بىلەن ئىمزالانمىغان، شۇڭا ھېچنېمە قاچىلانمىدى
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	SDM نىڭ تەكشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قوراللىرى تىزىملىكى SDM نىڭ ئاچقۇچى بىلەن ئىمزالانمىغان، شۇڭا ھېچنېمە قاچىلانمىدى
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	MDM نىڭ ئۆزى
+	MDM's own	SDM نىڭ ئۆزى
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4296,7 +4296,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	مېسا يۇمشاق دېتال رەسىم ئىشلەش قورالى قاچىلاندى. MDM كېيىنكى قېتىم قوزغالغاندا ئۇنى ئىشلىتىدۇ.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	مېسا يۇمشاق دېتال رەسىم ئىشلەش قورالى قاچىلاندى. SDM كېيىنكى قېتىم قوزغالغاندا ئۇنى ئىشلىتىدۇ.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4723,11 +4723,11 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	MDM ئۇلىنالايدىغان تور كۆرگۈچ تېپىلمىدى
+	No browser MDM can connect to was found	SDM ئۇلىنالايدىغان تور كۆرگۈچ تېپىلمىدى
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
-	No browser's extension has connected yet	ھېچقانداق توركۆرگۈچ كېڭەيتىلمىسى تېخى MDM غا ئۇلانمىدى
+	No browser's extension has connected yet	ھېچقانداق توركۆرگۈچ كېڭەيتىلمىسى تېخى SDM غا ئۇلانمىدى
 #. text in phoneoptions.rs
 #. the phone's Settings → Allowed certificates: the list is empty
 #, machine
@@ -4809,7 +4809,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	بۇ يەردىكى گرافىك كارتىسىدا MDM ئىشلىتەلەيدىغان قوزغاتقۇچ يوق، شۇڭا Windows نىڭ يۇمشاق دېتال رەسىم ئىشلەش قورالى (WARP) ئۇنىڭ كۆزنىكىنى سىزىدۇ ۋە بىر تەرەپ قىلغۇچنى مەشغۇل قىلىدۇ. مېسا يۇمشاق دېتال رەسىم ئىشلەش قورالى (llvmpipe) ئۇلارنى تېخىمۇ ئاز ئىشلىتىدۇ. ئۇنى بىر قېتىم چۈشۈرەمسىز ({size}، GitHub دىكى مېسا قۇرۇلمىلىرىدىن)? MDM كېيىنكى قېتىم قوزغالغاندا ئۇنى ئىشلىتىدۇ.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	بۇ يەردىكى گرافىك كارتىسىدا SDM ئىشلىتەلەيدىغان قوزغاتقۇچ يوق، شۇڭا Windows نىڭ يۇمشاق دېتال رەسىم ئىشلەش قورالى (WARP) ئۇنىڭ كۆزنىكىنى سىزىدۇ ۋە بىر تەرەپ قىلغۇچنى مەشغۇل قىلىدۇ. مېسا يۇمشاق دېتال رەسىم ئىشلەش قورالى (llvmpipe) ئۇلارنى تېخىمۇ ئاز ئىشلىتىدۇ. ئۇنى بىر قېتىم چۈشۈرەمسىز ({size}، GitHub دىكى مېسا قۇرۇلمىلىرىدىن)? SDM كېيىنكى قېتىم قوزغالغاندا ئۇنى ئىشلىتىدۇ.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4876,7 +4876,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	سىستېما ئاچقۇچ ھالقىسىدىن جاۋاب كەلمىدى، شۇڭا كىرىش ئۇچۇرلىرى ۋە مەخپىي نومۇرلار MDM تەڭشەكلىرىدە ساقلىنىدۇ؛ بۇلارنى پەقەت ھېسابات ئىگىسىلا ئوقۇيالايدۇ.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	سىستېما ئاچقۇچ ھالقىسىدىن جاۋاب كەلمىدى، شۇڭا كىرىش ئۇچۇرلىرى ۋە مەخپىي نومۇرلار SDM تەڭشەكلىرىدە ساقلىنىدۇ؛ بۇلارنى پەقەت ھېسابات ئىگىسىلا ئوقۇيالايدۇ.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5120,7 +5120,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	تاقاق: توردا ھېچقانداق نەرسە MDM غا يېتەلمەيدۇ.
+	Off: nothing on the network can reach MDM.	تاقاق: توردا ھېچقانداق نەرسە SDM غا يېتەلمەيدۇ.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5201,7 +5201,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	ھەر بىر قۇرغا بىر پارول، MDM سوراشتىن بۇرۇن مەخپىيلەشتۈرۈلگەن ئارخىپتا مۇشۇ تەرتىپ بويىچە سىنايدۇ. ماس كەلگىنى ئۈستىگە يۆتكىلىدۇ.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	ھەر بىر قۇرغا بىر پارول، SDM سوراشتىن بۇرۇن مەخپىيلەشتۈرۈلگەن ئارخىپتا مۇشۇ تەرتىپ بويىچە سىنايدۇ. ماس كەلگىنى ئۈستىگە يۆتكىلىدۇ.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	بىر قېتىملىق چۈشۈرۈش
@@ -5232,7 +5232,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	پەقەت جۈپلەنگەن ئۈسكۈنىلەرلا بىر نەرسىنى كۆرەلەيدۇ ياكى ئۆزگەرتەلەيدۇ. تۇنجى قېتىم، تېلېفوننىڭ توركۆرگۈسى MDM نىڭ ئۆزىنىڭ گۇۋاھنامىسى ھەققىدە ئاگاھلاندۇرىدۇ: ئۇنىڭ بارماق ئىزى يۇقىرىدىكىگە ئوخشاش.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	پەقەت جۈپلەنگەن ئۈسكۈنىلەرلا بىر نەرسىنى كۆرەلەيدۇ ياكى ئۆزگەرتەلەيدۇ. تۇنجى قېتىم، تېلېفوننىڭ توركۆرگۈسى SDM نىڭ ئۆزىنىڭ گۇۋاھنامىسى ھەققىدە ئاگاھلاندۇرىدۇ: ئۇنىڭ بارماق ئىزى يۇقىرىدىكىگە ئوخشاش.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5669,7 +5669,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	aria2 ئۈچۈن ياسالغان پروگراممىلار (AriaNg، aria2 غا چۈشۈرۈش ئەۋەتىدىغان تور كۆرگۈچ قىستۇرمىلىرى، سكرىپتلار) چۈشۈرۈشلىرىنى MDM غا ئەۋەتەلەيدۇ. ئۇلارغا ئادرېس ۋە تۆۋەندىكى مەخپىي ئاچقۇچنى بېرىڭ.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	aria2 ئۈچۈن ياسالغان پروگراممىلار (AriaNg، aria2 غا چۈشۈرۈش ئەۋەتىدىغان تور كۆرگۈچ قىستۇرمىلىرى، سكرىپتلار) چۈشۈرۈشلىرىنى SDM غا ئەۋەتەلەيدۇ. ئۇلارغا ئادرېس ۋە تۆۋەندىكى مەخپىي ئاچقۇچنى بېرىڭ.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5962,7 +5962,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	MDM نى قايتا قوزغىتىش
+	Restart MDM	SDM نى قايتا قوزغىتىش
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	ئەسلىدىكى تۈرلەرنى ئەسلىگە كەلتۈرۈش
@@ -6238,7 +6238,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	بۇ توردا MDM ئارقىلىق چۈشۈرۈشلەرنى تېلېفون ياكى باشقا كومپيۇتېرغا ئەۋەتىڭ. ئۇنىڭدا يىراقتىن كونترول قىلىشنى ئېچىپ، ئۈسكۈنە جۈپلەشنى چېكىڭ، ئاندىن ئۇنىڭ كودىنى بۇ يەرگە كىرگۈزۈڭ.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	بۇ توردا SDM ئارقىلىق چۈشۈرۈشلەرنى تېلېفون ياكى باشقا كومپيۇتېرغا ئەۋەتىڭ. ئۇنىڭدا يىراقتىن كونترول قىلىشنى ئېچىپ، ئۈسكۈنە جۈپلەشنى چېكىڭ، ئاندىن ئۇنىڭ كودىنى بۇ يەرگە كىرگۈزۈڭ.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6520,11 +6520,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	MDM نىڭ تور كۆرگۈچىدە {site} غا كىرىڭ، ئاندىن قايتىپ كېلىپ كىردىم، قايتا سىناڭ دېگەننى چېكىڭ. MDM پەقەت شۇ تور بېكەتنىڭ تېزلەتمىسىنى ئالىدۇ، مەخپىي نومۇرىڭىزنى ئەزەلدىن ئالمايدۇ.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	SDM نىڭ تور كۆرگۈچىدە {site} غا كىرىڭ، ئاندىن قايتىپ كېلىپ كىردىم، قايتا سىناڭ دېگەننى چېكىڭ. SDM پەقەت شۇ تور بېكەتنىڭ تېزلەتمىسىنى ئالىدۇ، مەخپىي نومۇرىڭىزنى ئەزەلدىن ئالمايدۇ.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	MDM نىڭ تور كۆرگۈچى ئارقىلىق كىرىش
+	Sign in with MDM's browser	SDM نىڭ تور كۆرگۈچى ئارقىلىق كىرىش
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6568,19 +6568,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	{date} دىن باشلاپ: MDM قوزغاتقۇچ يېڭىلانغاندىن كېيىن قايتا سىنايدۇ
+	Since {date}: MDM tries it again after a driver update	{date} دىن باشلاپ: SDM قوزغاتقۇچ يېڭىلانغاندىن كېيىن قايتا سىنايدۇ
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	{date} دىن باشلاپ: MDM كېيىنكى قوزغىلىشىدا قايتا سىنايدۇ
+	Since {date}: MDM tries it again at its next start	{date} دىن باشلاپ: SDM كېيىنكى قوزغىلىشىدا قايتا سىنايدۇ
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	{date} دىن باشلاپ: MDM {retry} دە قايتا سىنايدۇ
+	Since {date}: MDM tries it again on {retry}	{date} دىن باشلاپ: SDM {retry} دە قايتا سىنايدۇ
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	{date} دىن باشلاپ: MDM {retry} دە ياكى قوزغاتقۇچ يېڭىلانغاندىن كېيىن قايتا سىنايدۇ
+	Since {date}: MDM tries it again on {retry}, or after a driver update	{date} دىن باشلاپ: SDM {retry} دە ياكى قوزغاتقۇچ يېڭىلانغاندىن كېيىن قايتا سىنايدۇ
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6637,7 +6637,7 @@
 	Sites Logins	تور بېكەتلەرنىڭ كىرىش ئۇچۇرلىرى
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	تور بېكەتلەر ئەڭ ياخشى سۈپەتنى ئايرىم سىن ۋە ئاۋاز ھۆججىتى قىلىپ ئەۋەتىدۇ، ffmpeg ئۇلارنى بىرلەشتۈرىدۇ. بۇ سىستېمىدا MDM ئۆزىڭىزنىڭ ffmpeg نى ئىشلىتىدۇ: ffmpeg نى بوغچا باشقۇرغۇچىڭىز ئارقىلىق قاچىلاڭ.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	تور بېكەتلەر ئەڭ ياخشى سۈپەتنى ئايرىم سىن ۋە ئاۋاز ھۆججىتى قىلىپ ئەۋەتىدۇ، ffmpeg ئۇلارنى بىرلەشتۈرىدۇ. بۇ سىستېمىدا SDM ئۆزىڭىزنىڭ ffmpeg نى ئىشلىتىدۇ: ffmpeg نى بوغچا باشقۇرغۇچىڭىز ئارقىلىق قاچىلاڭ.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	تور بېكەتلەر ئەڭ ياخشى سۈپەتنى ئايرىم سىن ۋە ئاۋاز ھۆججىتى قىلىپ ئەۋەتىدۇ. ffmpeg ئۇلارنى ھەممە يەردە قويغىلى بولىدىغان بىر ھۆججەتكە بىرلەشتۈرىدۇ.
@@ -7058,7 +7058,7 @@
 	Sunday	يەكشەنبە
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	GitHub ھامىيلىرىدا MDM نى قوللاڭ
+	Support MDM on GitHub Sponsors	GitHub ھامىيلىرىدا SDM نى قوللاڭ
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7232,7 +7232,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	ئەڭ يۇقىرى سۈپەت، MP3، Opus ۋە FLAC ئۈچۈن ffmpeg كېرەك؛ MDM دا 32 بىتلىق Windows ئۈچۈن ffmpeg نىڭ نۇسخىسى يوق: «ياردەمچىلەر...» ئارقىلىق ئۆزىڭىزنىڭ ffmpeg نۇسخىسىنى تاللاڭ...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	ئەڭ يۇقىرى سۈپەت، MP3، Opus ۋە FLAC ئۈچۈن ffmpeg كېرەك؛ SDM دا 32 بىتلىق Windows ئۈچۈن ffmpeg نىڭ نۇسخىسى يوق: «ياردەمچىلەر...» ئارقىلىق ئۆزىڭىزنىڭ ffmpeg نۇسخىسىنى تاللاڭ...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7371,7 +7371,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	چۈشۈرۈش تىزىملىكىنى ساقلىغىلى بولمىدى: {error}. MDM ئىجرا بولۇۋاتقاندا ئۆزگەرتىشلەر ساقلىنىدۇ.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	چۈشۈرۈش تىزىملىكىنى ساقلىغىلى بولمىدى: {error}. SDM ئىجرا بولۇۋاتقاندا ئۆزگەرتىشلەر ساقلىنىدۇ.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	سىز ئاللىبۇرۇن بىلىدىغان چۈشۈرۈش باشقۇرغۇچ، تېخىمۇ تېز بولۇش ئۈچۈن قايتا قۇرۇلدى. GNU GPL 3-نۇسخىسى ياكى ئۇنىڭدىن كېيىنكى نۇسخىسى ئاستىدا ھەقسىز ۋە ئوچۇق كودلۇق. سىنلار yt-dlp ئارقىلىق تېپىلىدۇ؛ توررېنتلار librqbit ئارقىلىق ئىجرا قىلىنىدۇ.
@@ -7381,14 +7381,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	چۈشۈرۈلگەن ffmpeg MDM نىڭ تەكشۈرۈلگەن قۇرۇلمىلار تىزىملىكىدىكى قۇرۇلما ئەمەس، شۇڭا ئۇ قاچىلانمىدى
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	چۈشۈرۈلگەن ffmpeg SDM نىڭ تەكشۈرۈلگەن قۇرۇلمىلار تىزىملىكىدىكى قۇرۇلما ئەمەس، شۇڭا ئۇ قاچىلانمىدى
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	چۈشۈرۈلگەن پروگرامما ئىمزالانغان تەكشۈرۈش يىغىندىسىغا ماس كەلمەيدۇ
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	چۈشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قورالى MDM نىڭ تەكشۈرۈلگەن قۇرۇلمىلار تىزىملىكىدىكى ئىسىمغا ماس كەلمەيدۇ، شۇڭا ئۇ قاچىلانمىدى
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	چۈشۈرۈلگەن يۇمشاق دېتال رەسىم ئىشلەش قورالى SDM نىڭ تەكشۈرۈلگەن قۇرۇلمىلار تىزىملىكىدىكى ئىسىمغا ماس كەلمەيدۇ، شۇڭا ئۇ قاچىلانمىدى
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7642,7 +7642,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	بۇ تور بېكەت ھۆججەتنىڭ ئورنىغا تور بېتىنى (كۈتۈش بېتى، كاپچا ياكى كىرىش بېتى) ئەۋەتتى: ئۇلىنىشنى توركۆرگۈڭىزدە ئېچىپ، ئۇ يەردە تاماملاڭ، ئاندىن چۈشۈرۈش MDM غا قايتىپ كېلىدۇ
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	بۇ تور بېكەت ھۆججەتنىڭ ئورنىغا تور بېتىنى (كۈتۈش بېتى، كاپچا ياكى كىرىش بېتى) ئەۋەتتى: ئۇلىنىشنى توركۆرگۈڭىزدە ئېچىپ، ئۇ يەردە تاماملاڭ، ئاندىن چۈشۈرۈش SDM غا قايتىپ كېلىدۇ
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7677,27 +7677,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	بۇ تور بېكەتنىڭ گۇۋاھنامىسى yt-dlp تەرىپىدىنمۇ، بۇ كومپيۇتېر تەرىپىدىنمۇ ئىشەنچلىك دەپ قارالمىدى: ۋىرۇسقا قارشى يۇمشاق دېتالنىڭ تور سۈزگۈچى ياكى HTTPS نى ئوقۇيدىغان ۋاكالەتچى توسۇۋاتقان بولۇشى مۇمكىن. ئۇنىڭ HTTPS سىكانېرلاش ئىقتىدارىنى ئۆچۈرۈڭ ياكى ئۇنىڭ گۇۋاھنامىسىنى كومپيۇتېرنىڭكىگە قوشۇڭ، ئاندىن بەتنى قايتا ئىزدەڭ.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	بۇ تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسىنىڭ مۇددىتى {date} كۈنى ئۆتۈپ كەتتى، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	بۇ تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسىنىڭ مۇددىتى {date} كۈنى ئۆتۈپ كەتتى، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسىنىڭ ۋاقتى ئۆتۈپ كەتكەن، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسىنىڭ ۋاقتى ئۆتۈپ كەتكەن، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى ئادرېستىكىدىن باشقا تور بېكەت نامىغا بېرىلگەن، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى ئادرېستىكىدىن باشقا تور بېكەت نامىغا بېرىلگەن، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	بۇ تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى ئۆزى ئىمزالانغان، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	بۇ تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى ئۆزى ئىمزالانغان، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى تور بېكەتلەر ئۈچۈن ياسالمىغان، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى تور بېكەتلەر ئۈچۈن ياسالمىغان، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى ئىشەنچلىك ئەمەس (ئۇ ئۆزى ئىمزالانغان ياكى نامەلۇم گۇۋاھنامە تارقاتقۇچىدىن كەلگەن)، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى ئىشەنچلىك ئەمەس (ئۇ ئۆزى ئىمزالانغان ياكى نامەلۇم گۇۋاھنامە تارقاتقۇچىدىن كەلگەن)، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ (تور كۆرگۈچىڭىزمۇ بۇ ھەقتە ئاگاھلاندۇرىدۇ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7705,11 +7705,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى رەت قىلىندى، شۇڭا MDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ
+	the site's security certificate was refused, so MDM can't be sure it's the real site	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى رەت قىلىندى، شۇڭا SDM ئۇنىڭ ھەقىقىي تور بېكەت ئىكەنلىكىگە ئىشەنچ قىلالمايدۇ
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى تارقاتقۇچى تەرىپىدىن بىكار قىلىندى، شۇڭا MDM ئۇنىڭغا ئىشەنمەيدۇ
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	تور بېكەتنىڭ بىخەتەرلىك گۇۋاھنامىسى تارقاتقۇچى تەرىپىدىن بىكار قىلىندى، شۇڭا SDM ئۇنىڭغا ئىشەنمەيدۇ
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7717,7 +7717,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	سىستېما ئاچقۇچ ھالقىسى قۇلۇپلانغان، MDM ئۇنى ئاچمايدۇ؛ شۇڭا كىرىش ئۇچۇرلىرى ۋە مەخپىي نومۇرلار MDM تەڭشەكلىرىدە ساقلىنىدۇ، بۇلارنى پەقەت ئىشلەتكۈچى ھېساباتىلا ئوقۇيالايدۇ.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	سىستېما ئاچقۇچ ھالقىسى قۇلۇپلانغان، SDM ئۇنى ئاچمايدۇ؛ شۇڭا كىرىش ئۇچۇرلىرى ۋە مەخپىي نومۇرلار SDM تەڭشەكلىرىدە ساقلىنىدۇ، بۇلارنى پەقەت ئىشلەتكۈچى ھېساباتىلا ئوقۇيالايدۇ.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7899,7 +7899,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	بۇ ھۆججەت MDM نىڭ مۇلازىمېتىردىن يېشىپ چىقالمايدىغان ئۇسۇلدا پىرىسلانغان ({method}): پۈتۈن ئارخىپنى چۈشۈرۈڭ
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	بۇ ھۆججەت SDM نىڭ مۇلازىمېتىردىن يېشىپ چىقالمايدىغان ئۇسۇلدا پىرىسلانغان ({method}): پۈتۈن ئارخىپنى چۈشۈرۈڭ
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7941,7 +7941,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	بۇ MDM نىڭ مۇلازىمېتىردا ئىچىنى كۆرەلەيدىغان ZIP ئارخىپى ئەمەس: پۈتۈن ھۆججەتنى چۈشۈرۈڭ
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	بۇ SDM نىڭ مۇلازىمېتىردا ئىچىنى كۆرەلەيدىغان ZIP ئارخىپى ئەمەس: پۈتۈن ھۆججەتنى چۈشۈرۈڭ
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -8003,7 +8003,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	بۇ بېكەت پەقەت تىزىملاتقان ئىشلەتكۈچىلەرگىلا بۇ سىننى كۆرۈشكە رۇخسەت قىلىدۇ. MDM نىڭ تور كۆرگۈچىسى ئارقىلىق تىزىملىتىپ، ئاندىن قايتا سىناڭ.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	بۇ بېكەت پەقەت تىزىملاتقان ئىشلەتكۈچىلەرگىلا بۇ سىننى كۆرۈشكە رۇخسەت قىلىدۇ. SDM نىڭ تور كۆرگۈچىسى ئارقىلىق تىزىملىتىپ، ئاندىن قايتا سىناڭ.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8088,7 +8088,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	{service} ئارقىلىق: مۇلازىمەت توررېنتنى چۈشۈرىدۇ، ئاندىن MDM ئۇنىڭ ھۆججەتلىرىنى چۈشۈرىدۇ
+	Through {service}: the service downloads the torrent, then MDM its files	{service} ئارقىلىق: مۇلازىمەت توررېنتنى چۈشۈرىدۇ، ئاندىن SDM ئۇنىڭ ھۆججەتلىرىنى چۈشۈرىدۇ
 #. text in the Scheduler window
 #, machine
 	Thursday	پەيشەنبە
@@ -8377,7 +8377,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	بۇ كودنى {page} غا كىرگۈزۈپ MDM غا رۇخسەت قىلىڭ؛ سىزنى ساقلاۋاتىدۇ (كودنىڭ ۋاقتى {time} دە ئۆتىدۇ).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	بۇ كودنى {page} غا كىرگۈزۈپ SDM غا رۇخسەت قىلىڭ؛ سىزنى ساقلاۋاتىدۇ (كودنىڭ ۋاقتى {time} دە ئۆتىدۇ).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8442,7 +8442,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	MDM قايتا قوزغالغۇچە
+	Until MDM restarts	SDM قايتا قوزغالغۇچە
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8568,13 +8568,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	MDM نىڭ ئۆزىنىڭ نۇسخىسىنى ئىشلىتىڭ
+	Use MDM's own copy	SDM نىڭ ئۆزىنىڭ نۇسخىسىنى ئىشلىتىڭ
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	MDM نىڭ ئۆزىنىڭ {name} نۇسخىسىنى ئىشلىتىش
+	Use MDM's own copy of {name}	SDM نىڭ ئۆزىنىڭ {name} نۇسخىسىنى ئىشلىتىش
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8941,7 +8941,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows ئىناۋەت باشقۇرغۇچى جاۋاب بەرمىدى، شۇڭا كىرىش ئۇچۇرلىرى ۋە مەخپىي نومۇرلار MDM نىڭ تەڭشەكلىرىدە ساقلىنىدۇ، Windows ھېساباتىڭىز ئۈچۈن شىفىرلانغان.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows ئىناۋەت باشقۇرغۇچى جاۋاب بەرمىدى، شۇڭا كىرىش ئۇچۇرلىرى ۋە مەخپىي نومۇرلار SDM نىڭ تەڭشەكلىرىدە ساقلىنىدۇ، Windows ھېساباتىڭىز ئۈچۈن شىفىرلانغان.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8976,7 +8976,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	خاتالىق كودى. MDM دا يېڭى كودنى كۆرسىتىپ قايتا سىناڭ.
+	Wrong code. Show a new code in MDM and try again.	خاتالىق كودى. SDM دا يېڭى كودنى كۆرسىتىپ قايتا سىناڭ.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9038,7 +9038,7 @@
 	Your browser	كۆرسەتكۈچىڭىز
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	كۆڭۈلدىكى تور كۆرگۈچىڭىز MDM بىلىدىغان تور كۆرگۈچ ئەمەس: ھازىرقى Chrome نىڭ User-Agent ى
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	كۆڭۈلدىكى تور كۆرگۈچىڭىز SDM بىلىدىغان تور كۆرگۈچ ئەمەس: ھازىرقى Chrome نىڭ User-Agent ى
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9055,7 +9055,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	ئۆزىڭىزنىڭ پروگراممىسى ({version}) بەك كونا: MDM {oldest} ياكى ئۇنىڭدىن يېڭىسىنى تەلەپ قىلىدۇ
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	ئۆزىڭىزنىڭ پروگراممىسى ({version}) بەك كونا: SDM {oldest} ياكى ئۇنىڭدىن يېڭىسىنى تەلەپ قىلىدۇ
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9079,7 +9079,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp ئۆزىنىڭ سەپلىمە ھۆججەتلىرىنىمۇ ئوقۇيدۇ (Windows تا %APPDATA%\\yt-dlp\\config.txt، Linux ۋە macOS تا ~/.config/yt-dlp/config). MDM تاللىغان كۆپ قىسىم تەڭشەكلەر، يەنى قىسقۇچ، نام ۋە سۈپەت يەنىلا كۈچكە ئىگە بولىدۇ، ئەمما ئۇ يەردىكى سىنلارنى ئاتلايدىغان ياكى سۈزەلەيدىغان تاللاشلارمۇ قوللىنىلىدۇ.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp ئۆزىنىڭ سەپلىمە ھۆججەتلىرىنىمۇ ئوقۇيدۇ (Windows تا %APPDATA%\\yt-dlp\\config.txt، Linux ۋە macOS تا ~/.config/yt-dlp/config). SDM تاللىغان كۆپ قىسىم تەڭشەكلەر، يەنى قىسقۇچ، نام ۋە سۈپەت يەنىلا كۈچكە ئىگە بولىدۇ، ئەمما ئۇ يەردىكى سىنلارنى ئاتلايدىغان ياكى سۈزەلەيدىغان تاللاشلارمۇ قوللىنىلىدۇ.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9198,7 +9198,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} جۈپلەشتۈرۈلدى. ئۇ ھازىر MDM نى كونترول قىلالايدۇ.
+	{device} is paired. It can control MDM now.	{device} جۈپلەشتۈرۈلدى. ئۇ ھازىر SDM نى كونترول قىلالايدۇ.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9257,7 +9257,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} بۇ نۆۋەتتىن ئايرىلىدۇ. ئۇ چۈشۈرۈشلەردە قالىدۇ، ئۇ يەردىن ئۆزىڭىز باشلىيالايسىز.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} نى MDM دىن سۆرەپ چىقىرىپ باشقا جايغا يۆتكىدىڭىز، MDM ئۇنىڭ قەيەرگە يۆتكەلگەنلىكىنى بىلەلمىدى. ئۇنى تاشلىغان يەردىن ئىزدەڭ.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} نى SDM دىن سۆرەپ چىقىرىپ باشقا جايغا يۆتكىدىڭىز، SDM ئۇنىڭ قەيەرگە يۆتكەلگەنلىكىنى بىلەلمىدى. ئۇنى تاشلىغان يەردىن ئىزدەڭ.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9269,7 +9269,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: بۇ ھۆججەتلەر دىسكىدا قالدى، چۈنكى MDM ئۇلارنى قۇرمىغان ياكى باشقا چۈشۈرۈش ئۇلارنى ئىشلىتىۋاتىدۇ:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: بۇ ھۆججەتلەر دىسكىدا قالدى، چۈنكى SDM ئۇلارنى قۇرمىغان ياكى باشقا چۈشۈرۈش ئۇلارنى ئىشلىتىۋاتىدۇ:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9388,7 +9388,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} بىر 7z ياكى RAR ئارخىپى. MDM بۇلارنى 7-Zip ئارقىلىق چىقىرىدۇ، لېكىن ئۇ قاچىلانمىغان.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} بىر 7z ياكى RAR ئارخىپى. SDM بۇلارنى 7-Zip ئارقىلىق چىقىرىدۇ، لېكىن ئۇ قاچىلانمىغان.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9438,7 +9438,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} بەك كونا: MDM {oldest} ياكى ئۇنىڭدىن يېڭىسىنى تەلەپ قىلىدۇ
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} بەك كونا: SDM {oldest} ياكى ئۇنىڭدىن يېڭىسىنى تەلەپ قىلىدۇ
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9530,7 +9530,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}، MDM نىڭ ئىلگىرىكى نۇسخىسى: كېيىنكى يېڭىلاشتا Node.js ئۇنىڭ ئورنىنى ئالىدۇ
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}، SDM نىڭ ئىلگىرىكى نۇسخىسى: كېيىنكى يېڭىلاشتا Node.js ئۇنىڭ ئورنىنى ئالىدۇ
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9546,7 +9546,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} ئاستىلاتقۇسىنى سورايدۇ؛ MDM بىر مىنۇتتىن كېيىن قايتا سىنايدۇ
+	{service} asks to slow down; MDM will try again in a minute	{service} ئاستىلاتقۇسىنى سورايدۇ؛ SDM بىر مىنۇتتىن كېيىن قايتا سىنايدۇ
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9556,7 +9556,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} بۇ توررېنتنى ئالغىلى بولمايدۇ: ھېچكىم ھەمبەھىرلىمەيدۇ ياكى ئۇنىڭ ئۇلىنىشىنى ئوقۇغىلى بولمايدۇ
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} ھازىر بۇ ھۆججەت ساھىبىگە يېتەلمەيدۇ؛ MDM كېيىن قايتا سىنايدۇ
+	{service} can't reach this file host right now; MDM will try again later	{service} ھازىر بۇ ھۆججەت ساھىبىگە يېتەلمەيدۇ؛ SDM كېيىن قايتا سىنايدۇ
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9595,7 +9595,7 @@
 	{service}: this needs a premium account	{service}: بۇنىڭغا ئەلا ھېسابات كېرەك
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: ھېساباتىڭىز ئارقىلىق بىرلا ۋاقىتتا بەك كۆپ ھۆججەت چۈشۈرۈلۈۋاتىدۇ؛ MDM قايتا سىنايدۇ
+	{service}: too many downloads at once through your account; MDM will try again	{service}: ھېساباتىڭىز ئارقىلىق بىرلا ۋاقىتتا بەك كۆپ ھۆججەت چۈشۈرۈلۈۋاتىدۇ؛ SDM قايتا سىنايدۇ
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9777,7 +9777,7 @@ extension	Add it from the Chrome Web Store	Chrome تور دۇكىنىدىن قو
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	MDM غا قوشۇلدى
+extension	Added to MDM	SDM غا قوشۇلدى
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10024,7 +10024,7 @@ extension	Forget	ئۇنتۇش
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	MDM نى ئېلىڭ
+extension	Get MDM	SDM نى ئېلىڭ
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10148,7 +10148,7 @@ extension	Looking up took too long	ئىزدەش بەك ئۇزۇنغا سوزۇل
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM جاۋاب بەرمىدى
+extension	MDM didn't answer	SDM جاۋاب بەرمىدى
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10414,7 +10414,7 @@ extension	Send to Link grabber	ئۇلىنىش تۇتقۇچقا ئەۋەتىش
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	MDM غا ئەۋەتىۋاتىدۇ...
+extension	Sending to MDM...	SDM غا ئەۋەتىۋاتىدۇ...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10491,7 +10491,7 @@ extension	Starting...	باشلىنىۋاتىدۇ...
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	MDM نى قوللاڭ
+extension	Support MDM	SDM نى قوللاڭ
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -10980,7 +10980,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	كېلەر قېتىم MDM قوزغالغاندا ئىجرا بولىدۇ
+menu	Applies the next time MDM starts	كېلەر قېتىم SDM قوزغالغاندا ئىجرا بولىدۇ
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11276,7 +11276,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL بۇ يەردىكى گ�
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	بۇ كومپيۇتېردىكى OpenGL MDM نى سىزىشقا بەك كونا
+menu	OpenGL here is too old to draw MDM	بۇ كومپيۇتېردىكى OpenGL SDM نى سىزىشقا بەك كونا
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11384,7 +11384,7 @@ menu	Software (llvmpipe) draws from the next start	يۇمشاق دېتال (llvm
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	يۇمشاق دېتال (llvmpipe): بۇ يەردىكى گرافىك كارتىسىدا MDM ئۈچۈن قوزغاتقۇچ يوق
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	يۇمشاق دېتال (llvmpipe): بۇ يەردىكى گرافىك كارتىسىدا SDM ئۈچۈن قوزغاتقۇچ يوق
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11406,7 +11406,7 @@ menu	Stop Download	چۈشۈرۈشنى توختىتىش
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	&MDM نى قوللاڭ
+menu	Support &MDM	&SDM نى قوللاڭ
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

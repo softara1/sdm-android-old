@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	ປ່ອງຢ້ຽມ “ດາວໂຫຼດສຳເລັດ” ແລະ ປ່ອງຢ້ຽມອື່ນໆທີ່ MDM ເປີດເອງຈະລໍຖ້າໃນຂະນະທີ່ເກມ, ແອັບ ຫຼື ວິດີໂອແບບເຕັມຈໍ, ການນຳສະເໜີ ຫຼື ໜ້າຈໍລັອກເປີດຢູ່, ແລະ ຈະສະແດງເມື່ອທ່ານກັບມາ. ປ່ອງຢ້ຽມທີ່ທ່ານເປີດເອງ ແລະ ລິ້ງຈາກບຣາວເຊີຂອງທ່ານຈະສະແດງຢູ່ສະເໝີ
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	ປ່ອງຢ້ຽມ “ດາວໂຫຼດສຳເລັດ” ແລະ ປ່ອງຢ້ຽມອື່ນໆທີ່ SDM ເປີດເອງຈະລໍຖ້າໃນຂະນະທີ່ເກມ, ແອັບ ຫຼື ວິດີໂອແບບເຕັມຈໍ, ການນຳສະເໜີ ຫຼື ໜ້າຈໍລັອກເປີດຢູ່, ແລະ ຈະສະແດງເມື່ອທ່ານກັບມາ. ປ່ອງຢ້ຽມທີ່ທ່ານເປີດເອງ ແລະ ລິ້ງຈາກບຣາວເຊີຂອງທ່ານຈະສະແດງຢູ່ສະເໝີ
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	ບໍລິການ debrid ໃຊ້ບັນຊີແບບຈ່າຍເງິນຂອງທ່ານເພື່ອດາວໂຫຼດລິ້ງຈາກໂຮສໄຟລ໌ ແລະສົ່ງລິ້ງໂດຍກົງໃຫ້ MDM. ໃຊ້ສະເພາະບັນຊີຂອງທ່ານເອງ: ການແບ່ງປັນບັນຊີ ຫຼືລິ້ງຂອງບັນຊີຈະລະເມີດຂໍ້ກຳນົດຂອງບໍລິການ ແລະອາດເຮັດໃຫ້ບັນຊີຖືກລະງັບ. ການດາວໂຫຼດທີ່ບຣາວເຊີເລີ່ມໄວ້ແລ້ວຈະຍັງຄົງເປັນຄືເກົ່າ.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	ບໍລິການ debrid ໃຊ້ບັນຊີແບບຈ່າຍເງິນຂອງທ່ານເພື່ອດາວໂຫຼດລິ້ງຈາກໂຮສໄຟລ໌ ແລະສົ່ງລິ້ງໂດຍກົງໃຫ້ SDM. ໃຊ້ສະເພາະບັນຊີຂອງທ່ານເອງ: ການແບ່ງປັນບັນຊີ ຫຼືລິ້ງຂອງບັນຊີຈະລະເມີດຂໍ້ກຳນົດຂອງບໍລິການ ແລະອາດເຮັດໃຫ້ບັນຊີຖືກລະງັບ. ການດາວໂຫຼດທີ່ບຣາວເຊີເລີ່ມໄວ້ແລ້ວຈະຍັງຄົງເປັນຄືເກົ່າ.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	ການຍ້າຍຖືກຢຸດກາງຄັນເມື່ອ MDM ປິດ: ໄຟລ໌ດາວໂຫຼດຢູ່ໃນ {folder}
+	A move was cut short when MDM closed: the download is in {folder}	ການຍ້າຍຖືກຢຸດກາງຄັນເມື່ອ SDM ປິດ: ໄຟລ໌ດາວໂຫຼດຢູ່ໃນ {folder}
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	ເພີ່ມໃສ່ MDM
+	Add to MDM	ເພີ່ມໃສ່ SDM
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	ເພີ່ມແລ້ວ. MDM ກຳລັງອ່ານ torrent: ມັນຈະເຂົ້າຮ່ວມລາຍການໃນອີກບໍ່ດົນ.
+	Added. MDM is reading the torrent: it joins the list in a moment.	ເພີ່ມແລ້ວ. SDM ກຳລັງອ່ານ torrent: ມັນຈະເຂົ້າຮ່ວມລາຍການໃນອີກບໍ່ດົນ.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	ທັງໝົດຂອງຜູ້ອັບໂຫຼດ
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	ທັງສາມເປັນໂອເພນຊອດ. MDM ດາວໂຫຼດພວກມັນຈາກລຸ້ນທາງການດ້ວຍໂຕດາວໂຫຼດຂອງຕົນເອງ ແລະກວດລາຍເຊັນຂອງແຕ່ລະໄຟລ໌ກ່ອນນຳໄປໃຊ້. ປະມານ 140 MB, ດາວໂຫຼດຄັ້ງດຽວ.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	ທັງສາມເປັນໂອເພນຊອດ. SDM ດາວໂຫຼດພວກມັນຈາກລຸ້ນທາງການດ້ວຍໂຕດາວໂຫຼດຂອງຕົນເອງ ແລະກວດລາຍເຊັນຂອງແຕ່ລະໄຟລ໌ກ່ອນນຳໄປໃຊ້. ປະມານ 140 MB, ດາວໂຫຼດຄັ້ງດຽວ.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1251,7 +1251,7 @@
 	Bosnia and Herzegovina	ບອສເນຍ ແລະ ແຮກເຊໂກວິນາ
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	ທັງສອງແມ່ນໂອເພນຊອດ. MDM ໄດ້ຮັບພວກມັນຈາກການປ່ອຍຢ່າງເປັນທາງການດ້ວຍຕົວດາວໂຫຼດຂອງມັນເອງ ແລະກວດສອບລາຍເຊັນຂອງແຕ່ລະໄຟລ໌ກ່ອນທີ່ຈະດໍາເນີນການ. ປະມານ 100 MB, ພຽງຄັ້ງດຽວ.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	ທັງສອງແມ່ນໂອເພນຊອດ. SDM ໄດ້ຮັບພວກມັນຈາກການປ່ອຍຢ່າງເປັນທາງການດ້ວຍຕົວດາວໂຫຼດຂອງມັນເອງ ແລະກວດສອບລາຍເຊັນຂອງແຕ່ລະໄຟລ໌ກ່ອນທີ່ຈະດໍາເນີນການ. ປະມານ 100 MB, ພຽງຄັ້ງດຽວ.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1473,15 +1473,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	ຖ້າເລືອກ, ການຄລິກໃສ່ໄອຄອນຂອງ MDM ຈະສະແດງສິ່ງທີ່ກຳລັງດາວໂຫຼດ, ພ້ອມດ້ວຍຢຸດຊົ່ວຄາວ ແລະ ຍົກເລີກ, ແລະ ການຄລິກສອງຄັ້ງຈະເປີດໜ້າຕ່າງ; ຖ້າບໍ່ເລືອກ, ການຄລິກຈະສະແດງ ຫຼື ເຊື່ອງໜ້າຕ່າງ
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	ຖ້າເລືອກ, ການຄລິກໃສ່ໄອຄອນຂອງ SDM ຈະສະແດງສິ່ງທີ່ກຳລັງດາວໂຫຼດ, ພ້ອມດ້ວຍຢຸດຊົ່ວຄາວ ແລະ ຍົກເລີກ, ແລະ ການຄລິກສອງຄັ້ງຈະເປີດໜ້າຕ່າງ; ຖ້າບໍ່ເລືອກ, ການຄລິກຈະສະແດງ ຫຼື ເຊື່ອງໜ້າຕ່າງ
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	ເມື່ອໝາຍຖືກ, ການປິດໜ້າຕ່າງຈະເຮັດໃຫ້ MDM ເຮັດວຽກຕໍ່ໄປ: ຈະເຊື່ອງໃນພື້ນທີ່ແຈ້ງເຕືອນຖ້າມີ, ຫຼືຫຍໍ້ລົງໃນແຖບໜ້າວຽກຖ້າບໍ່ມີ, ແລະການດາວໂຫຼດຈະສືບຕໍ່; ຖ້າບໍ່ໝາຍຖືກ, ການປິດໜ້າຕ່າງຈະອອກຈາກ MDM
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	ເມື່ອໝາຍຖືກ, ການປິດໜ້າຕ່າງຈະເຮັດໃຫ້ SDM ເຮັດວຽກຕໍ່ໄປ: ຈະເຊື່ອງໃນພື້ນທີ່ແຈ້ງເຕືອນຖ້າມີ, ຫຼືຫຍໍ້ລົງໃນແຖບໜ້າວຽກຖ້າບໍ່ມີ, ແລະການດາວໂຫຼດຈະສືບຕໍ່; ຖ້າບໍ່ໝາຍຖືກ, ການປິດໜ້າຕ່າງຈະອອກຈາກ SDM
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	ເມື່ອໝາຍເລືອກ, ການດາວໂຫຼດຈາກໜ້າຕ່າງສ່ວນຕົວຂອງບຣາວເຊີຈະຖືກບັນທຶກໄວ້ໃນລາຍການ ແລະຍັງຄົງຢູ່ເມື່ອ MDM ເລີ່ມຕົ້ນໃໝ່; ເມື່ອບໍ່ໝາຍເລືອກ, ການດາວໂຫຼດຈະຖືກເກັບໄວ້ໃນໜ່ວຍຄວາມຈຳເທົ່ານັ້ນ ແລະຈະຫາຍໄປເມື່ອ MDM ປິດ. ຄຸກກີ້ຂອງພວກມັນຈະບໍ່ຖືກບັນທຶກ.
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	ເມື່ອໝາຍເລືອກ, ການດາວໂຫຼດຈາກໜ້າຕ່າງສ່ວນຕົວຂອງບຣາວເຊີຈະຖືກບັນທຶກໄວ້ໃນລາຍການ ແລະຍັງຄົງຢູ່ເມື່ອ SDM ເລີ່ມຕົ້ນໃໝ່; ເມື່ອບໍ່ໝາຍເລືອກ, ການດາວໂຫຼດຈະຖືກເກັບໄວ້ໃນໜ່ວຍຄວາມຈຳເທົ່ານັ້ນ ແລະຈະຫາຍໄປເມື່ອ SDM ປິດ. ຄຸກກີ້ຂອງພວກມັນຈະບໍ່ຖືກບັນທຶກ.
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1867,7 +1867,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	ບໍ່ສາມາດກວດສອບການອັບເດດໄດ້: MDM ຈະລອງໃໝ່ອີກຄັ້ງພາຍຫຼັງ
+	Couldn't check for updates: MDM tries again later	ບໍ່ສາມາດກວດສອບການອັບເດດໄດ້: SDM ຈະລອງໃໝ່ອີກຄັ້ງພາຍຫຼັງ
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1914,13 +1914,13 @@
 	Customize "Download progress" dialog	ປັບແຕ່ງກ່ອງໂຕ້ຕອບ “ຄວາມຄືບໜ້າການດາວໂຫຼດ”
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	ປັບແຕ່ງປຸ່ມເພື່ອປ້ອງກັນ ຫຼື ບັງຄັບການດາວໂຫຼດດ້ວຍ MDM
+	Customize keys to prevent or force downloading with MDM	ປັບແຕ່ງປຸ່ມເພື່ອປ້ອງກັນ ຫຼື ບັງຄັບການດາວໂຫຼດດ້ວຍ SDM
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	ປັບແຕ່ງແຜງດາວໂຫຼດ MDM ໃນບຣາວເຊີ
+	Customize MDM Download panels in browsers	ປັບແຕ່ງແຜງດາວໂຫຼດ SDM ໃນບຣາວເຊີ
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	ປັບແຕ່ງລາຍການເມນູ MDM ໃນເມນູຄລິກຂວາຂອງບຣາວເຊີ
+	Customize MDM menu items in context menu of browsers	ປັບແຕ່ງລາຍການເມນູ SDM ໃນເມນູຄລິກຂວາຂອງບຣາວເຊີ
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2065,7 +2065,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	ອຸປະກອນທີ່ MDM ນີ້ສົ່ງໄປ:
+	Devices this MDM sends to:	ອຸປະກອນທີ່ SDM ນີ້ສົ່ງໄປ:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2194,7 +2194,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	ການແຈ້ງດາວໂຫຼດສຳເລັດຖືກພັກໄວ້ຈົນກວ່າ MDM ຈະເລີ່ມໃໝ່
+	Download complete is snoozed until MDM restarts	ການແຈ້ງດາວໂຫຼດສຳເລັດຖືກພັກໄວ້ຈົນກວ່າ SDM ຈະເລີ່ມໃໝ່
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2358,11 +2358,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	ກຳລັງດາວໂຫຼດສຳເນົາຂອງ MDM ເອງ...
+	Downloading MDM's own copy...	ກຳລັງດາວໂຫຼດສຳເນົາຂອງ SDM ເອງ...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	ກຳລັງດາວໂຫຼດສຳເນົາຂອງ MDM ເອງ... {percent}%
+	Downloading MDM's own copy... {percent}%	ກຳລັງດາວໂຫຼດສຳເນົາຂອງ SDM ເອງ... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2414,7 +2414,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	ການດາວໂຫຼດຈາກໜ້າຕ່າງສ່ວນຕົວຂອງບຣາວເຊີຍັງຄົງຢູ່ໃນລາຍການ MDM ຄືກັບລາຍການອື່ນ ແມ່ນແຕ່ຫຼັງຈາກເລີ່ມ MDM ໃໝ່; ຄຸກກີ້ຂອງລາຍການເຫຼົ່ານີ້ຈະບໍ່ຖືກບັນທຶກ. ເພື່ອເກັບລາຍການເຫຼົ່ານີ້ໄວ້ໃນໜ່ວຍຄວາມຈຳເທົ່ານັ້ນ, ໃຫ້ຍົກເລີກການເລືອກ {options} → {general} → {checkbox}.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	ການດາວໂຫຼດຈາກໜ້າຕ່າງສ່ວນຕົວຂອງບຣາວເຊີຍັງຄົງຢູ່ໃນລາຍການ SDM ຄືກັບລາຍການອື່ນ ແມ່ນແຕ່ຫຼັງຈາກເລີ່ມ SDM ໃໝ່; ຄຸກກີ້ຂອງລາຍການເຫຼົ່ານີ້ຈະບໍ່ຖືກບັນທຶກ. ເພື່ອເກັບລາຍການເຫຼົ່ານີ້ໄວ້ໃນໜ່ວຍຄວາມຈຳເທົ່ານັ້ນ, ໃຫ້ຍົກເລີກການເລືອກ {options} → {general} → {checkbox}.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2449,14 +2449,14 @@
 	Drag the file into a folder or an app	ລາກໄຟລ໌ໃສ່ໂຟນເດີ ຫຼື ແອັບ
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	ລາກອອກຈາກ “ດາວໂຫຼດສຳເລັດ” ແລະຍ້າຍໄປບ່ອນທີ່ MDM ບໍ່ສາມາດລະບຸໄດ້
+	Dragged out of Download complete and moved to a place MDM couldn't learn	ລາກອອກຈາກ “ດາວໂຫຼດສຳເລັດ” ແລະຍ້າຍໄປບ່ອນທີ່ SDM ບໍ່ສາມາດລະບຸໄດ້
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	ລາກອອກຈາກ “ດາວໂຫຼດສຳເລັດ” ແລະ ຍ້າຍໄປທີ່ {folder}
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	ຖືກລາກອອກຈາກລາຍການ ແລະຍ້າຍໄປບ່ອນທີ່ MDM ບໍ່ສາມາດຮຽນຮູ້ໄດ້
+	Dragged out of the list and moved to a place MDM couldn't learn	ຖືກລາກອອກຈາກລາຍການ ແລະຍ້າຍໄປບ່ອນທີ່ SDM ບໍ່ສາມາດຮຽນຮູ້ໄດ້
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2539,7 +2539,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	ສິ້ນສຸດ ແລະ ເລີ່ມ MDM ໃໝ່
+	End and restart MDM	ສິ້ນສຸດ ແລະ ເລີ່ມ SDM ໃໝ່
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	ໃສ່ລິ້ງແມັກເນັດ ຫຼືເລືອກໄຟລ໌ .torrent
@@ -3036,7 +3036,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	ຈາກໜ້າຕ່າງສ່ວນຕົວ: ເກັບໄວ້ໃນໜ່ວຍຄວາມຈຳເທົ່ານັ້ນ, ຫາຍໄປຈາກລາຍການເມື່ອ MDM ປິດ
+	From a private window: in memory only, gone from the list when MDM closes	ຈາກໜ້າຕ່າງສ່ວນຕົວ: ເກັບໄວ້ໃນໜ່ວຍຄວາມຈຳເທົ່ານັ້ນ, ຫາຍໄປຈາກລາຍການເມື່ອ SDM ປິດ
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3095,7 +3095,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	ແກເລີຣີຕ້ອງການ gallery-dl, ເຊິ່ງ MDM ຍັງບໍ່ສາມາດຕິດຕັ້ງໃນໂທລະສັບໄດ້. ເພີ່ມຮູບພາບເປັນໄຟລ໌ແທນ (ເພີ່ມລິ້ງ).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	ແກເລີຣີຕ້ອງການ gallery-dl, ເຊິ່ງ SDM ຍັງບໍ່ສາມາດຕິດຕັ້ງໃນໂທລະສັບໄດ້. ເພີ່ມຮູບພາບເປັນໄຟລ໌ແທນ (ເພີ່ມລິ້ງ).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3466,7 +3466,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram ບໍ່ໄດ້ສົ່ງວິດີໂອນີ້: ອາດຕ້ອງເຂົ້າສູ່ລະບົບ ຫຼື Instagram ກຳລັງຈຳກັດການຮ້ອງຂໍຊົ່ວຄາວ. ເຂົ້າສູ່ລະບົບຜ່ານເບົາເຊີຂອງ MDM ຫຼືລອງອີກຄັ້ງພາຍຫຼັງ.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram ບໍ່ໄດ້ສົ່ງວິດີໂອນີ້: ອາດຕ້ອງເຂົ້າສູ່ລະບົບ ຫຼື Instagram ກຳລັງຈຳກັດການຮ້ອງຂໍຊົ່ວຄາວ. ເຂົ້າສູ່ລະບົບຜ່ານເບົາເຊີຂອງ SDM ຫຼືລອງອີກຄັ້ງພາຍຫຼັງ.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3558,7 +3558,7 @@
 	It could not start: {error}	ມັນບໍ່ສາມາດເລີ່ມຕົ້ນໄດ້: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	ມັນບໍ່ຕອບ. ກວດສອບວ່າ MDM ກຳລັງເຮັດວຽກຢູ່ບ່ອນນັ້ນ, ໃນເຄືອຂ່າຍດຽວກັນ.
+	it does not answer. Check that MDM runs there, on the same network.	ມັນບໍ່ຕອບ. ກວດສອບວ່າ SDM ກຳລັງເຮັດວຽກຢູ່ບ່ອນນັ້ນ, ໃນເຄືອຂ່າຍດຽວກັນ.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3574,7 +3574,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	ມັນບໍ່ແມ່ນໄຟລ໌ເກັບທີ່ MDM ແຍກໄດ້
+	it is not an archive MDM extracts	ມັນບໍ່ແມ່ນໄຟລ໌ເກັບທີ່ SDM ແຍກໄດ້
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3614,7 +3614,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	ສາມາດເພີ່ມກຸ່ມຊື່ໄຟລ໌ຕາມລໍາດັບ ເຊັ່ນ img001.jpg, img002.jpg, ແລະອື່ນໆ,\nimg100.jpg ໃສ່ໃນຄິວການດາວໂຫຼດ MDM. ໃຊ້ເຄື່ອງໝາຍດາວສຳລັບຮູບແບບຊື່ໄຟລ໌.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	ສາມາດເພີ່ມກຸ່ມຊື່ໄຟລ໌ຕາມລໍາດັບ ເຊັ່ນ img001.jpg, img002.jpg, ແລະອື່ນໆ,\nimg100.jpg ໃສ່ໃນຄິວການດາວໂຫຼດ SDM. ໃຊ້ເຄື່ອງໝາຍດາວສຳລັບຮູບແບບຊື່ໄຟລ໌.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3718,7 +3718,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	ຮັກສາຕົວຊ່ວຍຂອງ MDM ໃຫ້ທັນສະໄໝໂດຍອັດຕະໂນມັດ
+	Keep MDM's helpers up to date automatically	ຮັກສາຕົວຊ່ວຍຂອງ SDM ໃຫ້ທັນສະໄໝໂດຍອັດຕະໂນມັດ
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3823,7 +3823,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	ອະນຸຍາດໃຫ້ໂທລະສັບ ແລະ ຄອມພິວເຕີໃນເຄືອຂ່າຍທ້ອງຖິ່ນຄວບຄຸມ MDM
+	Let phones and computers on the local network control MDM	ອະນຸຍາດໃຫ້ໂທລະສັບ ແລະ ຄອມພິວເຕີໃນເຄືອຂ່າຍທ້ອງຖິ່ນຄວບຄຸມ SDM
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4088,7 +4088,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	ຫຼາຍ peer ຮັບພຽງແຕ່ uTP. ຖ້າບໍ່ມີ, MDM ບໍ່ສາມາດເຂົ້າເຖິງພວກມັນໄດ້.
+	Many peers take only uTP. Without it, MDM can't reach them.	ຫຼາຍ peer ຮັບພຽງແຕ່ uTP. ຖ້າບໍ່ມີ, SDM ບໍ່ສາມາດເຂົ້າເຖິງພວກມັນໄດ້.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4150,102 +4150,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM ບໍ່ສາມາດເຂົ້າເຖິງໄດ້ໃນເຄືອຂ່າຍຕອນນີ້: ຕົວເລືອກ → ຣີໂມດ ບອກເຫດຜົນ.
+	MDM can't be reached on the network now: Options → Remote says why.	SDM ບໍ່ສາມາດເຂົ້າເຖິງໄດ້ໃນເຄືອຂ່າຍຕອນນີ້: ຕົວເລືອກ → ຣີໂມດ ບອກເຫດຜົນ.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM ບໍ່ສາມາດດາວໂຫຼດທີ່ຢູ່ນີ້ໄດ້.
+	MDM cannot download this address.	SDM ບໍ່ສາມາດດາວໂຫຼດທີ່ຢູ່ນີ້ໄດ້.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM ບໍ່ສາມາດເພີ່ມມັນໄດ້.
+	MDM could not add it.	SDM ບໍ່ສາມາດເພີ່ມມັນໄດ້.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM ບໍ່ສາມາດເຮັດໄດ້.
+	MDM could not do it.	SDM ບໍ່ສາມາດເຮັດໄດ້.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM ບໍ່ໄດ້ສ້າງໄຟລ໌ເຫຼົ່ານີ້. ການເລີ່ມຕົ້ນ torrent ສາມາດປັບຂະໜາດພວກມັນ ແລະປ່ຽນເນື້ອໃນຂອງພວກມັນ, ລວມທັງໄຟລ໌ທີ່ບໍ່ໄດ້ໝາຍຕິກທີ່ແບ່ງປັນສ່ວນຕ່າງໆ. ໃຊ້ພວກມັນສຳລັບ torrent ນີ້ບໍ?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM ບໍ່ໄດ້ສ້າງໄຟລ໌ເຫຼົ່ານີ້. ການເລີ່ມຕົ້ນ torrent ສາມາດປັບຂະໜາດພວກມັນ ແລະປ່ຽນເນື້ອໃນຂອງພວກມັນ, ລວມທັງໄຟລ໌ທີ່ບໍ່ໄດ້ໝາຍຕິກທີ່ແບ່ງປັນສ່ວນຕ່າງໆ. ໃຊ້ພວກມັນສຳລັບ torrent ນີ້ບໍ?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM ບໍ່ຕອບ. ກວດເບິ່ງວ່າມັນກຳລັງເຮັດວຽກຢູ່ ແລະ ຢູ່ໃນເຄືອຂ່າຍດຽວກັນ.
+	MDM does not answer. Check that it is running and on the same network.	SDM ບໍ່ຕອບ. ກວດເບິ່ງວ່າມັນກຳລັງເຮັດວຽກຢູ່ ແລະ ຢູ່ໃນເຄືອຂ່າຍດຽວກັນ.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM ບໍ່ຕອບ. ລອງໃໝ່ອີກຄັ້ງ...
+	MDM does not answer. Trying again...	SDM ບໍ່ຕອບ. ລອງໃໝ່ອີກຄັ້ງ...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM ດາວໂຫຼດສຳເນົາຂອງໂປຣແກຣມເຫຼົ່ານີ້ເອງ, ຖືກກວດສອບກັບລາຍເຊັນຂອງຜູ້ເຜີຍແຜ່, ແລະຮັກສາໃຫ້ພວກມັນເປັນປັດຈຸບັນ.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM ດາວໂຫຼດສຳເນົາຂອງໂປຣແກຣມເຫຼົ່ານີ້ເອງ, ຖືກກວດສອບກັບລາຍເຊັນຂອງຜູ້ເຜີຍແຜ່, ແລະຮັກສາໃຫ້ພວກມັນເປັນປັດຈຸບັນ.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM ບໍ່ມີສຳເນົາສຳລັບລະບົບນີ້: ຕິດຕັ້ງມັນ, ຫຼືໃຊ້ໂປຣແກຣມອື່ນ
+	MDM has no copy for this system: install it, or use another program	SDM ບໍ່ມີສຳເນົາສຳລັບລະບົບນີ້: ຕິດຕັ້ງມັນ, ຫຼືໃຊ້ໂປຣແກຣມອື່ນ
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM ບໍ່ມີສຳເນົາສຳລັບລະບົບນີ້: ຕິດຕັ້ງ Node.js ຫຼື Deno, ຫຼືໃຊ້ໂປຣແກຣມອື່ນ
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM ບໍ່ມີສຳເນົາສຳລັບລະບົບນີ້: ຕິດຕັ້ງ Node.js ຫຼື Deno, ຫຼືໃຊ້ໂປຣແກຣມອື່ນ
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM ບໍ່ມີໂຟນເດີຂໍ້ມູນ
+	MDM has no data folder	SDM ບໍ່ມີໂຟນເດີຂໍ້ມູນ
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM ບໍ່ສະແດງລະຫັດຕອນນີ້. ຄລິກ ຈັບຄູ່ອຸປະກອນ ຢູ່ບ່ອນນັ້ນກ່ອນ.
+	MDM shows no code now. Click Pair a device there first.	SDM ບໍ່ສະແດງລະຫັດຕອນນີ້. ຄລິກ ຈັບຄູ່ອຸປະກອນ ຢູ່ບ່ອນນັ້ນກ່ອນ.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	ເບົາເຊີຂອງ MDM ຍັງບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ {site} ເທື່ອ. ເຂົ້າສູ່ລະບົບທີ່ນັ້ນ, ແລ້ວແຕະ ເຂົ້າສູ່ລະບົບແລ້ວ, ລອງໃໝ່ອີກຄັ້ງ.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	ເບົາເຊີຂອງ SDM ຍັງບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ {site} ເທື່ອ. ເຂົ້າສູ່ລະບົບທີ່ນັ້ນ, ແລ້ວແຕະ ເຂົ້າສູ່ລະບົບແລ້ວ, ລອງໃໝ່ອີກຄັ້ງ.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	ບໍ່ສາມາດອ່ານລາຍການ ffmpeg ທີ່ MDM ກວດສອບໄດ້ ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	ບໍ່ສາມາດອ່ານລາຍການ ffmpeg ທີ່ SDM ກວດສອບໄດ້ ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	ບໍ່ສາມາດດາວໂຫຼດລາຍການ ffmpeg ທີ່ MDM ກວດສອບໄດ້: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	ບໍ່ສາມາດດາວໂຫຼດລາຍການ ffmpeg ທີ່ SDM ກວດສອບໄດ້: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	ລາຍການ ffmpeg ທີ່ MDM ກວດສອບບໍ່ມີສຳລັບຄອມພິວເຕີນີ້
+	MDM's list of checked ffmpeg builds has none for this computer	ລາຍການ ffmpeg ທີ່ SDM ກວດສອບບໍ່ມີສຳລັບຄອມພິວເຕີນີ້
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	ລາຍການ ffmpeg ທີ່ MDM ກວດສອບເກົ່າກວ່າລາຍການທີ່ເຄີຍໃຊ້ແລ້ວ, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ ffmpeg
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	ລາຍການ ffmpeg ທີ່ SDM ກວດສອບເກົ່າກວ່າລາຍການທີ່ເຄີຍໃຊ້ແລ້ວ, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ ffmpeg
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	ລາຍການ ffmpeg ທີ່ MDM ກວດສອບບໍ່ໄດ້ຖືກເຊັນດ້ວຍຄີຂອງ MDM, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ ffmpeg
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	ລາຍການ ffmpeg ທີ່ SDM ກວດສອບບໍ່ໄດ້ຖືກເຊັນດ້ວຍຄີຂອງ SDM, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ ffmpeg
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	ບໍ່ສາມາດອ່ານລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ MDM ໄດ້ ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	ບໍ່ສາມາດອ່ານລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ SDM ໄດ້ ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	ບໍ່ສາມາດດາວໂຫຼດລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ MDM ໄດ້: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	ບໍ່ສາມາດດາວໂຫຼດລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ SDM ໄດ້: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	ລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ MDM ບໍ່ມີລາຍການສຳລັບຄອມພິວເຕີນີ້
+	MDM's list of checked software renderers has none for this computer	ລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ SDM ບໍ່ມີລາຍການສຳລັບຄອມພິວເຕີນີ້
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	ລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ MDM ເກົ່າກວ່າລາຍການທີ່ເຄີຍໃຊ້ແລ້ວ, ສະນັ້ນບໍ່ມີຫຍັງຖືກຕິດຕັ້ງ
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	ລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ SDM ເກົ່າກວ່າລາຍການທີ່ເຄີຍໃຊ້ແລ້ວ, ສະນັ້ນບໍ່ມີຫຍັງຖືກຕິດຕັ້ງ
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	ລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ MDM ບໍ່ໄດ້ຖືກເຊັນດ້ວຍຄີຂອງ MDM, ສະນັ້ນບໍ່ມີຫຍັງຖືກຕິດຕັ້ງ
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	ລາຍການຕົວວາດພາບຊອບແວທີ່ກວດສອບແລ້ວຂອງ SDM ບໍ່ໄດ້ຖືກເຊັນດ້ວຍຄີຂອງ SDM, ສະນັ້ນບໍ່ມີຫຍັງຖືກຕິດຕັ້ງ
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	ຂອງ MDM ເອງ
+	MDM's own	ຂອງ SDM ເອງ
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4275,7 +4275,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	ຕິດຕັ້ງຕົວວາດພາບຊອບແວຂອອງ Mesa ແລ້ວ. MDM ຈະໃຊ້ມັນເພື່ອວາດພາບຕັ້ງແຕ່ເລີ່ມຄັ້ງຕໍ່ໄປ.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	ຕິດຕັ້ງຕົວວາດພາບຊອບແວຂອອງ Mesa ແລ້ວ. SDM ຈະໃຊ້ມັນເພື່ອວາດພາບຕັ້ງແຕ່ເລີ່ມຄັ້ງຕໍ່ໄປ.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4702,7 +4702,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	ບໍ່ພົບເບົາເຊີທີ່ MDM ສາມາດເຊື່ອມຕໍ່ໄດ້
+	No browser MDM can connect to was found	ບໍ່ພົບເບົາເຊີທີ່ SDM ສາມາດເຊື່ອມຕໍ່ໄດ້
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4788,7 +4788,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	ກາດຈໍໃນນີ້ບໍ່ມີໄດເວີທີ່ MDM ສາມາດໃຊ້ວາດພາບໄດ້, ສະນັ້ນຕົວວາດພາບຊອບແວຂອງ Windows (WARP) ຈຶ່ງວາດພາບໜ້າຕ່າງຂອງ MDM ແລະໃຊ້ງານໂປຣເຊດເຊີຢ່າງໜັກ. ຕົວວາດພາບຊອບແວຂອງ Mesa (llvmpipe) ວາດພາບໄດ້ໂດຍໃຊ້ພະລັງປະມວນຜົນໜ້ອຍກວ່າຫຼາຍ. ດາວໂຫຼດມັນໄວ້ເທື່ອດຽວ ({size}, ຈາກບິວຂອງ Mesa ໃນ GitHub) ບໍ? MDM ຈະໃຊ້ມັນເພື່ອວາດພາບຕັ້ງແຕ່ເລີ່ມຄັ້ງຕໍ່ໄປ.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	ກາດຈໍໃນນີ້ບໍ່ມີໄດເວີທີ່ SDM ສາມາດໃຊ້ວາດພາບໄດ້, ສະນັ້ນຕົວວາດພາບຊອບແວຂອງ Windows (WARP) ຈຶ່ງວາດພາບໜ້າຕ່າງຂອງ SDM ແລະໃຊ້ງານໂປຣເຊດເຊີຢ່າງໜັກ. ຕົວວາດພາບຊອບແວຂອງ Mesa (llvmpipe) ວາດພາບໄດ້ໂດຍໃຊ້ພະລັງປະມວນຜົນໜ້ອຍກວ່າຫຼາຍ. ດາວໂຫຼດມັນໄວ້ເທື່ອດຽວ ({size}, ຈາກບິວຂອງ Mesa ໃນ GitHub) ບໍ? SDM ຈະໃຊ້ມັນເພື່ອວາດພາບຕັ້ງແຕ່ເລີ່ມຄັ້ງຕໍ່ໄປ.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4855,7 +4855,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	ລະບົບຄີຣິງບໍ່ຕອບສະໜອງ, ດັ່ງນັ້ນການເຂົ້າສູ່ລະບົບ ແລະ ລະຫັດຜ່ານຈະຖືກເກັບໄວ້ໃນການຕັ້ງຄ່າຂອງ MDM, ເຊິ່ງມີແຕ່ທ່ານເທົ່ານັ້ນທີ່ສາມາດອ່ານໄດ້.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	ລະບົບຄີຣິງບໍ່ຕອບສະໜອງ, ດັ່ງນັ້ນການເຂົ້າສູ່ລະບົບ ແລະ ລະຫັດຜ່ານຈະຖືກເກັບໄວ້ໃນການຕັ້ງຄ່າຂອງ SDM, ເຊິ່ງມີແຕ່ທ່ານເທົ່ານັ້ນທີ່ສາມາດອ່ານໄດ້.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5099,7 +5099,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	ປິດ: ບໍ່ມີຫຍັງຢູ່ໃນເຄືອຂ່າຍສາມາດເຂົ້າເຖິງ MDM ໄດ້.
+	Off: nothing on the network can reach MDM.	ປິດ: ບໍ່ມີຫຍັງຢູ່ໃນເຄືອຂ່າຍສາມາດເຂົ້າເຖິງ SDM ໄດ້.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5180,7 +5180,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	ໜຶ່ງລະຫັດຜ່ານຕໍ່ແຖວ, ລອງຕາມລຳດັບນີ້ກັບໄຟລ໌ບີບອັດທີ່ເຂົ້າລະຫັດກ່ອນ MDM ຈະຖາມ. ລະຫັດທີ່ໃຊ້ໄດ້ຈະຖືກຍ້າຍໄປໄວ້ເທິງສຸດ.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	ໜຶ່ງລະຫັດຜ່ານຕໍ່ແຖວ, ລອງຕາມລຳດັບນີ້ກັບໄຟລ໌ບີບອັດທີ່ເຂົ້າລະຫັດກ່ອນ SDM ຈະຖາມ. ລະຫັດທີ່ໃຊ້ໄດ້ຈະຖືກຍ້າຍໄປໄວ້ເທິງສຸດ.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	ດາວໂຫຼດຄັ້ງດຽວ
@@ -5211,7 +5211,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	ສະເພາະອຸປະກອນທີ່ຈັບຄູ່ແລ້ວເທົ່ານັ້ນທີ່ສາມາດເບິ່ງ ຫຼື ປ່ຽນແປງຫຍັງໄດ້. ຄັ້ງທຳອິດ, ບຣາວເຊີຂອງໂທລະສັບຈະເຕືອນກ່ຽວກັບໃບຢັ້ງຢືນຂອງ MDM ເອງ: ລາຍນິ້ວມືຂອງມັນແມ່ນອັນທີ່ຢູ່ຂ້າງເທິງ.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	ສະເພາະອຸປະກອນທີ່ຈັບຄູ່ແລ້ວເທົ່ານັ້ນທີ່ສາມາດເບິ່ງ ຫຼື ປ່ຽນແປງຫຍັງໄດ້. ຄັ້ງທຳອິດ, ບຣາວເຊີຂອງໂທລະສັບຈະເຕືອນກ່ຽວກັບໃບຢັ້ງຢືນຂອງ SDM ເອງ: ລາຍນິ້ວມືຂອງມັນແມ່ນອັນທີ່ຢູ່ຂ້າງເທິງ.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5648,7 +5648,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	ໂປຣແກຣມທີ່ສ້າງຂຶ້ນສຳລັບ aria2 (AriaNg, ສ່ວນເສີມຂອງເບົາເຊີທີ່ສົ່ງການດາວໂຫຼດໄປຫາ aria2, ສະຄຣິບ) ສາມາດສົ່ງການດາວໂຫຼດຂອງພວກມັນໄປຫາ MDM ໄດ້. ໃຫ້ພວກມັນທີ່ຢູ່ ແລະ ລະຫັດລັບຂ້າງລຸ່ມນີ້.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	ໂປຣແກຣມທີ່ສ້າງຂຶ້ນສຳລັບ aria2 (AriaNg, ສ່ວນເສີມຂອງເບົາເຊີທີ່ສົ່ງການດາວໂຫຼດໄປຫາ aria2, ສະຄຣິບ) ສາມາດສົ່ງການດາວໂຫຼດຂອງພວກມັນໄປຫາ SDM ໄດ້. ໃຫ້ພວກມັນທີ່ຢູ່ ແລະ ລະຫັດລັບຂ້າງລຸ່ມນີ້.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5941,7 +5941,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	ເລີ່ມ MDM ໃໝ່
+	Restart MDM	ເລີ່ມ SDM ໃໝ່
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	ກູ້ຄືນໝວດໝູ່ທີ່ສ້າງຂຶ້ນມາ
@@ -6217,7 +6217,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	ສົ່ງລາຍການດາວໂຫຼດໄປຫາໂທລະສັບ ຫຼືຄອມພິວເຕີອື່ນທີ່ມີ MDM ໃນເຄືອຂ່າຍນີ້. ຢູ່ອຸປະກອນນັ້ນ, ເປີດ Remote ແລະຄລິກ Pair a device, ຈາກນັ້ນພິມລະຫັດຂອງອຸປະກອນນັ້ນຢູ່ນີ້.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	ສົ່ງລາຍການດາວໂຫຼດໄປຫາໂທລະສັບ ຫຼືຄອມພິວເຕີອື່ນທີ່ມີ SDM ໃນເຄືອຂ່າຍນີ້. ຢູ່ອຸປະກອນນັ້ນ, ເປີດ Remote ແລະຄລິກ Pair a device, ຈາກນັ້ນພິມລະຫັດຂອງອຸປະກອນນັ້ນຢູ່ນີ້.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6499,11 +6499,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	ເຂົ້າສູ່ລະບົບ {site} ໃນເບົາເຊີຂອງ MDM, ຈາກນັ້ນກັບມາແຕະ ເຂົ້າສູ່ລະບົບແລ້ວ, ລອງໃໝ່ອີກຄັ້ງ. MDM ເກັບຄຸກກີ້ຂອງເວັບໄຊທ໌ນັ້ນເທົ່ານັ້ນ, ບໍ່ແມ່ນລະຫັດຜ່ານຂອງທ່ານ.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	ເຂົ້າສູ່ລະບົບ {site} ໃນເບົາເຊີຂອງ SDM, ຈາກນັ້ນກັບມາແຕະ ເຂົ້າສູ່ລະບົບແລ້ວ, ລອງໃໝ່ອີກຄັ້ງ. SDM ເກັບຄຸກກີ້ຂອງເວັບໄຊທ໌ນັ້ນເທົ່ານັ້ນ, ບໍ່ແມ່ນລະຫັດຜ່ານຂອງທ່ານ.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	ເຂົ້າສູ່ລະບົບດ້ວຍເບົາເຊີຂອງ MDM
+	Sign in with MDM's browser	ເຂົ້າສູ່ລະບົບດ້ວຍເບົາເຊີຂອງ SDM
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6547,19 +6547,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	ຕັ້ງແຕ່ {date}: MDM ຈະລອງໃໝ່ອີກຄັ້ງຫຼັງຈາກອັບເດດໄດເວີ
+	Since {date}: MDM tries it again after a driver update	ຕັ້ງແຕ່ {date}: SDM ຈະລອງໃໝ່ອີກຄັ້ງຫຼັງຈາກອັບເດດໄດເວີ
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	ຕັ້ງແຕ່ {date}: MDM ຈະລອງໃໝ່ອີກຄັ້ງໃນການເລີ່ມຕົ້ນຄັ້ງຕໍ່ໄປ
+	Since {date}: MDM tries it again at its next start	ຕັ້ງແຕ່ {date}: SDM ຈະລອງໃໝ່ອີກຄັ້ງໃນການເລີ່ມຕົ້ນຄັ້ງຕໍ່ໄປ
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	ຕັ້ງແຕ່ {date}: MDM ຈະລອງໃໝ່ອີກຄັ້ງໃນວັນທີ {retry}
+	Since {date}: MDM tries it again on {retry}	ຕັ້ງແຕ່ {date}: SDM ຈະລອງໃໝ່ອີກຄັ້ງໃນວັນທີ {retry}
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	ຕັ້ງແຕ່ {date}: MDM ຈະລອງໃໝ່ອີກຄັ້ງໃນວັນທີ {retry}, ຫຼືຫຼັງຈາກອັບເດດໄດເວີ
+	Since {date}: MDM tries it again on {retry}, or after a driver update	ຕັ້ງແຕ່ {date}: SDM ຈະລອງໃໝ່ອີກຄັ້ງໃນວັນທີ {retry}, ຫຼືຫຼັງຈາກອັບເດດໄດເວີ
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6616,7 +6616,7 @@
 	Sites Logins	ການເຂົ້າສູ່ລະບົບເວັບໄຊ
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	ເວັບໄຊສົ່ງວິດີໂອ ແລະສຽງຄຸນນະພາບດີທີ່ສຸດແຍກກັນ, ແລະ ffmpeg ຈະລວມພວກມັນເຂົ້າກັນ. ໃນລະບົບນີ້ MDM ໃຊ້ ffmpeg ທີ່ຕິດຕັ້ງໄວ້: ຕິດຕັ້ງ ffmpeg ດ້ວຍຕົວຈັດການແພັກເກັດ.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	ເວັບໄຊສົ່ງວິດີໂອ ແລະສຽງຄຸນນະພາບດີທີ່ສຸດແຍກກັນ, ແລະ ffmpeg ຈະລວມພວກມັນເຂົ້າກັນ. ໃນລະບົບນີ້ SDM ໃຊ້ ffmpeg ທີ່ຕິດຕັ້ງໄວ້: ຕິດຕັ້ງ ffmpeg ດ້ວຍຕົວຈັດການແພັກເກັດ.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	ເວັບໄຊສົ່ງຄຸນນະພາບທີ່ດີທີ່ສຸດຂອງພວກເຂົາເປັນວິດີໂອ ແລະສຽງແຍກຕ່າງຫາກ. ffmpeg ຈະລວມພວກມັນເຂົ້າກັນເປັນໄຟລ໌ດຽວທີ່ສາມາດຫຼິ້ນໄດ້ທຸກບ່ອນ.
@@ -7037,7 +7037,7 @@
 	Sunday	ວັນອາທິດ
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	ສະໜັບສະໜູນ MDM ໃນ GitHub Sponsors
+	Support MDM on GitHub Sponsors	ສະໜັບສະໜູນ SDM ໃນ GitHub Sponsors
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7211,7 +7211,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	ຄຸນນະພາບທີ່ດີທີ່ສຸດ, MP3, Opus ແລະ FLAC ຕ້ອງໃຊ້ ffmpeg, ແຕ່ MDM ບໍ່ມີ ffmpeg ສຳລັບ Windows 32-bit: ເລືອກເອງດ້ວຍ Helpers...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	ຄຸນນະພາບທີ່ດີທີ່ສຸດ, MP3, Opus ແລະ FLAC ຕ້ອງໃຊ້ ffmpeg, ແຕ່ SDM ບໍ່ມີ ffmpeg ສຳລັບ Windows 32-bit: ເລືອກເອງດ້ວຍ Helpers...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7350,7 +7350,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	ລາຍການດາວໂຫຼດບໍ່ສາມາດບັນທຶກໄດ້: {error}. ການປ່ຽນແປງຈະຖືກເກັບໄວ້ໃນຂະນະທີ່ MDM ເຮັດວຽກ.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	ລາຍການດາວໂຫຼດບໍ່ສາມາດບັນທຶກໄດ້: {error}. ການປ່ຽນແປງຈະຖືກເກັບໄວ້ໃນຂະນະທີ່ SDM ເຮັດວຽກ.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	ຕົວຈັດການການດາວໂຫຼດທີ່ທ່ານຮູ້ຈັກກັນດີ, ຖືກສ້າງໃໝ່ໃຫ້ໄວຂຶ້ນ. ຟຣີ ແລະ ເປີດເຜີຍແຫຼ່ງທີ່ມາພາຍໃຕ້ GNU GPL, ເວີຊັນ 3 ຫຼື ໃໝ່ກວ່າ. ວິດີໂອຖືກພົບໂດຍ yt-dlp; torrents ໃຊ້ librqbit.
@@ -7360,14 +7360,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg ທີ່ດາວໂຫຼດມາບໍ່ແມ່ນລຸ້ນທີ່ລະບຸໃນລາຍການລຸ້ນທີ່ MDM ກວດສອບ, ສະນັ້ນຈຶ່ງຖືກຖິ້ມ
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg ທີ່ດາວໂຫຼດມາບໍ່ແມ່ນລຸ້ນທີ່ລະບຸໃນລາຍການລຸ້ນທີ່ SDM ກວດສອບ, ສະນັ້ນຈຶ່ງຖືກຖິ້ມ
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	ໂປຣແກຣມທີ່ດາວໂຫຼດບໍ່ກົງກັບ checksum ທີ່ເຊັນໄວ້
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	ຕົວວາດພາບຊອບແວທີ່ດາວໂຫຼດມາບໍ່ແມ່ນບິວທີ່ລະບຸໃນລາຍການບິວທີ່ກວດສອບແລ້ວຂອງ MDM, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	ຕົວວາດພາບຊອບແວທີ່ດາວໂຫຼດມາບໍ່ແມ່ນບິວທີ່ລະບຸໃນລາຍການບິວທີ່ກວດສອບແລ້ວຂອງ SDM, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ຕິດຕັ້ງ
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7621,7 +7621,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	ເວັບໄຊທ໌ໄດ້ສົ່ງໜ້າເວັບແທນໄຟລ໌ (ໜ້າລໍຖ້າ, captcha ຫຼື ການເຂົ້າສູ່ລະບົບ): ເປີດລິ້ງໃນບຣາວເຊີຂອງທ່ານ, ສໍາເລັດຢູ່ທີ່ນັ້ນ, ແລະການດາວໂຫຼດຈະກັບຄືນມາທີ່ MDM
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	ເວັບໄຊທ໌ໄດ້ສົ່ງໜ້າເວັບແທນໄຟລ໌ (ໜ້າລໍຖ້າ, captcha ຫຼື ການເຂົ້າສູ່ລະບົບ): ເປີດລິ້ງໃນບຣາວເຊີຂອງທ່ານ, ສໍາເລັດຢູ່ທີ່ນັ້ນ, ແລະການດາວໂຫຼດຈະກັບຄືນມາທີ່ SDM
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7656,27 +7656,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	ໃບຢັ້ງຢືນຂອງເວັບໄຊບໍ່ໄດ້ຮັບຄວາມໄວ້ວາງໃຈ, ທັງໂດຍ yt-dlp ແລະໂດຍຄອມພິວເຕີນີ້: ຕົວກອງເວັບຂອງແອນຕີໄວຣັສ ຫຼື ໂປຣແກຣມພຣັອກຊີທີ່ອ່ານ HTTPS ອາດຈະຂັດຂວາງ. ປິດການສະແກນ HTTPS ຂອງມັນ, ຫຼືເພີ່ມໃບຢັ້ງຢືນຂອງມັນໃສ່ຄອມພິວເຕີ, ຈາກນັ້ນຄົ້ນຫາໜ້າເວັບອີກຄັ້ງ.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊໝົດອາຍຸໃນວັນທີ {date}, ດັ່ງນັ້ນ MDM ບໍ່ສາມາດແນ່ໃຈວ່າມັນແມ່ນເວັບໄຊຕົວຈິງ (ບຣາວເຊີຂອງທ່ານກໍເຕືອນກ່ຽວກັບມັນເຊັ່ນກັນ)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊໝົດອາຍຸໃນວັນທີ {date}, ດັ່ງນັ້ນ SDM ບໍ່ສາມາດແນ່ໃຈວ່າມັນແມ່ນເວັບໄຊຕົວຈິງ (ບຣາວເຊີຂອງທ່ານກໍເຕືອນກ່ຽວກັບມັນເຊັ່ນກັນ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊໝົດອາຍຸແລ້ວ, ດັ່ງນັ້ນ MDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ (ບຣາວເຊີກໍເຕືອນຄືກັນ)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊໝົດອາຍຸແລ້ວ, ດັ່ງນັ້ນ SDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ (ບຣາວເຊີກໍເຕືອນຄືກັນ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊເປັນຂອງຊື່ເວັບໄຊອື່ນ, ດັ່ງນັ້ນ MDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ (ບຣາວເຊີກໍເຕືອນຄືກັນ)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊເປັນຂອງຊື່ເວັບໄຊອື່ນ, ດັ່ງນັ້ນ SDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ (ບຣາວເຊີກໍເຕືອນຄືກັນ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊແມ່ນເຊັນເອງ, ດັ່ງນັ້ນ MDM ບໍ່ສາມາດແນ່ໃຈວ່າມັນແມ່ນເວັບໄຊຕົວຈິງ (ບຣາວເຊີຂອງທ່ານກໍເຕືອນກ່ຽວກັບມັນເຊັ່ນກັນ)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊແມ່ນເຊັນເອງ, ດັ່ງນັ້ນ SDM ບໍ່ສາມາດແນ່ໃຈວ່າມັນແມ່ນເວັບໄຊຕົວຈິງ (ບຣາວເຊີຂອງທ່ານກໍເຕືອນກ່ຽວກັບມັນເຊັ່ນກັນ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊບໍ່ໄດ້ຖືກສ້າງຂຶ້ນສຳລັບເວັບໄຊ, ດັ່ງນັ້ນ MDM ຈຶ່ງບໍ່ສາມາດແນ່ໃຈວ່າມັນແມ່ນເວັບໄຊຕົວຈິງ
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊບໍ່ໄດ້ຖືກສ້າງຂຶ້ນສຳລັບເວັບໄຊ, ດັ່ງນັ້ນ SDM ຈຶ່ງບໍ່ສາມາດແນ່ໃຈວ່າມັນແມ່ນເວັບໄຊຕົວຈິງ
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊບໍ່ໄດ້ຮັບຄວາມໄວ້ວາງໃຈ (ມັນຖືກເຊັນດ້ວຍຕົນເອງ ຫຼື ມາຈາກຜູ້ອອກທີ່ບໍ່ຮູ້ຈັກ), ດັ່ງນັ້ນ MDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ (ບຣາວເຊີກໍເຕືອນຄືກັນ)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊບໍ່ໄດ້ຮັບຄວາມໄວ້ວາງໃຈ (ມັນຖືກເຊັນດ້ວຍຕົນເອງ ຫຼື ມາຈາກຜູ້ອອກທີ່ບໍ່ຮູ້ຈັກ), ດັ່ງນັ້ນ SDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ (ບຣາວເຊີກໍເຕືອນຄືກັນ)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7684,11 +7684,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊຖືກປະຕິເສດ, ດັ່ງນັ້ນ MDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ
+	the site's security certificate was refused, so MDM can't be sure it's the real site	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊຖືກປະຕິເສດ, ດັ່ງນັ້ນ SDM ຈຶ່ງບໍ່ແນ່ໃຈວ່າເປັນເວັບໄຊຕົວຈິງ
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊຖືກຖອນຄືນໂດຍຜູ້ອອກ, ດັ່ງນັ້ນ MDM ຈະບໍ່ໄວ້ວາງໃຈມັນ
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	ໃບຢັ້ງຢືນຄວາມປອດໄພຂອງເວັບໄຊຖືກຖອນຄືນໂດຍຜູ້ອອກ, ດັ່ງນັ້ນ SDM ຈະບໍ່ໄວ້ວາງໃຈມັນ
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7696,7 +7696,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	ລະບົບຄີຣິງຖືກລັອກ ແລະ MDM ບໍ່ໄດ້ປົດລັອກ, ດັ່ງນັ້ນການເຂົ້າສູ່ລະບົບ ແລະ ລະຫັດຜ່ານຈະຖືກເກັບໄວ້ໃນການຕັ້ງຄ່າຂອງ MDM, ເຊິ່ງມີແຕ່ທ່ານເທົ່ານັ້ນທີ່ສາມາດອ່ານໄດ້.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	ລະບົບຄີຣິງຖືກລັອກ ແລະ SDM ບໍ່ໄດ້ປົດລັອກ, ດັ່ງນັ້ນການເຂົ້າສູ່ລະບົບ ແລະ ລະຫັດຜ່ານຈະຖືກເກັບໄວ້ໃນການຕັ້ງຄ່າຂອງ SDM, ເຊິ່ງມີແຕ່ທ່ານເທົ່ານັ້ນທີ່ສາມາດອ່ານໄດ້.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7878,7 +7878,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	ໄຟລ໌ນີ້ຖືກບີບອັດດ້ວຍວິທີທີ່ MDM ບໍ່ສາມາດຄາຍຈາກເຊີບເວີໄດ້ ({method}): ດາວໂຫຼດ ZIP ທັງໝົດ
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	ໄຟລ໌ນີ້ຖືກບີບອັດດ້ວຍວິທີທີ່ SDM ບໍ່ສາມາດຄາຍຈາກເຊີບເວີໄດ້ ({method}): ດາວໂຫຼດ ZIP ທັງໝົດ
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7920,7 +7920,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	ນີ້ບໍ່ແມ່ນ ZIP archive ທີ່ MDM ສາມາດເບິ່ງລາຍການພາຍໃນເຊີບເວີໄດ້: ດາວໂຫຼດໄຟລ໌ທັງໝົດ
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	ນີ້ບໍ່ແມ່ນ ZIP archive ທີ່ SDM ສາມາດເບິ່ງລາຍການພາຍໃນເຊີບເວີໄດ້: ດາວໂຫຼດໄຟລ໌ທັງໝົດ
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -7982,7 +7982,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	ເວັບໄຊທ໌ນີ້ອະນຸຍາດໃຫ້ສະເພາະຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບເທົ່ານັ້ນສາມາດເບິ່ງວິດີໂອນີ້ໄດ້. ເຂົ້າສູ່ລະບົບດ້ວຍບຣາວເຊີຂອງ MDM, ແລ້ວລອງໃໝ່ອີກຄັ້ງ.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	ເວັບໄຊທ໌ນີ້ອະນຸຍາດໃຫ້ສະເພາະຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບເທົ່ານັ້ນສາມາດເບິ່ງວິດີໂອນີ້ໄດ້. ເຂົ້າສູ່ລະບົບດ້ວຍບຣາວເຊີຂອງ SDM, ແລ້ວລອງໃໝ່ອີກຄັ້ງ.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8067,7 +8067,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	ຜ່ານ {service}: ບໍລິການດາວໂຫຼດທໍເຣັນ, ຈາກນັ້ນ MDM ຈະດາວໂຫຼດໄຟລ໌ຂອງມັນ
+	Through {service}: the service downloads the torrent, then MDM its files	ຜ່ານ {service}: ບໍລິການດາວໂຫຼດທໍເຣັນ, ຈາກນັ້ນ SDM ຈະດາວໂຫຼດໄຟລ໌ຂອງມັນ
 #. text in the Scheduler window
 #, machine
 	Thursday	ວັນພະຫັດ
@@ -8356,7 +8356,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	ພິມລະຫັດນີ້ທີ່ {page} ແລະອະນຸຍາດ MDM; ກຳລັງລໍຖ້າທ່ານ (ລະຫັດຈະໝົດອາຍຸໃນ {time}).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	ພິມລະຫັດນີ້ທີ່ {page} ແລະອະນຸຍາດ SDM; ກຳລັງລໍຖ້າທ່ານ (ລະຫັດຈະໝົດອາຍຸໃນ {time}).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8421,7 +8421,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	ຈົນກວ່າ MDM ຈະເລີ່ມໃໝ່
+	Until MDM restarts	ຈົນກວ່າ SDM ຈະເລີ່ມໃໝ່
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8543,13 +8543,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	ໃຊ້ສຳເນົາຂອງ MDM ເອງ
+	Use MDM's own copy	ໃຊ້ສຳເນົາຂອງ SDM ເອງ
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	ໃຊ້ສຳເນົາ {name} ຂອງ MDM ເອງ
+	Use MDM's own copy of {name}	ໃຊ້ສຳເນົາ {name} ຂອງ SDM ເອງ
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8908,7 +8908,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows Credential Manager ບໍ່ຕອບສະໜອງ, ດັ່ງນັ້ນຂໍ້ມູນເຂົ້າລະບົບ ແລະ ລະຫັດຜ່ານຈຶ່ງຖືກເກັບໄວ້ໃນການຕັ້ງຄ່າຂອງ MDM, ໂດຍເຂົ້າລະຫັດໃຫ້ມີພຽງບັນຊີ Windows ນີ້ເທົ່ານັ້ນທີ່ອ່ານໄດ້.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows Credential Manager ບໍ່ຕອບສະໜອງ, ດັ່ງນັ້ນຂໍ້ມູນເຂົ້າລະບົບ ແລະ ລະຫັດຜ່ານຈຶ່ງຖືກເກັບໄວ້ໃນການຕັ້ງຄ່າຂອງ SDM, ໂດຍເຂົ້າລະຫັດໃຫ້ມີພຽງບັນຊີ Windows ນີ້ເທົ່ານັ້ນທີ່ອ່ານໄດ້.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8943,7 +8943,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	ລະຫັດຜິດ. ສະແດງລະຫັດໃໝ່ໃນ MDM ແລະລອງໃໝ່ອີກຄັ້ງ.
+	Wrong code. Show a new code in MDM and try again.	ລະຫັດຜິດ. ສະແດງລະຫັດໃໝ່ໃນ SDM ແລະລອງໃໝ່ອີກຄັ້ງ.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9005,7 +9005,7 @@
 	Your browser	ບຣາວເຊີຂອງທ່ານ
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	ບຣາວເຊີເລີ່ມຕົ້ນຂອງທ່ານບໍ່ແມ່ນບຣາວເຊີທີ່ MDM ຮູ້ຈັກ: User-Agent ຂອງ Chrome ລຸ້ນປັດຈຸບັນ
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	ບຣາວເຊີເລີ່ມຕົ້ນຂອງທ່ານບໍ່ແມ່ນບຣາວເຊີທີ່ SDM ຮູ້ຈັກ: User-Agent ຂອງ Chrome ລຸ້ນປັດຈຸບັນ
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9022,7 +9022,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	ໂປຣແກຣມຂອງທ່ານ ({version}) ເກົ່າເກີນໄປ: MDM ຕ້ອງການ {oldest} ຫຼືໃໝ່ກວ່າ
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	ໂປຣແກຣມຂອງທ່ານ ({version}) ເກົ່າເກີນໄປ: SDM ຕ້ອງການ {oldest} ຫຼືໃໝ່ກວ່າ
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9046,7 +9046,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp ຍັງອ່ານໄຟລ໌ການຕັ້ງຄ່າຂອງຕົນເອງ (ໃນ Windows %APPDATA%\\yt-dlp\\config.txt, ໃນ Linux ແລະ macOS ~/.config/yt-dlp/config). ຄ່າສ່ວນໃຫຍ່ທີ່ MDM ເລືອກ, ເຊັ່ນ ໂຟນເດີ, ຊື່ ແລະຄຸນນະພາບ, ຍັງຄົງມີຜົນເໜືອກວ່າ; ແຕ່ຕົວເລືອກໃນໄຟລ໌ນັ້ນທີ່ຂ້າມ ຫຼືກັ່ນຕອງວິດີໂອກໍມີຜົນເຊັ່ນກັນ.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp ຍັງອ່ານໄຟລ໌ການຕັ້ງຄ່າຂອງຕົນເອງ (ໃນ Windows %APPDATA%\\yt-dlp\\config.txt, ໃນ Linux ແລະ macOS ~/.config/yt-dlp/config). ຄ່າສ່ວນໃຫຍ່ທີ່ SDM ເລືອກ, ເຊັ່ນ ໂຟນເດີ, ຊື່ ແລະຄຸນນະພາບ, ຍັງຄົງມີຜົນເໜືອກວ່າ; ແຕ່ຕົວເລືອກໃນໄຟລ໌ນັ້ນທີ່ຂ້າມ ຫຼືກັ່ນຕອງວິດີໂອກໍມີຜົນເຊັ່ນກັນ.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9165,7 +9165,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} ຖືກຈັບຄູ່ແລ້ວ. ມັນສາມາດຄວບຄຸມ MDM ໄດ້ແລ້ວ.
+	{device} is paired. It can control MDM now.	{device} ຖືກຈັບຄູ່ແລ້ວ. ມັນສາມາດຄວບຄຸມ SDM ໄດ້ແລ້ວ.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9224,7 +9224,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} ອອກຈາກຄິວນີ້. ມັນຍັງຄົງຢູ່ໃນການດາວໂຫຼດ, ບ່ອນທີ່ທ່ານສາມາດເລີ່ມຕົ້ນມັນເອງໄດ້.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} ຖືກຍ້າຍໄປບ່ອນອື່ນໂດຍການລາກອອກຈາກ MDM ແລະ MDM ບໍ່ສາມາດຮູ້ໄດ້ວ່າຢູ່ໃສ. ຊອກຫາໄຟລ໌ຢູ່ບ່ອນທີ່ວາງໄວ້.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} ຖືກຍ້າຍໄປບ່ອນອື່ນໂດຍການລາກອອກຈາກ SDM ແລະ SDM ບໍ່ສາມາດຮູ້ໄດ້ວ່າຢູ່ໃສ. ຊອກຫາໄຟລ໌ຢູ່ບ່ອນທີ່ວາງໄວ້.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9236,7 +9236,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: ໄຟລ໌ເຫຼົ່ານີ້ຍັງຄົງຢູ່ໃນແຜ່ນ, ເນື່ອງຈາກ MDM ບໍ່ໄດ້ສ້າງພວກມັນ ຫຼືການດາວໂຫຼດອື່ນໃຊ້ພວກມັນ:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: ໄຟລ໌ເຫຼົ່ານີ້ຍັງຄົງຢູ່ໃນແຜ່ນ, ເນື່ອງຈາກ SDM ບໍ່ໄດ້ສ້າງພວກມັນ ຫຼືການດາວໂຫຼດອື່ນໃຊ້ພວກມັນ:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9351,7 +9351,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} ແມ່ນໄຟລ໌ເກັບມ້ຽນ 7z ຫຼື RAR. MDM ໃຊ້ 7-Zip ເພື່ອແຍກໄຟລ໌ເຫຼົ່ານັ້ນ, ແຕ່ຍັງບໍ່ໄດ້ຕິດຕັ້ງ 7-Zip.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} ແມ່ນໄຟລ໌ເກັບມ້ຽນ 7z ຫຼື RAR. SDM ໃຊ້ 7-Zip ເພື່ອແຍກໄຟລ໌ເຫຼົ່ານັ້ນ, ແຕ່ຍັງບໍ່ໄດ້ຕິດຕັ້ງ 7-Zip.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9401,7 +9401,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} ເກົ່າເກີນໄປ: MDM ຕ້ອງການ {oldest} ຫຼືໃໝ່ກວ່າ
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} ເກົ່າເກີນໄປ: SDM ຕ້ອງການ {oldest} ຫຼືໃໝ່ກວ່າ
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9493,7 +9493,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, ສຳເນົາກ່ອນໜ້າຂອງ MDM: Node.js ຈະເຂົ້າມາແທນໃນການອັບເດດຄັ້ງຕໍ່ໄປ
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, ສຳເນົາກ່ອນໜ້າຂອງ SDM: Node.js ຈະເຂົ້າມາແທນໃນການອັບເດດຄັ້ງຕໍ່ໄປ
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9509,7 +9509,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} ຂໍໃຫ້ຫຼຸດຄວາມໄວລົງ; MDM ຈະລອງໃໝ່ໃນໜຶ່ງນາທີ
+	{service} asks to slow down; MDM will try again in a minute	{service} ຂໍໃຫ້ຫຼຸດຄວາມໄວລົງ; SDM ຈະລອງໃໝ່ໃນໜຶ່ງນາທີ
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9519,7 +9519,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} ບໍ່ສາມາດດາວໂຫຼດ torrent ນີ້ໄດ້: ບໍ່ມີໃຜແບ່ງປັນມັນ ຫຼື ບໍ່ສາມາດອ່ານລິ້ງຂອງມັນໄດ້
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} ບໍ່ສາມາດເຂົ້າເຖິງໂຮສໄຟລ໌ນີ້ໄດ້ໃນຕອນນີ້; MDM ຈະລອງໃໝ່ພາຍຫຼັງ
+	{service} can't reach this file host right now; MDM will try again later	{service} ບໍ່ສາມາດເຂົ້າເຖິງໂຮສໄຟລ໌ນີ້ໄດ້ໃນຕອນນີ້; SDM ຈະລອງໃໝ່ພາຍຫຼັງ
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9558,7 +9558,7 @@
 	{service}: this needs a premium account	{service}: ອັນນີ້ຕ້ອງການບັນຊີພຣີມຽມ
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: ດາວໂຫຼດຫຼາຍເກີນໄປພ້ອມກັນຜ່ານບັນຊີຂອງທ່ານ; MDM ຈະລອງໃໝ່ອີກຄັ້ງ
+	{service}: too many downloads at once through your account; MDM will try again	{service}: ດາວໂຫຼດຫຼາຍເກີນໄປພ້ອມກັນຜ່ານບັນຊີຂອງທ່ານ; SDM ຈະລອງໃໝ່ອີກຄັ້ງ
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9740,7 +9740,7 @@ extension	Add it from the Chrome Web Store	ເພີ່ມມັນຈາກ Chr
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	ເພີ່ມເຂົ້າ MDM ແລ້ວ
+extension	Added to MDM	ເພີ່ມເຂົ້າ SDM ແລ້ວ
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -9987,7 +9987,7 @@ extension	Forget	ລືມ
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	ເອົາ MDM
+extension	Get MDM	ເອົາ SDM
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10111,7 +10111,7 @@ extension	Looking up took too long	ການຊອກຫາໃຊ້ເວລາ
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM ບໍ່ຕອບ
+extension	MDM didn't answer	SDM ບໍ່ຕອບ
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10377,7 +10377,7 @@ extension	Send to Link grabber	ສົ່ງໄປທີ່ Link grabber
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	ກຳລັງສົ່ງໄປ MDM...
+extension	Sending to MDM...	ກຳລັງສົ່ງໄປ SDM...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10454,7 +10454,7 @@ extension	Starting...	ກຳລັງເລີ່ມຕົ້ນ...
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	ສະໜັບສະໜູນ MDM
+extension	Support MDM	ສະໜັບສະໜູນ SDM
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -10938,7 +10938,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	ນຳໃຊ້ໃນຄັ້ງຕໍ່ໄປທີ່ MDM ເລີ່ມຕົ້ນ
+menu	Applies the next time MDM starts	ນຳໃຊ້ໃນຄັ້ງຕໍ່ໄປທີ່ SDM ເລີ່ມຕົ້ນ
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11230,7 +11230,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL ຄ້າງຢູ່�
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	OpenGL ເກົ່າເກີນໄປທີ່ຈະແຕ້ມ MDM
+menu	OpenGL here is too old to draw MDM	OpenGL ເກົ່າເກີນໄປທີ່ຈະແຕ້ມ SDM
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11338,7 +11338,7 @@ menu	Software (llvmpipe) draws from the next start	ຕົວວາດພາບ�
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	ຕົວວາດພາບຊອບແວ (llvmpipe): ກາດຈໍໃນນີ້ບໍ່ມີໄດເວີສຳລັບ MDM
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	ຕົວວາດພາບຊອບແວ (llvmpipe): ກາດຈໍໃນນີ້ບໍ່ມີໄດເວີສຳລັບ SDM
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11360,7 +11360,7 @@ menu	Stop Download	ຢຸດດາວໂຫຼດ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	ສະໜັບສະໜູນ &MDM
+menu	Support &MDM	ສະໜັບສະໜູນ &SDM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

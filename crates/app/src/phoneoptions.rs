@@ -1679,25 +1679,6 @@ impl App {
             ),
             false,
         );
-        // Who makes it: "{author} and {contributors}", both links.
-        let template = crate::i18n::t("{author} and {contributors}");
-        let contributors = crate::i18n::t(crate::i18n::mark("contributors"));
-        let parts: Vec<(&str, bool)> =
-            crate::help::template_parts(template, &["author", "contributors"])
-                .into_iter()
-                .map(|(s, tag)| match (tag, s) {
-                    (true, "author") => (crate::help::AUTHOR.0, true),
-                    (true, _) => (contributors, true),
-                    (false, s) => (s, false),
-                })
-                .collect();
-        if let Some(k) = linked_line(ui, egui::Id::unique("phone-about-credit"), &parts) {
-            if parts[k].0 == crate::help::AUTHOR.0 {
-                crate::launch::open(crate::help::AUTHOR.1);
-            } else {
-                crate::launch::open(crate::help::contributors_page(crate::i18n::code()));
-            }
-        }
         // SDM: the Softara team's credit, one linked line to the Softara forum.
         let sdm_credit: Vec<(&str, bool)> =
             vec![(crate::i18n::t(crate::i18n::mark("Softara team")), true)];
@@ -1736,7 +1717,7 @@ impl App {
         }
         let r = Row::new(crate::i18n::t("Home page")).icon(Ico::Globe);
         if kit::row(ui, id("home"), &r).clicked() {
-            crate::help::open_page("");
+            crate::launch::open("https://softara.yoo7.com");
         }
         let r = Row::new(crate::i18n::t("Source code")).icon(Ico::Link);
         if kit::row(ui, id("source"), &r).clicked() {
@@ -1745,10 +1726,6 @@ impl App {
         let r = Row::new(crate::i18n::t("Licenses and credits")).icon(Ico::File);
         if kit::row(ui, id("credits"), &r).clicked() {
             crate::launch::open(format!("{}/blob/main/ATTRIBUTION.md", crate::help::REPO));
-        }
-        let r = Row::new(crate::i18n::t("Privacy policy")).icon(Ico::Shield);
-        if kit::row(ui, id("privacy"), &r).clicked() {
-            crate::help::open_privacy();
         }
         let r = Row::new(crate::i18n::t("Report a problem")).icon(Ico::Error);
         if kit::row(ui, id("report"), &r).clicked() {

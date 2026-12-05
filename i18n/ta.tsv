@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	முழுத்திரை கேம், ஆப் அல்லது வீடியோ, ஒரு விளக்கக்காட்சி அல்லது பூட்டப்பட்ட திரை இயங்கும்போது, “பதிவிறக்கம் நிறைவடைந்தது” மற்றும் MDM தானாகத் திறக்கும் பிற சாளரங்கள் காத்திருந்து, நீங்கள் திரும்பியதும் காண்பிக்கப்படும். நீங்கள் திறக்கும் சாளரங்கள் மற்றும் உங்கள் உலாவியில் இருந்து வரும் இணைப்புகள் எப்போதும் காண்பிக்கப்படும்.
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	முழுத்திரை கேம், ஆப் அல்லது வீடியோ, ஒரு விளக்கக்காட்சி அல்லது பூட்டப்பட்ட திரை இயங்கும்போது, “பதிவிறக்கம் நிறைவடைந்தது” மற்றும் SDM தானாகத் திறக்கும் பிற சாளரங்கள் காத்திருந்து, நீங்கள் திரும்பியதும் காண்பிக்கப்படும். நீங்கள் திறக்கும் சாளரங்கள் மற்றும் உங்கள் உலாவியில் இருந்து வரும் இணைப்புகள் எப்போதும் காண்பிக்கப்படும்.
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	டீப்ரிட் சேவை, உங்கள் சொந்தக் கட்டணக் கணக்கைப் பயன்படுத்தி கோப்பு ஹோஸ்டின் இணைப்பிலிருந்து கோப்பைப் பதிவிறக்கி, MDM-க்கு நேரடி இணைப்பை வழங்குகிறது. உங்கள் சொந்தக் கணக்கை மட்டுமே பயன்படுத்தவும்: கணக்கையோ அதன் இணைப்புகளையோ பகிர்வது சேவைகளின் விதிமுறைகளை மீறும், மேலும் உங்கள் கணக்கு இடைநிறுத்தப்படலாம். உலாவி ஏற்கனவே தொடங்கிய பதிவிறக்கங்கள் அப்படியே இருக்கும்.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	டீப்ரிட் சேவை, உங்கள் சொந்தக் கட்டணக் கணக்கைப் பயன்படுத்தி கோப்பு ஹோஸ்டின் இணைப்பிலிருந்து கோப்பைப் பதிவிறக்கி, SDM-க்கு நேரடி இணைப்பை வழங்குகிறது. உங்கள் சொந்தக் கணக்கை மட்டுமே பயன்படுத்தவும்: கணக்கையோ அதன் இணைப்புகளையோ பகிர்வது சேவைகளின் விதிமுறைகளை மீறும், மேலும் உங்கள் கணக்கு இடைநிறுத்தப்படலாம். உலாவி ஏற்கனவே தொடங்கிய பதிவிறக்கங்கள் அப்படியே இருக்கும்.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	MDM மூடப்பட்டதால் நகர்த்தும் பணி பாதியில் நிறுத்தப்பட்டது: பதிவிறக்கம் {folder} இல் உள்ளது
+	A move was cut short when MDM closed: the download is in {folder}	SDM மூடப்பட்டதால் நகர்த்தும் பணி பாதியில் நிறுத்தப்பட்டது: பதிவிறக்கம் {folder} இல் உள்ளது
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	MDM-இல் சேர்க்கவும்
+	Add to MDM	SDM-இல் சேர்க்கவும்
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	சேர்க்கப்பட்டது. MDM டாரண்டைப் படித்து வருகிறது: அது ஒரு நொடியில் பட்டியலில் இணைகிறது.
+	Added. MDM is reading the torrent: it joins the list in a moment.	சேர்க்கப்பட்டது. SDM டாரண்டைப் படித்து வருகிறது: அது ஒரு நொடியில் பட்டியலில் இணைகிறது.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	பதிவேற்றியவர் அனைத்தையும்
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	மூன்றும் திறந்த மூலமாகும். MDM தனது பதிவிறக்கியைப் பயன்படுத்தி அவற்றின் அதிகாரப்பூர்வ வெளியீடுகளிலிருந்து பதிவிறக்கி, இயக்குவதற்கு முன் ஒவ்வொரு கோப்பின் கையொப்பத்தையும் சரிபார்க்கிறது. ஒருமுறை மட்டும் சுமார் 140 MB.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	மூன்றும் திறந்த மூலமாகும். SDM தனது பதிவிறக்கியைப் பயன்படுத்தி அவற்றின் அதிகாரப்பூர்வ வெளியீடுகளிலிருந்து பதிவிறக்கி, இயக்குவதற்கு முன் ஒவ்வொரு கோப்பின் கையொப்பத்தையும் சரிபார்க்கிறது. ஒருமுறை மட்டும் சுமார் 140 MB.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1251,7 +1251,7 @@
 	Bosnia and Herzegovina	போஸ்னியா மற்றும் ஹெர்சகோவினா
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	இரண்டும் திறந்த மூலமாகும். MDM அவற்றை அதன் சொந்த டவுன்லோடருடன் அதிகாரப்பூர்வ வெளியீடுகளிலிருந்து பெறுகிறது மற்றும் இயக்கும் முன் ஒவ்வொரு கோப்பின் கையொப்பத்தையும் சரிபார்க்கிறது. சுமார் 100 MB, ஒருமுறை.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	இரண்டும் திறந்த மூலமாகும். SDM அவற்றை அதன் சொந்த டவுன்லோடருடன் அதிகாரப்பூர்வ வெளியீடுகளிலிருந்து பெறுகிறது மற்றும் இயக்கும் முன் ஒவ்வொரு கோப்பின் கையொப்பத்தையும் சரிபார்க்கிறது. சுமார் 100 MB, ஒருமுறை.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1473,15 +1473,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	சரிபார்க்கப்பட்டால், MDM ஐகானைக் கிளிக் செய்தால் பதிவிறக்கங்கள், இடைநிறுத்தம் மற்றும் ரத்துசெய்தல் ஆகியவை காண்பிக்கப்படும், மேலும் இருமுறை கிளிக் செய்தால் சாளரம் திறக்கும்; சரிபார்க்கப்படாவிட்டால், ஒரு கிளிக் சாளரத்தைக் காண்பிக்கும் அல்லது மறைக்கும்
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	சரிபார்க்கப்பட்டால், SDM ஐகானைக் கிளிக் செய்தால் பதிவிறக்கங்கள், இடைநிறுத்தம் மற்றும் ரத்துசெய்தல் ஆகியவை காண்பிக்கப்படும், மேலும் இருமுறை கிளிக் செய்தால் சாளரம் திறக்கும்; சரிபார்க்கப்படாவிட்டால், ஒரு கிளிக் சாளரத்தைக் காண்பிக்கும் அல்லது மறைக்கும்
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	தேர்வு செய்யப்பட்டால், சாளரத்தை மூடும்போது MDM இயங்கிக்கொண்டே இருக்கும்: அது அறிவிப்புப் பகுதியில் மறைந்துவிடும் (கிடைத்தால்), அல்லது பணிப்பட்டியில் சிறிதாக்கப்படும்; பதிவிறக்கங்கள் தொடரும். தேர்வு செய்யப்படாவிட்டால், மூடும்போது MDM வெளியேறும்
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	தேர்வு செய்யப்பட்டால், சாளரத்தை மூடும்போது SDM இயங்கிக்கொண்டே இருக்கும்: அது அறிவிப்புப் பகுதியில் மறைந்துவிடும் (கிடைத்தால்), அல்லது பணிப்பட்டியில் சிறிதாக்கப்படும்; பதிவிறக்கங்கள் தொடரும். தேர்வு செய்யப்படாவிட்டால், மூடும்போது SDM வெளியேறும்
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	தேர்ந்தெடுக்கப்பட்டால், உலாவியின் தனிப்பட்ட சாளரத்திலிருந்து பதிவிறக்கங்கள் பட்டியலில் சேமிக்கப்படும், மேலும் MDM மறுதொடக்கம் செய்யப்பட்ட பிறகும் அவை பட்டியலில் இருக்கும்; தேர்ந்தெடுக்கப்படாவிட்டால், அவை நினைவகத்தில் மட்டுமே வைக்கப்பட்டு MDM மூடப்படும்போது நீக்கப்படும். அவற்றின் குக்கீகள் ஒருபோதும் சேமிக்கப்படாது.
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	தேர்ந்தெடுக்கப்பட்டால், உலாவியின் தனிப்பட்ட சாளரத்திலிருந்து பதிவிறக்கங்கள் பட்டியலில் சேமிக்கப்படும், மேலும் SDM மறுதொடக்கம் செய்யப்பட்ட பிறகும் அவை பட்டியலில் இருக்கும்; தேர்ந்தெடுக்கப்படாவிட்டால், அவை நினைவகத்தில் மட்டுமே வைக்கப்பட்டு SDM மூடப்படும்போது நீக்கப்படும். அவற்றின் குக்கீகள் ஒருபோதும் சேமிக்கப்படாது.
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1872,7 +1872,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை: MDM பிறகு மீண்டும் முயற்சிக்கும்
+	Couldn't check for updates: MDM tries again later	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை: SDM பிறகு மீண்டும் முயற்சிக்கும்
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1919,13 +1919,13 @@
 	Customize "Download progress" dialog	"பதிவிறக்க முன்னேற்றம்" உரையாடலைத் தனிப்பயனாக்கவும்
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	MDM மூலம் பதிவிறக்குவதைத் தடுக்க அல்லது கட்டாயப்படுத்த விசைகளைத் தனிப்பயனாக்கவும்
+	Customize keys to prevent or force downloading with MDM	SDM மூலம் பதிவிறக்குவதைத் தடுக்க அல்லது கட்டாயப்படுத்த விசைகளைத் தனிப்பயனாக்கவும்
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	உலாவிகளில் MDM பதிவிறக்கப் பேனல்களைத் தனிப்பயனாக்கவும்
+	Customize MDM Download panels in browsers	உலாவிகளில் SDM பதிவிறக்கப் பேனல்களைத் தனிப்பயனாக்கவும்
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	உலாவிகளின் சூழல் மெனுவில் MDM மெனு உருப்படிகளைத் தனிப்பயனாக்கவும்
+	Customize MDM menu items in context menu of browsers	உலாவிகளின் சூழல் மெனுவில் SDM மெனு உருப்படிகளைத் தனிப்பயனாக்கவும்
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2070,7 +2070,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	இந்த MDM அனுப்பும் சாதனங்கள்:
+	Devices this MDM sends to:	இந்த SDM அனுப்பும் சாதனங்கள்:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2199,7 +2199,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	MDM மறுதொடங்கும் வரை பதிவிறக்கம் நிறைவடைந்தது ஒத்திவைக்கப்பட்டது
+	Download complete is snoozed until MDM restarts	SDM மறுதொடங்கும் வரை பதிவிறக்கம் நிறைவடைந்தது ஒத்திவைக்கப்பட்டது
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2363,11 +2363,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	MDM இன் நகலைப் பதிவிறக்குகிறது...
+	Downloading MDM's own copy...	SDM இன் நகலைப் பதிவிறக்குகிறது...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	MDM இன் சொந்த நகலைப் பதிவிறக்குகிறது... {percent}%
+	Downloading MDM's own copy... {percent}%	SDM இன் சொந்த நகலைப் பதிவிறக்குகிறது... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2419,7 +2419,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	உலாவி தனிப்பட்ட சாளரத்திலிருந்து பதிவிறக்கங்கள் MDM இன் பட்டியலில் மற்றவை போலவே இருக்கும், MDM மறுதொடக்கம் செய்யப்பட்ட பிறகும்; அவற்றின் குக்கீகள் ஒருபோதும் சேமிக்கப்படாது. அவற்றை நினைவகத்தில் மட்டும் வைத்திருக்க, {options} → {general} → {checkbox} என்பதைத் தேர்வுநீக்கவும்.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	உலாவி தனிப்பட்ட சாளரத்திலிருந்து பதிவிறக்கங்கள் SDM இன் பட்டியலில் மற்றவை போலவே இருக்கும், SDM மறுதொடக்கம் செய்யப்பட்ட பிறகும்; அவற்றின் குக்கீகள் ஒருபோதும் சேமிக்கப்படாது. அவற்றை நினைவகத்தில் மட்டும் வைத்திருக்க, {options} → {general} → {checkbox} என்பதைத் தேர்வுநீக்கவும்.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2454,14 +2454,14 @@
 	Drag the file into a folder or an app	கோப்பை ஒரு கோப்புறை அல்லது பயன்பாட்டிற்கு இழுக்கவும்
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	“பதிவிறக்கம் முடிந்தது” பட்டியலிலிருந்து இழுத்து, MDM-ஆல் கண்டறிய முடியாத இடத்திற்கு நகர்த்தப்பட்டது.
+	Dragged out of Download complete and moved to a place MDM couldn't learn	“பதிவிறக்கம் முடிந்தது” பட்டியலிலிருந்து இழுத்து, SDM-ஆல் கண்டறிய முடியாத இடத்திற்கு நகர்த்தப்பட்டது.
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	“பதிவிறக்கம் முடிந்தது” பட்டியலிலிருந்து இழுத்து, {folder}க்கு நகர்த்தப்பட்டது.
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	பட்டியலிலிருந்து இழுக்கப்பட்டு, MDM கண்டறிய முடியாத இடத்திற்கு மாற்றப்பட்டது
+	Dragged out of the list and moved to a place MDM couldn't learn	பட்டியலிலிருந்து இழுக்கப்பட்டு, SDM கண்டறிய முடியாத இடத்திற்கு மாற்றப்பட்டது
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2544,7 +2544,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	MDM-ஐ முடித்து மீண்டும் தொடங்கு
+	End and restart MDM	SDM-ஐ முடித்து மீண்டும் தொடங்கு
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	ஒரு மேக்னட் இணைப்பை உள்ளிடவும் அல்லது .torrent கோப்பைத் தேர்ந்தெடுக்கவும்
@@ -3045,7 +3045,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	தனிப்பட்ட சாளரத்திலிருந்து: நினைவகத்தில் மட்டும்; MDM மூடப்படும்போது பட்டியலிலிருந்து நீக்கப்படும்
+	From a private window: in memory only, gone from the list when MDM closes	தனிப்பட்ட சாளரத்திலிருந்து: நினைவகத்தில் மட்டும்; SDM மூடப்படும்போது பட்டியலிலிருந்து நீக்கப்படும்
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3104,7 +3104,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	கேலரிகளுக்கு gallery-dl தேவை, அதை MDM இன்னும் ஒரு தொலைபேசியில் நிறுவ முடியாது. அதற்கு பதிலாக படங்களை கோப்புகளாகச் சேர்க்கவும் (இணைப்பு சேர்).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	கேலரிகளுக்கு gallery-dl தேவை, அதை SDM இன்னும் ஒரு தொலைபேசியில் நிறுவ முடியாது. அதற்கு பதிலாக படங்களை கோப்புகளாகச் சேர்க்கவும் (இணைப்பு சேர்).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3479,7 +3479,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram இந்த வீடியோவை வழங்கவில்லை: நீங்கள் உள்நுழைய வேண்டும் என்று அது விரும்பலாம், அல்லது அது கோரிக்கைகளை சிறிது நேரம் கட்டுப்படுத்துகிறது. MDM இன் உலாவியில் உள்நுழையவும், அல்லது பின்னர் மீண்டும் தேடவும்.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram இந்த வீடியோவை வழங்கவில்லை: நீங்கள் உள்நுழைய வேண்டும் என்று அது விரும்பலாம், அல்லது அது கோரிக்கைகளை சிறிது நேரம் கட்டுப்படுத்துகிறது. SDM இன் உலாவியில் உள்நுழையவும், அல்லது பின்னர் மீண்டும் தேடவும்.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3575,7 +3575,7 @@
 	It could not start: {error}	அது தொடங்க முடியவில்லை: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	அது பதிலளிக்கவில்லை. MDM அதே நெட்வொர்க்கில் இயங்குகிறதா எனச் சரிபார்க்கவும்.
+	it does not answer. Check that MDM runs there, on the same network.	அது பதிலளிக்கவில்லை. SDM அதே நெட்வொர்க்கில் இயங்குகிறதா எனச் சரிபார்க்கவும்.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3591,7 +3591,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	இது MDM பிரித்தெடுக்கும் காப்பகம் இல்லை
+	it is not an archive MDM extracts	இது SDM பிரித்தெடுக்கும் காப்பகம் இல்லை
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3631,7 +3631,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	img001.jpg, img002.jpg போன்ற தொடர்ச்சியான கோப்புப் பெயர்களின் குழுவை,\nimg100.jpg ஐ MDM பதிவிறக்க வரிசையில் சேர்க்க முடியும். கோப்புப் பெயர் வடிவத்திற்கு நட்சத்திர வைல்ட்கார்டைப் பயன்படுத்தவும்.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	img001.jpg, img002.jpg போன்ற தொடர்ச்சியான கோப்புப் பெயர்களின் குழுவை,\nimg100.jpg ஐ SDM பதிவிறக்க வரிசையில் சேர்க்க முடியும். கோப்புப் பெயர் வடிவத்திற்கு நட்சத்திர வைல்ட்கார்டைப் பயன்படுத்தவும்.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3735,7 +3735,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	MDM இன் உதவிக் கருவிகளைத் தானாகவே புதுப்பித்த நிலையில் வைத்திருக்கவும்
+	Keep MDM's helpers up to date automatically	SDM இன் உதவிக் கருவிகளைத் தானாகவே புதுப்பித்த நிலையில் வைத்திருக்கவும்
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3840,7 +3840,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	உள்ளூர் பிணையத்திலுள்ள தொலைபேசிகள் மற்றும் கணினிகள் MDM-ஐக் கட்டுப்படுத்த அனுமதிக்கவும்
+	Let phones and computers on the local network control MDM	உள்ளூர் பிணையத்திலுள்ள தொலைபேசிகள் மற்றும் கணினிகள் SDM-ஐக் கட்டுப்படுத்த அனுமதிக்கவும்
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4105,7 +4105,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	பல பியர்கள் uTP-ஐ மட்டுமே பயன்படுத்துகின்றன. அது இல்லாமல், MDM அவற்றை அணுக முடியாது.
+	Many peers take only uTP. Without it, MDM can't reach them.	பல பியர்கள் uTP-ஐ மட்டுமே பயன்படுத்துகின்றன. அது இல்லாமல், SDM அவற்றை அணுக முடியாது.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4167,102 +4167,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	MDM-ஐ இப்போது பிணையத்தில் அணுக முடியாது: விருப்பத்தேர்வுகள் → ரிமோட் ஏன் என்று கூறுகிறது.
+	MDM can't be reached on the network now: Options → Remote says why.	SDM-ஐ இப்போது பிணையத்தில் அணுக முடியாது: விருப்பத்தேர்வுகள் → ரிமோட் ஏன் என்று கூறுகிறது.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM இந்த முகவரியைப் பதிவிறக்க முடியாது.
+	MDM cannot download this address.	SDM இந்த முகவரியைப் பதிவிறக்க முடியாது.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM அதைச் சேர்க்க முடியவில்லை.
+	MDM could not add it.	SDM அதைச் சேர்க்க முடியவில்லை.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM அதைச் செய்ய முடியவில்லை.
+	MDM could not do it.	SDM அதைச் செய்ய முடியவில்லை.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	இந்தக் கோப்புகளை MDM உருவாக்கவில்லை. டொரண்டைத் தொடங்கினால் அவற்றின் அளவு மாறலாம், மேலும் அவற்றின் உள்ளடக்கங்கள் மாற்றப்படலாம்; துண்டுகளைப் பகிரும் தேர்ந்தெடுக்கப்படாத கோப்புகளும் இதில் அடங்கும். இந்த டொரண்டிற்காக அவற்றைப் பயன்படுத்த வேண்டுமா?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	இந்தக் கோப்புகளை SDM உருவாக்கவில்லை. டொரண்டைத் தொடங்கினால் அவற்றின் அளவு மாறலாம், மேலும் அவற்றின் உள்ளடக்கங்கள் மாற்றப்படலாம்; துண்டுகளைப் பகிரும் தேர்ந்தெடுக்கப்படாத கோப்புகளும் இதில் அடங்கும். இந்த டொரண்டிற்காக அவற்றைப் பயன்படுத்த வேண்டுமா?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM பதிலளிக்கவில்லை. அது இயங்குகிறதா மற்றும் அதே பிணையத்தில் உள்ளதா எனச் சரிபார்க்கவும்.
+	MDM does not answer. Check that it is running and on the same network.	SDM பதிலளிக்கவில்லை. அது இயங்குகிறதா மற்றும் அதே பிணையத்தில் உள்ளதா எனச் சரிபார்க்கவும்.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM பதிலளிக்கவில்லை. மீண்டும் முயற்சிக்கிறது...
+	MDM does not answer. Trying again...	SDM பதிலளிக்கவில்லை. மீண்டும் முயற்சிக்கிறது...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM இந்த நிரல்களின் சொந்த நகல்களைப் பதிவிறக்கி, அவற்றின் வெளியீட்டாளர்களின் கையொப்பங்களுடன் சரிபார்த்து, புதுப்பித்த நிலையில் வைத்திருக்கிறது.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM இந்த நிரல்களின் சொந்த நகல்களைப் பதிவிறக்கி, அவற்றின் வெளியீட்டாளர்களின் கையொப்பங்களுடன் சரிபார்த்து, புதுப்பித்த நிலையில் வைத்திருக்கிறது.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	இந்தக் கணினிக்கான நகல் MDM-இல் இல்லை: அதை நிறுவவும் அல்லது மற்றொரு நிரலைப் பயன்படுத்தவும்
+	MDM has no copy for this system: install it, or use another program	இந்தக் கணினிக்கான நகல் SDM-இல் இல்லை: அதை நிறுவவும் அல்லது மற்றொரு நிரலைப் பயன்படுத்தவும்
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	இந்த அமைப்புக்கான நகல் MDM இல் இல்லை: Node.js அல்லது Deno ஐ நிறுவவும், அல்லது வேறு நிரலைப் பயன்படுத்தவும்
+	MDM has no copy for this system: install Node.js or Deno, or use another program	இந்த அமைப்புக்கான நகல் SDM இல் இல்லை: Node.js அல்லது Deno ஐ நிறுவவும், அல்லது வேறு நிரலைப் பயன்படுத்தவும்
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM க்கு தரவு கோப்புறை இல்லை
+	MDM has no data folder	SDM க்கு தரவு கோப்புறை இல்லை
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM இப்போது குறியீடு எதையும் காட்டவில்லை. முதலில் அங்குள்ள சாதனத்தை இணை என்பதைக் கிளிக் செய்யவும்.
+	MDM shows no code now. Click Pair a device there first.	SDM இப்போது குறியீடு எதையும் காட்டவில்லை. முதலில் அங்குள்ள சாதனத்தை இணை என்பதைக் கிளிக் செய்யவும்.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	MDM இன் உலாவி இன்னும் {site} இல் உள்நுழையவில்லை. அங்கு உள்நுழைந்து, “உள்நுழைந்துவிட்டேன், மீண்டும் முயற்சிக்கவும்” என்பதைத் தட்டவும்.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	SDM இன் உலாவி இன்னும் {site} இல் உள்நுழையவில்லை. அங்கு உள்நுழைந்து, “உள்நுழைந்துவிட்டேன், மீண்டும் முயற்சிக்கவும்” என்பதைத் தட்டவும்.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	MDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலைப் படிக்க முடியவில்லை ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	SDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலைப் படிக்க முடியவில்லை ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	MDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலைப் பதிவிறக்க முடியவில்லை: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	SDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலைப் பதிவிறக்க முடியவில்லை: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	MDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலில் இந்தக் கணினிக்கு ஏற்ற உருவாக்கம் எதுவும் இல்லை.
+	MDM's list of checked ffmpeg builds has none for this computer	SDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலில் இந்தக் கணினிக்கு ஏற்ற உருவாக்கம் எதுவும் இல்லை.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	MDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியல் ஏற்கனவே பயன்படுத்திய பட்டியலைவிடப் பழையது, எனவே ffmpeg நிறுவப்படவில்லை.
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	SDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியல் ஏற்கனவே பயன்படுத்திய பட்டியலைவிடப் பழையது, எனவே ffmpeg நிறுவப்படவில்லை.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	MDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலில் MDM இன் சொந்த கையொப்பம் இல்லை, எனவே ffmpeg நிறுவப்படவில்லை
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	SDM இன் சரிபார்க்கப்பட்ட ffmpeg உருவாக்கங்களின் பட்டியலில் SDM இன் சொந்த கையொப்பம் இல்லை, எனவே ffmpeg நிறுவப்படவில்லை
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	MDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலைப் படிக்க முடியவில்லை ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	SDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலைப் படிக்க முடியவில்லை ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	MDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலைப் பதிவிறக்க முடியவில்லை: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	SDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலைப் பதிவிறக்க முடியவில்லை: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	MDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலில் இந்தக் கணினிக்கான ரெண்டரர் எதுவும் இல்லை
+	MDM's list of checked software renderers has none for this computer	SDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலில் இந்தக் கணினிக்கான ரெண்டரர் எதுவும் இல்லை
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	MDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியல் ஏற்கனவே பயன்படுத்தப்பட்டதை விட பழையது, எனவே எதுவும் நிறுவப்படவில்லை
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	SDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியல் ஏற்கனவே பயன்படுத்தப்பட்டதை விட பழையது, எனவே எதுவும் நிறுவப்படவில்லை
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	MDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலில் MDM இன் சொந்த கையொப்பம் இல்லை, எனவே எதுவும் நிறுவப்படவில்லை
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	SDM இன் சரிபார்க்கப்பட்ட மென்பொருள் ரெண்டரர்களின் பட்டியலில் SDM இன் சொந்த கையொப்பம் இல்லை, எனவே எதுவும் நிறுவப்படவில்லை
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	MDM இன் சொந்தம்
+	MDM's own	SDM இன் சொந்தம்
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4296,7 +4296,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	மேசாவின் மென்பொருள் ரெண்டரர் நிறுவப்பட்டது. MDM அடுத்த முறை தொடங்கும்போது அதைப் பயன்படுத்தி வரையும்.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	மேசாவின் மென்பொருள் ரெண்டரர் நிறுவப்பட்டது. SDM அடுத்த முறை தொடங்கும்போது அதைப் பயன்படுத்தி வரையும்.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4723,7 +4723,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	MDM இணைக்கக்கூடிய உலாவி எதுவும் கண்டறியப்படவில்லை
+	No browser MDM can connect to was found	SDM இணைக்கக்கூடிய உலாவி எதுவும் கண்டறியப்படவில்லை
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4809,7 +4809,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	இங்குள்ள எந்த கிராபிக்ஸ் கார்டிலும் MDM வரையக்கூடிய இயக்கி இல்லை, எனவே Windows இன் மென்பொருள் ரெண்டரர் (WARP) அதன் சாளரங்களை வரைகிறது, மேலும் செயலியை அதிகம் பயன்படுத்துகிறது. மேசாவின் மென்பொருள் ரெண்டரர் (llvmpipe) அவற்றை மிகக் குறைந்த செயலி வளத்துடன் வரைகிறது. அதை ஒருமுறை பதிவிறக்க வேண்டுமா ({size}, GitHub இல் உள்ள மேசாவின் உருவாக்கங்களிலிருந்து)? MDM அடுத்த முறை தொடங்கும்போது அதைப் பயன்படுத்தி வரையும்.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	இங்குள்ள எந்த கிராபிக்ஸ் கார்டிலும் SDM வரையக்கூடிய இயக்கி இல்லை, எனவே Windows இன் மென்பொருள் ரெண்டரர் (WARP) அதன் சாளரங்களை வரைகிறது, மேலும் செயலியை அதிகம் பயன்படுத்துகிறது. மேசாவின் மென்பொருள் ரெண்டரர் (llvmpipe) அவற்றை மிகக் குறைந்த செயலி வளத்துடன் வரைகிறது. அதை ஒருமுறை பதிவிறக்க வேண்டுமா ({size}, GitHub இல் உள்ள மேசாவின் உருவாக்கங்களிலிருந்து)? SDM அடுத்த முறை தொடங்கும்போது அதைப் பயன்படுத்தி வரையும்.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4876,7 +4876,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	கணினி கீரிங் பதிலளிக்கவில்லை, எனவே உள்நுழைவுகளும் கடவுச்சொற்களும் MDM அமைப்புகளில் வைக்கப்பட்டுள்ளன; அவற்றை நீங்கள் மட்டுமே படிக்க முடியும்.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	கணினி கீரிங் பதிலளிக்கவில்லை, எனவே உள்நுழைவுகளும் கடவுச்சொற்களும் SDM அமைப்புகளில் வைக்கப்பட்டுள்ளன; அவற்றை நீங்கள் மட்டுமே படிக்க முடியும்.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5120,7 +5120,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	ஆஃப்: பிணையத்தில் எதுவும் MDM-ஐ அடைய முடியாது.
+	Off: nothing on the network can reach MDM.	ஆஃப்: பிணையத்தில் எதுவும் SDM-ஐ அடைய முடியாது.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5201,7 +5201,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	MDM கேட்பதற்கு முன், குறியாக்கப்பட்ட காப்பகத்தில் ஒவ்வொரு வரியிலும் உள்ள கடவுச்சொற்கள் இந்த வரிசையில் முயற்சிக்கப்படும். பொருந்தும் கடவுச்சொல் மேலே நகர்த்தப்படும்.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	SDM கேட்பதற்கு முன், குறியாக்கப்பட்ட காப்பகத்தில் ஒவ்வொரு வரியிலும் உள்ள கடவுச்சொற்கள் இந்த வரிசையில் முயற்சிக்கப்படும். பொருந்தும் கடவுச்சொல் மேலே நகர்த்தப்படும்.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	ஒருமுறை பதிவிறக்கம்
@@ -5232,7 +5232,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	இணைக்கப்பட்ட சாதனங்கள் மட்டுமே எதையும் பார்க்கவோ அல்லது மாற்றவோ முடியும். முதல் முறையாக, தொலைபேசியின் உலாவி MDM-இன் சொந்தச் சான்றிதழ் பற்றி எச்சரிக்கும்: அதன் கைரேகை மேலே உள்ளதாகும்.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	இணைக்கப்பட்ட சாதனங்கள் மட்டுமே எதையும் பார்க்கவோ அல்லது மாற்றவோ முடியும். முதல் முறையாக, தொலைபேசியின் உலாவி SDM-இன் சொந்தச் சான்றிதழ் பற்றி எச்சரிக்கும்: அதன் கைரேகை மேலே உள்ளதாகும்.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5669,7 +5669,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	aria2 க்காக உருவாக்கப்பட்ட நிரல்கள் (AriaNg, aria2 க்கு பதிவிறக்கங்களை அனுப்பும் உலாவி துணை நிரல்கள், ஸ்கிரிப்டுகள்) அவற்றின் பதிவிறக்கங்களை MDM க்கு அனுப்பலாம். கீழே உள்ள முகவரியையும் ரகசியத்தையும் அவற்றுக்குக் கொடுக்கவும்.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	aria2 க்காக உருவாக்கப்பட்ட நிரல்கள் (AriaNg, aria2 க்கு பதிவிறக்கங்களை அனுப்பும் உலாவி துணை நிரல்கள், ஸ்கிரிப்டுகள்) அவற்றின் பதிவிறக்கங்களை SDM க்கு அனுப்பலாம். கீழே உள்ள முகவரியையும் ரகசியத்தையும் அவற்றுக்குக் கொடுக்கவும்.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5962,7 +5962,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	MDM-ஐ மீண்டும் தொடங்கவும்
+	Restart MDM	SDM-ஐ மீண்டும் தொடங்கவும்
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	உள்ளமைக்கப்பட்ட வகைகளை மீட்டமைக்கவும்
@@ -6238,7 +6238,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	இந்த நெட்வொர்க்கில் MDM உள்ள ஃபோன் அல்லது மற்றொரு கணினிக்கு பதிவிறக்கங்களை அனுப்பவும். அந்தச் சாதனத்தில், Remote-ஐ இயக்கி, “சாதனத்தை இணைக்கவும்” என்பதைக் கிளிக் செய்து, அதன் குறியீட்டை இங்கே தட்டச்சு செய்யவும்.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	இந்த நெட்வொர்க்கில் SDM உள்ள ஃபோன் அல்லது மற்றொரு கணினிக்கு பதிவிறக்கங்களை அனுப்பவும். அந்தச் சாதனத்தில், Remote-ஐ இயக்கி, “சாதனத்தை இணைக்கவும்” என்பதைக் கிளிக் செய்து, அதன் குறியீட்டை இங்கே தட்டச்சு செய்யவும்.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6520,11 +6520,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	MDM இன் உலாவியில் {site} இல் உள்நுழையவும், பின்னர் திரும்பி வந்து உள்நுழைந்துள்ளேன், மீண்டும் முயற்சிக்கவும் என்பதைத் தட்டவும். MDM அந்த தளத்தின் குக்கீகளை மட்டுமே எடுக்கும், உங்கள் கடவுச்சொல்லை ஒருபோதும் எடுக்காது.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	SDM இன் உலாவியில் {site} இல் உள்நுழையவும், பின்னர் திரும்பி வந்து உள்நுழைந்துள்ளேன், மீண்டும் முயற்சிக்கவும் என்பதைத் தட்டவும். SDM அந்த தளத்தின் குக்கீகளை மட்டுமே எடுக்கும், உங்கள் கடவுச்சொல்லை ஒருபோதும் எடுக்காது.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	MDM இன் உலாவியில் உள்நுழையவும்
+	Sign in with MDM's browser	SDM இன் உலாவியில் உள்நுழையவும்
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6568,19 +6568,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	{date} முதல்: இயக்கி புதுப்பித்தலுக்குப் பிறகு MDM மீண்டும் முயற்சிக்கும்
+	Since {date}: MDM tries it again after a driver update	{date} முதல்: இயக்கி புதுப்பித்தலுக்குப் பிறகு SDM மீண்டும் முயற்சிக்கும்
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	{date} முதல்: அடுத்த தொடக்கத்தில் MDM மீண்டும் முயற்சிக்கும்
+	Since {date}: MDM tries it again at its next start	{date} முதல்: அடுத்த தொடக்கத்தில் SDM மீண்டும் முயற்சிக்கும்
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	{date} முதல்: {retry} அன்று MDM மீண்டும் முயற்சிக்கும்
+	Since {date}: MDM tries it again on {retry}	{date} முதல்: {retry} அன்று SDM மீண்டும் முயற்சிக்கும்
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	{date} முதல்: {retry} அன்று அல்லது இயக்கி புதுப்பித்தலுக்குப் பிறகு MDM மீண்டும் முயற்சிக்கும்
+	Since {date}: MDM tries it again on {retry}, or after a driver update	{date} முதல்: {retry} அன்று அல்லது இயக்கி புதுப்பித்தலுக்குப் பிறகு SDM மீண்டும் முயற்சிக்கும்
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6637,7 +6637,7 @@
 	Sites Logins	தள உள்நுழைவுகள்
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	தளங்கள் அவற்றின் சிறந்த தரத்தை தனித்தனி வீடியோ மற்றும் ஆடியோவாக அனுப்புகின்றன, மேலும் ffmpeg அவற்றை இணைக்கிறது. இந்த அமைப்பில் MDM உங்களுடையதைப் பயன்படுத்துகிறது: உங்கள் தொகுப்பு மேலாளருடன் ffmpeg ஐ நிறுவவும்.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	தளங்கள் அவற்றின் சிறந்த தரத்தை தனித்தனி வீடியோ மற்றும் ஆடியோவாக அனுப்புகின்றன, மேலும் ffmpeg அவற்றை இணைக்கிறது. இந்த அமைப்பில் SDM உங்களுடையதைப் பயன்படுத்துகிறது: உங்கள் தொகுப்பு மேலாளருடன் ffmpeg ஐ நிறுவவும்.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	தளங்கள் அவற்றின் சிறந்த தரத்தை தனித்தனி வீடியோ மற்றும் ஆடியோவாக அனுப்புகின்றன. ffmpeg அவற்றை எங்கும் இயக்கக்கூடிய ஒரு கோப்பாக இணைக்கிறது.
@@ -7058,7 +7058,7 @@
 	Sunday	ஞாயிறு
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	GitHub Sponsors-இல் MDM-ஐ ஆதரியுங்கள்
+	Support MDM on GitHub Sponsors	GitHub Sponsors-இல் SDM-ஐ ஆதரியுங்கள்
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7232,7 +7232,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	சிறந்த தரங்கள், MP3, Opus மற்றும் FLAC ஆகியவற்றுக்கு ffmpeg தேவை, இது 32-பிட் Windows-க்கு MDM-மிடம் இல்லை: Helpers... மூலம் உங்களுடையதைத் தேர்ந்தெடுக்கவும்...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	சிறந்த தரங்கள், MP3, Opus மற்றும் FLAC ஆகியவற்றுக்கு ffmpeg தேவை, இது 32-பிட் Windows-க்கு SDM-மிடம் இல்லை: Helpers... மூலம் உங்களுடையதைத் தேர்ந்தெடுக்கவும்...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7371,7 +7371,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	பதிவிறக்கப் பட்டியலைச் சேமிக்க முடியவில்லை: {error}. MDM இயங்கும் போது மாற்றங்கள் பாதுகாக்கப்படும்.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	பதிவிறக்கப் பட்டியலைச் சேமிக்க முடியவில்லை: {error}. SDM இயங்கும் போது மாற்றங்கள் பாதுகாக்கப்படும்.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	உங்களுக்கு ஏற்கனவே தெரிந்த பதிவிறக்க மேலாளர், வேகமாக இருக்க மீண்டும் உருவாக்கப்பட்டது. GNU GPL, பதிப்பு 3 அல்லது அதற்குப் பிந்தைய பதிப்பின் கீழ் இலவச மற்றும் திறந்த மூல மென்பொருள். வீடியோக்கள் yt-dlp மூலம் கண்டறியப்படுகின்றன; டோரண்ட்கள் librqbit இல் இயங்குகின்றன.
@@ -7381,14 +7381,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	பதிவிறக்கப்பட்ட ffmpeg, MDM இன் சரிபார்க்கப்பட்ட உருவாக்கங்களின் பட்டியலில் குறிப்பிடப்பட்டுள்ள உருவாக்கம் அல்ல, எனவே அது நிறுவப்படவில்லை.
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	பதிவிறக்கப்பட்ட ffmpeg, SDM இன் சரிபார்க்கப்பட்ட உருவாக்கங்களின் பட்டியலில் குறிப்பிடப்பட்டுள்ள உருவாக்கம் அல்ல, எனவே அது நிறுவப்படவில்லை.
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	பதிவிறக்கிய நிரல் அதன் கையொப்பமிடப்பட்ட சரிபார்ப்புத் தொகையுடன் பொருந்தவில்லை
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	பதிவிறக்கப்பட்ட மென்பொருள் ரெண்டரர் MDM இன் சரிபார்க்கப்பட்ட உருவாக்கங்களின் பட்டியலில் உள்ள உருவாக்கத்தின் பெயர் இல்லை, எனவே அது நிறுவப்படவில்லை
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	பதிவிறக்கப்பட்ட மென்பொருள் ரெண்டரர் SDM இன் சரிபார்க்கப்பட்ட உருவாக்கங்களின் பட்டியலில் உள்ள உருவாக்கத்தின் பெயர் இல்லை, எனவே அது நிறுவப்படவில்லை
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7642,7 +7642,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	தளம் கோப்பிற்குப் பதிலாக ஒரு வலைப்பக்கத்தை அனுப்பியது (காத்திருப்புப் பக்கம், கேப்ட்சா அல்லது உள்நுழைவு): உங்கள் உலாவியில் இணைப்பைத் திறந்து, அங்கு முடித்ததும், பதிவிறக்கம் MDM-க்குத் திரும்பும்
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	தளம் கோப்பிற்குப் பதிலாக ஒரு வலைப்பக்கத்தை அனுப்பியது (காத்திருப்புப் பக்கம், கேப்ட்சா அல்லது உள்நுழைவு): உங்கள் உலாவியில் இணைப்பைத் திறந்து, அங்கு முடித்ததும், பதிவிறக்கம் SDM-க்குத் திரும்பும்
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7677,27 +7677,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	தளத்தின் சான்றிதழை yt-dlp-உம் இந்தக் கணினியும் நம்பவில்லை: வைரஸ் தடுப்பு நிரலின் வலை வடிகட்டி அல்லது HTTPS இணைப்புகளைப் படிக்கும் ப்ராக்ஸி குறுக்கிடக்கூடும். அதன் HTTPS ஸ்கேனிங்கை அணைக்கவும் அல்லது அதன் சான்றிதழைக் கணினியில் சேர்க்கவும், பின்னர் பக்கத்தை மீண்டும் சரிபார்க்கவும்.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் {date} அன்று காலாவதியானது, எனவே இது உண்மையான தளம் என்று MDM உறுதிப்படுத்த முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் {date} அன்று காலாவதியானது, எனவே இது உண்மையான தளம் என்று SDM உறுதிப்படுத்த முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் காலாவதியாகிவிட்டது, எனவே இது உண்மையான தளம் என்று MDM உறுதியாக இருக்க முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் காலாவதியாகிவிட்டது, எனவே இது உண்மையான தளம் என்று SDM உறுதியாக இருக்க முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் மற்றொரு தளப் பெயருக்கானது, எனவே இது உண்மையான தளம் என்று MDM உறுதியாக இருக்க முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் மற்றொரு தளப் பெயருக்கானது, எனவே இது உண்மையான தளம் என்று SDM உறுதியாக இருக்க முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் சுயமாக கையொப்பமிடப்பட்டது, எனவே இது உண்மையான தளம் என்று MDM உறுதிப்படுத்த முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் சுயமாக கையொப்பமிடப்பட்டது, எனவே இது உண்மையான தளம் என்று SDM உறுதிப்படுத்த முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	தளத்தின் பாதுகாப்புச் சான்றிதழ் வலைத்தளங்களுக்காக உருவாக்கப்படவில்லை, எனவே MDM அது உண்மையான தளமா என்பதை உறுதிப்படுத்த முடியாது
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	தளத்தின் பாதுகாப்புச் சான்றிதழ் வலைத்தளங்களுக்காக உருவாக்கப்படவில்லை, எனவே SDM அது உண்மையான தளமா என்பதை உறுதிப்படுத்த முடியாது
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் நம்பப்படவில்லை (அது சுயமாக கையொப்பமிடப்பட்டது அல்லது அறியப்படாத வழங்குநரிடமிருந்து வந்தது), எனவே இது உண்மையான தளம் என்று MDM உறுதியாக இருக்க முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	தளத்தின் பாதுகாப்புச் சான்றிதழ் நம்பப்படவில்லை (அது சுயமாக கையொப்பமிடப்பட்டது அல்லது அறியப்படாத வழங்குநரிடமிருந்து வந்தது), எனவே இது உண்மையான தளம் என்று SDM உறுதியாக இருக்க முடியாது (உங்கள் உலாவியும் அதைப் பற்றி எச்சரிக்கிறது)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7705,11 +7705,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	தளத்தின் பாதுகாப்புச் சான்றிதழ் மறுக்கப்பட்டது, எனவே இது உண்மையான தளம் என்று MDM உறுதியாக இருக்க முடியாது
+	the site's security certificate was refused, so MDM can't be sure it's the real site	தளத்தின் பாதுகாப்புச் சான்றிதழ் மறுக்கப்பட்டது, எனவே இது உண்மையான தளம் என்று SDM உறுதியாக இருக்க முடியாது
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	தளத்தின் பாதுகாப்புச் சான்றிதழ் அதன் வழங்குநரால் ரத்து செய்யப்பட்டது, எனவே MDM அதை நம்பாது
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	தளத்தின் பாதுகாப்புச் சான்றிதழ் அதன் வழங்குநரால் ரத்து செய்யப்பட்டது, எனவே SDM அதை நம்பாது
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7717,7 +7717,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	கணினி விசைச்சேமிப்பகம் பூட்டப்பட்டுள்ளது, மேலும் MDM அதைத் திறப்பதில்லை. எனவே, உள்நுழைவுகளும் கடவுச்சொற்களும் MDM அமைப்புகளில் வைக்கப்படுகின்றன; அவற்றை நீங்கள் மட்டுமே படிக்க முடியும்.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	கணினி விசைச்சேமிப்பகம் பூட்டப்பட்டுள்ளது, மேலும் SDM அதைத் திறப்பதில்லை. எனவே, உள்நுழைவுகளும் கடவுச்சொற்களும் SDM அமைப்புகளில் வைக்கப்படுகின்றன; அவற்றை நீங்கள் மட்டுமே படிக்க முடியும்.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7899,7 +7899,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	இந்தக் கோப்பு MDM சர்வரிலிருந்து அன் பேக் செய்ய முடியாத வகையில் பேக் செய்யப்பட்டுள்ளது ({method}): முழு காப்பகத்தையும் பதிவிறக்கவும்
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	இந்தக் கோப்பு SDM சர்வரிலிருந்து அன் பேக் செய்ய முடியாத வகையில் பேக் செய்யப்பட்டுள்ளது ({method}): முழு காப்பகத்தையும் பதிவிறக்கவும்
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7941,7 +7941,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	இது MDM சர்வரில் உள்ளே பார்க்க முடியாத ஒரு ZIP காப்பகம் அல்ல: முழு கோப்பையும் பதிவிறக்கவும்
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	இது SDM சர்வரில் உள்ளே பார்க்க முடியாத ஒரு ZIP காப்பகம் அல்ல: முழு கோப்பையும் பதிவிறக்கவும்
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -8003,7 +8003,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	இந்தத் தளம் உள்நுழைந்த பார்வையாளர்களை மட்டுமே இந்த வீடியோவைப் பார்க்க அனுமதிக்கிறது. MDM இன் உலாவியில் உள்நுழைந்து, மீண்டும் முயற்சிக்கவும்.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	இந்தத் தளம் உள்நுழைந்த பார்வையாளர்களை மட்டுமே இந்த வீடியோவைப் பார்க்க அனுமதிக்கிறது. SDM இன் உலாவியில் உள்நுழைந்து, மீண்டும் முயற்சிக்கவும்.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8088,7 +8088,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	{service} வழியாக: சேவை டாரண்டைப் பதிவிறக்குகிறது, பின்னர் MDM அதன் கோப்புகளைப் பதிவிறக்குகிறது
+	Through {service}: the service downloads the torrent, then MDM its files	{service} வழியாக: சேவை டாரண்டைப் பதிவிறக்குகிறது, பின்னர் SDM அதன் கோப்புகளைப் பதிவிறக்குகிறது
 #. text in the Scheduler window
 #, machine
 	Thursday	வியாழன்
@@ -8377,7 +8377,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	{page} இல் இந்த குறியீட்டை உள்ளிட்டு MDM-ஐ அனுமதிக்கவும்; உங்களுக்காக காத்திருக்கிறது (குறியீடு {time} இல் காலாவதியாகிறது).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	{page} இல் இந்த குறியீட்டை உள்ளிட்டு SDM-ஐ அனுமதிக்கவும்; உங்களுக்காக காத்திருக்கிறது (குறியீடு {time} இல் காலாவதியாகிறது).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8442,7 +8442,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	MDM மறுதொடங்கும் வரை
+	Until MDM restarts	SDM மறுதொடங்கும் வரை
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8568,13 +8568,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	MDM இன் சொந்த நகலைப் பயன்படுத்தவும்
+	Use MDM's own copy	SDM இன் சொந்த நகலைப் பயன்படுத்தவும்
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	{name} இன் MDM இன் சொந்த நகலைப் பயன்படுத்தவும்
+	Use MDM's own copy of {name}	{name} இன் SDM இன் சொந்த நகலைப் பயன்படுத்தவும்
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8941,7 +8941,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows நற்சான்றிதழ் மேலாளர் பதிலளிக்கவில்லை, எனவே உள்நுழைவு விவரங்களும் கடவுச்சொற்களும் MDM அமைப்புகளில் வைக்கப்பட்டுள்ளன; உங்கள் Windows கணக்கால் மட்டுமே படிக்கக்கூடிய வகையில் குறியாக்கம் செய்யப்பட்டுள்ளன.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Windows நற்சான்றிதழ் மேலாளர் பதிலளிக்கவில்லை, எனவே உள்நுழைவு விவரங்களும் கடவுச்சொற்களும் SDM அமைப்புகளில் வைக்கப்பட்டுள்ளன; உங்கள் Windows கணக்கால் மட்டுமே படிக்கக்கூடிய வகையில் குறியாக்கம் செய்யப்பட்டுள்ளன.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8976,7 +8976,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	தவறான குறியீடு. MDM இல் புதிய குறியீட்டைக் காட்டி மீண்டும் முயற்சிக்கவும்.
+	Wrong code. Show a new code in MDM and try again.	தவறான குறியீடு. SDM இல் புதிய குறியீட்டைக் காட்டி மீண்டும் முயற்சிக்கவும்.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9038,7 +9038,7 @@
 	Your browser	உங்கள் உலாவி
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	உங்கள் இயல்புநிலை உலாவி MDM அறிந்த ஒன்றல்ல: தற்போதைய Chrome இன் பயனர்-முகவர்
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	உங்கள் இயல்புநிலை உலாவி SDM அறிந்த ஒன்றல்ல: தற்போதைய Chrome இன் பயனர்-முகவர்
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9055,7 +9055,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	உங்கள் சொந்த நிரல் ({version}) மிகவும் பழையது: MDM-க்கு {oldest} அல்லது புதியது தேவை
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	உங்கள் சொந்த நிரல் ({version}) மிகவும் பழையது: SDM-க்கு {oldest} அல்லது புதியது தேவை
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9079,7 +9079,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp அதன் சொந்த உள்ளமைவுக் கோப்புகளையும் படிக்கிறது (Windows இல் %APPDATA%\\yt-dlp\\config.txt, Linux மற்றும் macOS இல் ~/.config/yt-dlp/config). MDM தேர்ந்தெடுக்கும் கோப்புறை, பெயர், தரம் போன்ற பெரும்பாலான அமைப்புகளே முன்னுரிமை பெறும்; ஆனால் வீடியோக்களைத் தவிர்க்கும் அல்லது வடிகட்டும் அங்குள்ள விருப்பங்களும் பொருந்தும்.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp அதன் சொந்த உள்ளமைவுக் கோப்புகளையும் படிக்கிறது (Windows இல் %APPDATA%\\yt-dlp\\config.txt, Linux மற்றும் macOS இல் ~/.config/yt-dlp/config). SDM தேர்ந்தெடுக்கும் கோப்புறை, பெயர், தரம் போன்ற பெரும்பாலான அமைப்புகளே முன்னுரிமை பெறும்; ஆனால் வீடியோக்களைத் தவிர்க்கும் அல்லது வடிகட்டும் அங்குள்ள விருப்பங்களும் பொருந்தும்.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9198,7 +9198,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} இணைக்கப்பட்டுள்ளது. இது இப்போது MDM ஐக் கட்டுப்படுத்த முடியும்.
+	{device} is paired. It can control MDM now.	{device} இணைக்கப்பட்டுள்ளது. இது இப்போது SDM ஐக் கட்டுப்படுத்த முடியும்.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9257,7 +9257,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} இந்த வரிசையிலிருந்து நீக்கப்பட்டது. இது பதிவிறக்கங்களில் இருக்கும், அங்கு நீங்கள் அதை நீங்களே தொடங்கலாம்.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} MDM-ல் இருந்து இழுத்து வேறு இடத்திற்கு நகர்த்தப்பட்டது, மேலும் MDM எங்கு என்று அறிய முடியவில்லை. நீங்கள் அதை எங்கு விட்டீர்கள் என்று தேடவும்.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} SDM-ல் இருந்து இழுத்து வேறு இடத்திற்கு நகர்த்தப்பட்டது, மேலும் SDM எங்கு என்று அறிய முடியவில்லை. நீங்கள் அதை எங்கு விட்டீர்கள் என்று தேடவும்.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9269,7 +9269,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: MDM இந்தக் கோப்புகளை உருவாக்காததால் அல்லது மற்றொரு பதிவிறக்கம் அவற்றைப் பயன்படுத்துவதால், இவை வட்டில் வைக்கப்பட்டன:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: SDM இந்தக் கோப்புகளை உருவாக்காததால் அல்லது மற்றொரு பதிவிறக்கம் அவற்றைப் பயன்படுத்துவதால், இவை வட்டில் வைக்கப்பட்டன:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9384,7 +9384,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} என்பது 7z அல்லது RAR காப்பகம். MDM அவற்றைப் பிரித்தெடுக்க 7-Zip-ஐப் பயன்படுத்துகிறது; 7-Zip நிறுவப்படவில்லை.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} என்பது 7z அல்லது RAR காப்பகம். SDM அவற்றைப் பிரித்தெடுக்க 7-Zip-ஐப் பயன்படுத்துகிறது; 7-Zip நிறுவப்படவில்லை.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9434,7 +9434,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} மிகவும் பழையது: MDM-க்கு {oldest} அல்லது புதியது தேவை
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} மிகவும் பழையது: SDM-க்கு {oldest} அல்லது புதியது தேவை
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9526,7 +9526,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, MDM இன் முந்தைய நகல்: அடுத்த புதுப்பிப்பில் Node.js அதன் இடத்தைப் பிடிக்கும்
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, SDM இன் முந்தைய நகல்: அடுத்த புதுப்பிப்பில் Node.js அதன் இடத்தைப் பிடிக்கும்
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9542,7 +9542,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} வேகத்தைக் குறைக்குமாறு கோருகிறது; MDM ஒரு நிமிடத்தில் மீண்டும் முயற்சிக்கும்
+	{service} asks to slow down; MDM will try again in a minute	{service} வேகத்தைக் குறைக்குமாறு கோருகிறது; SDM ஒரு நிமிடத்தில் மீண்டும் முயற்சிக்கும்
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9552,7 +9552,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} இந்த டொரண்டைப் பெற முடியாது: யாரும் இதைப் பகிரவில்லை, அல்லது அதன் இணைப்பைப் படிக்க முடியவில்லை
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} இப்போது இந்தக் கோப்பு ஹோஸ்டை அணுக முடியவில்லை; MDM பின்னர் மீண்டும் முயற்சிக்கும்
+	{service} can't reach this file host right now; MDM will try again later	{service} இப்போது இந்தக் கோப்பு ஹோஸ்டை அணுக முடியவில்லை; SDM பின்னர் மீண்டும் முயற்சிக்கும்
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9591,7 +9591,7 @@
 	{service}: this needs a premium account	{service}: இதற்கு ஒரு பிரீமியம் கணக்கு தேவை
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: உங்கள் கணக்கு மூலம் ஒரே நேரத்தில் பல பதிவிறக்கங்கள்; MDM மீண்டும் முயற்சிக்கும்
+	{service}: too many downloads at once through your account; MDM will try again	{service}: உங்கள் கணக்கு மூலம் ஒரே நேரத்தில் பல பதிவிறக்கங்கள்; SDM மீண்டும் முயற்சிக்கும்
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9773,7 +9773,7 @@ extension	Add it from the Chrome Web Store	Chrome Web Store இலிருந�
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	MDM இல் சேர்க்கப்பட்டது
+extension	Added to MDM	SDM இல் சேர்க்கப்பட்டது
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10020,7 +10020,7 @@ extension	Forget	மறந்துவிடு
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	MDM ஐப் பெறவும்
+extension	Get MDM	SDM ஐப் பெறவும்
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10144,7 +10144,7 @@ extension	Looking up took too long	தேட மிக அதிக நேரம
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM பதிலளிக்கவில்லை
+extension	MDM didn't answer	SDM பதிலளிக்கவில்லை
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10414,7 +10414,7 @@ extension	Send to Link grabber	இணைப்பு கிராப்பரு
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	MDM-க்கு அனுப்புகிறது...
+extension	Sending to MDM...	SDM-க்கு அனுப்புகிறது...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10495,7 +10495,7 @@ extension	Subtitles	வசனங்கள்
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	MDM-ஐ ஆதரிக்கவும்
+extension	Support MDM	SDM-ஐ ஆதரிக்கவும்
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -10989,7 +10989,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	அடுத்த முறை MDM தொடங்கும்போது பொருந்தும்.
+menu	Applies the next time MDM starts	அடுத்த முறை SDM தொடங்கும்போது பொருந்தும்.
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11285,7 +11285,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL இங்கு கி�
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	MDM-ஐ வரைவதற்கு இங்குள்ள OpenGL மிகவும் பழையது
+menu	OpenGL here is too old to draw MDM	SDM-ஐ வரைவதற்கு இங்குள்ள OpenGL மிகவும் பழையது
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11393,7 +11393,7 @@ menu	Software (llvmpipe) draws from the next start	மென்பொருள�
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	மென்பொருள் (llvmpipe): இங்குள்ள எந்த கிராபிக்ஸ் கார்டிலும் MDM க்கு இயக்கி இல்லை
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	மென்பொருள் (llvmpipe): இங்குள்ள எந்த கிராபிக்ஸ் கார்டிலும் SDM க்கு இயக்கி இல்லை
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11415,7 +11415,7 @@ menu	Stop Download	பதிவிறக்கத்தை நிறுத்த
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	MDM-ஐ ஆ&தரிக்கவும்
+menu	Support &MDM	SDM-ஐ ஆ&தரிக்கவும்
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation

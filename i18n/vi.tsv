@@ -297,7 +297,7 @@
 #. text in the Options window
 #. tooltip of "Don't show pop-ups while a full-screen app or presentation is running"
 #, machine
-	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Cửa sổ “Tải xuống hoàn tất” và các cửa sổ khác mà MDM tự động mở sẽ chờ cho đến khi trò chơi, ứng dụng hoặc video toàn màn hình, bản trình bày hay màn hình khóa không còn hoạt động, rồi hiển thị khi bạn quay lại. Các cửa sổ bạn tự mở và liên kết từ trình duyệt luôn hiển thị.
+	"Download complete" and the other windows MDM opens by itself wait while a full-screen game, app or video, a presentation or the locked screen is on, and show when you're back. The windows you open yourself, and links from your browser, always show	Cửa sổ “Tải xuống hoàn tất” và các cửa sổ khác mà SDM tự động mở sẽ chờ cho đến khi trò chơi, ứng dụng hoặc video toàn màn hình, bản trình bày hay màn hình khóa không còn hoạt động, rồi hiển thị khi bạn quay lại. Các cửa sổ bạn tự mở và liên kết từ trình duyệt luôn hiển thị.
 #. text in the settings
 #. Options → DNS: a server address typed isn't an IP address; {what} is what was typed
 #, machine
@@ -403,7 +403,7 @@
 #. text in the Options window
 #. Options → Accounts: what these accounts are, and the services' rule against sharing
 #, machine
-	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Dịch vụ debrid tải xuống liên kết từ dịch vụ lưu trữ tệp bằng tài khoản trả phí của bạn rồi cung cấp cho MDM một liên kết trực tiếp. Chỉ sử dụng tài khoản của riêng bạn: chia sẻ tài khoản hoặc các liên kết của tài khoản sẽ vi phạm điều khoản dịch vụ và có thể khiến tài khoản bị đình chỉ. Các lượt tải xuống mà trình duyệt đã bắt đầu vẫn giữ nguyên.
+	A debrid service downloads a file host's link with your own paid account and gives MDM a direct link. Use only your own account: sharing an account or its links breaks the services' terms and can get it suspended. Downloads the browser already started stay as they are.	Dịch vụ debrid tải xuống liên kết từ dịch vụ lưu trữ tệp bằng tài khoản trả phí của bạn rồi cung cấp cho SDM một liên kết trực tiếp. Chỉ sử dụng tài khoản của riêng bạn: chia sẻ tài khoản hoặc các liên kết của tài khoản sẽ vi phạm điều khoản dịch vụ và có thể khiến tài khoản bị đình chỉ. Các lượt tải xuống mà trình duyệt đã bắt đầu vẫn giữ nguyên.
 #. message or event log entry in the main window
 #. the phone's empty Failed filter: under its title
 #, machine
@@ -437,7 +437,7 @@
 #. message or event log entry in the main window
 #. event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
 #, machine
-	A move was cut short when MDM closed: the download is in {folder}	MDM đóng giữa chừng khi đang di chuyển: bản tải xuống nằm trong {folder}
+	A move was cut short when MDM closed: the download is in {folder}	SDM đóng giữa chừng khi đang di chuyển: bản tải xuống nằm trong {folder}
 #. text in the settings
 #. Options → DNS: the NextDNS configuration ID typed isn't one
 #, machine
@@ -720,7 +720,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser's menu: hand the page's address to MDM's Add link
 #, machine
-	Add to MDM	Thêm vào MDM
+	Add to MDM	Thêm vào SDM
 #. message or event log entry in the main window; text in a dialog box; text in the Link grabber window; text in grabberphone.rs
 #. the phone's Download later sheet: add the downloads to the queue chosen
 #. Link grabber button: add the ticked links to the download queue without starting them (IDM's OK)
@@ -770,7 +770,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): a magnet link or .torrent file was added; MDM reads the torrent's files first
 #, machine
-	Added. MDM is reading the torrent: it joins the list in a moment.	Đã thêm. MDM đang đọc torrent: nó sẽ tham gia danh sách trong giây lát.
+	Added. MDM is reading the torrent: it joins the list in a moment.	Đã thêm. SDM đang đọc torrent: nó sẽ tham gia danh sách trong giây lát.
 #. text in preview.rs
 #. label in the preview pane: when the download was added to the list
 #, machine
@@ -869,7 +869,7 @@
 	All the uploader's	Tất cả phụ đề của người tải lên
 #. text in helpers.rs
 #, machine
-	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Cả ba đều là mã nguồn mở. MDM tải chúng từ các bản phát hành chính thức của chúng bằng trình tải xuống riêng và kiểm tra chữ ký của từng tệp trước khi chạy. Khoảng 140 MB, một lần.
+	All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.	Cả ba đều là mã nguồn mở. SDM tải chúng từ các bản phát hành chính thức của chúng bằng trình tải xuống riêng và kiểm tra chữ ký của từng tệp trước khi chạy. Khoảng 140 MB, một lần.
 #. text in cnl.rs; text in phonesystem.rs
 #. button in the Click'n'Load window: let this site send links (remembered)
 #. the phone's notice's button: turn MDM's notifications on in Android's settings
@@ -1260,7 +1260,7 @@
 	Bosnia and Herzegovina	Bosnia và Herzegovina
 #. text in helpers.rs
 #, machine
-	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Cả hai đều là mã nguồn mở. MDM lấy chúng từ các bản phát hành chính thức của chúng bằng trình tải xuống riêng và kiểm tra chữ ký của từng tệp trước khi chạy. Khoảng 100 MB, một lần.
+	Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.	Cả hai đều là mã nguồn mở. SDM lấy chúng từ các bản phát hành chính thức của chúng bằng trình tải xuống riêng và kiểm tra chữ ký của từng tệp trước khi chạy. Khoảng 100 MB, một lần.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1482,15 +1482,15 @@
 #. text in the Options window
 #. tooltip of "Show downloads when the notification area icon is clicked": what the click on MDM's tray icon does when it is ticked and when not
 #, machine
-	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Khi chọn, nhấp vào biểu tượng của MDM sẽ hiển thị các mục đang tải xuống, với Tạm dừng và Hủy, và nhấp đúp sẽ mở cửa sổ; khi bỏ chọn, nhấp vào sẽ hiển thị hoặc ẩn cửa sổ
+	Checked, a click on MDM's icon shows what is downloading, with Pause and Cancel, and a double click opens the window; unchecked, a click shows or hides the window	Khi chọn, nhấp vào biểu tượng của SDM sẽ hiển thị các mục đang tải xuống, với Tạm dừng và Hủy, và nhấp đúp sẽ mở cửa sổ; khi bỏ chọn, nhấp vào sẽ hiển thị hoặc ẩn cửa sổ
 #. text in the Options window
 #. tooltip of the close-setting: checked keeps MDM running when the window closes, in the notification area when available or else the taskbar; downloads continue; unchecked closing quits
 #, machine
-	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Khi chọn tùy chọn này, đóng cửa sổ sẽ giữ MDM chạy: chương trình sẽ ẩn vào vùng thông báo nếu có, hoặc thu nhỏ xuống thanh tác vụ nếu không, và các lượt tải xuống sẽ tiếp tục; nếu không chọn, đóng cửa sổ sẽ thoát MDM.
+	Checked, closing the window keeps MDM running: it hides in the notification area when available, or minimizes to the taskbar otherwise, and downloads continue; unchecked, closing quits MDM	Khi chọn tùy chọn này, đóng cửa sổ sẽ giữ SDM chạy: chương trình sẽ ẩn vào vùng thông báo nếu có, hoặc thu nhỏ xuống thanh tác vụ nếu không, và các lượt tải xuống sẽ tiếp tục; nếu không chọn, đóng cửa sổ sẽ thoát SDM.
 #. text in the Options window
 #. tooltip of "Keep private-window downloads in the list": checked, downloads from a browser's private (incognito) window are saved in the list and survive MDM closing or restarting; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved.
 #, machine
-	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Khi được chọn, các tải xuống từ cửa sổ riêng tư của trình duyệt sẽ được lưu trong danh sách và vẫn còn đó khi MDM khởi động lại; khi không được chọn, chúng chỉ được giữ trong bộ nhớ và sẽ biến mất khi MDM đóng. Cookie của chúng không bao giờ được lưu.
+	Checked, downloads from a browser's private window are saved in the list and are still there when MDM restarts; unchecked, they are kept in memory only and are gone when MDM closes. Their cookies are never saved	Khi được chọn, các tải xuống từ cửa sổ riêng tư của trình duyệt sẽ được lưu trong danh sách và vẫn còn đó khi SDM khởi động lại; khi không được chọn, chúng chỉ được giữ trong bộ nhớ và sẽ biến mất khi SDM đóng. Cookie của chúng không bao giờ được lưu.
 #. message or event log entry in the main window
 #. event log entry after Recheck: {have} and {total} are sizes ("1.2 GB of 4 GB there")
 #, machine
@@ -1881,7 +1881,7 @@
 #. text in helpers.rs
 #. Helpers: the last update check failed (no network...); MDM checks again later by itself
 #, machine
-	Couldn't check for updates: MDM tries again later	Không thể kiểm tra bản cập nhật: MDM sẽ thử lại sau
+	Couldn't check for updates: MDM tries again later	Không thể kiểm tra bản cập nhật: SDM sẽ thử lại sau
 #. text in extracting archives (a download's log, the Archive password window)
 #. in a download's log: {name} is the archive's file name, {why} the reason
 #. {name} = a file name (keep the braces as they are)
@@ -1928,13 +1928,13 @@
 	Customize "Download progress" dialog	Tùy chỉnh hộp thoại "Tiến độ tải xuống"
 #. text in the Options window
 #, machine
-	Customize keys to prevent or force downloading with MDM	Tùy chỉnh các phím để ngăn hoặc buộc tải xuống bằng MDM
+	Customize keys to prevent or force downloading with MDM	Tùy chỉnh các phím để ngăn hoặc buộc tải xuống bằng SDM
 #. text in the Options window
 #, machine
-	Customize MDM Download panels in browsers	Tùy chỉnh bảng điều khiển tải xuống MDM trong trình duyệt
+	Customize MDM Download panels in browsers	Tùy chỉnh bảng điều khiển tải xuống SDM trong trình duyệt
 #. text in the Options window
 #, machine
-	Customize MDM menu items in context menu of browsers	Tùy chỉnh các mục menu MDM trong menu ngữ cảnh của trình duyệt
+	Customize MDM menu items in context menu of browsers	Tùy chỉnh các mục menu SDM trong menu ngữ cảnh của trình duyệt
 #. text in videophone.rs
 #. the phone's Download video page, Only a part: how the part is cut (quick or exact)
 #, machine
@@ -2079,7 +2079,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: label above the list of devices this MDM sends to
 #, machine
-	Devices this MDM sends to:	Các thiết bị MDM này gửi đến:
+	Devices this MDM sends to:	Các thiết bị SDM này gửi đến:
 #. text in the Add torrent window
 #. the DHT (finding peers without trackers) is turned off in Torrent settings
 #, machine
@@ -2208,7 +2208,7 @@
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": snoozed with "Until MDM restarts"
 #, machine
-	Download complete is snoozed until MDM restarts	Hộp thoại Tải xuống hoàn tất bị tạm dừng cho đến khi MDM khởi động lại
+	Download complete is snoozed until MDM restarts	Hộp thoại Tải xuống hoàn tất bị tạm dừng cho đến khi SDM khởi động lại
 #. text in the Options window
 #. Options, Downloads, under "Show download complete dialog": {time} when the snooze ends, like "14:30"
 #. {time} = a time of day (keep the braces as they are)
@@ -2372,11 +2372,11 @@
 #. Video helpers: MDM's own yt-dlp is being downloaded
 #. the trailing ... means it is still going on: keep it
 #, machine
-	Downloading MDM's own copy...	Đang tải xuống bản sao của MDM...
+	Downloading MDM's own copy...	Đang tải xuống bản sao của SDM...
 #. text in helpers.rs
 #. Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
 #, machine
-	Downloading MDM's own copy... {percent}%	Đang tải xuống bản sao của MDM... {percent}%
+	Downloading MDM's own copy... {percent}%	Đang tải xuống bản sao của SDM... {percent}%
 #. text in softgl.rs
 #. the software renderer's window, while it downloads; {done} and {size} = sizes (12.0 MB of 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
@@ -2428,7 +2428,7 @@
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
 #, machine
-	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Các bản tải xuống từ cửa sổ riêng tư của trình duyệt vẫn nằm trong danh sách của MDM như bất kỳ bản nào khác, ngay cả sau khi MDM khởi động lại; cookie của chúng không bao giờ được lưu. Để chỉ giữ chúng trong bộ nhớ, bỏ chọn {options} → {general} → {checkbox}.
+	Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.	Các bản tải xuống từ cửa sổ riêng tư của trình duyệt vẫn nằm trong danh sách của SDM như bất kỳ bản nào khác, ngay cả sau khi SDM khởi động lại; cookie của chúng không bao giờ được lưu. Để chỉ giữ chúng trong bộ nhớ, bỏ chọn {options} → {general} → {checkbox}.
 #. text in the Options window
 #. Site rules window: how the rules apply; *.example.com stays as it is
 #, machine
@@ -2463,14 +2463,14 @@
 	Drag the file into a folder or an app	Kéo tệp vào thư mục hoặc ứng dụng
 #. message or event log entry in the main window
 #, machine
-	Dragged out of Download complete and moved to a place MDM couldn't learn	Đã kéo khỏi mục Tải xuống hoàn tất và chuyển đến một vị trí mà MDM không xác định được
+	Dragged out of Download complete and moved to a place MDM couldn't learn	Đã kéo khỏi mục Tải xuống hoàn tất và chuyển đến một vị trí mà SDM không xác định được
 #. message or event log entry in the main window
 #, machine
 	Dragged out of Download complete and moved to {folder}	Đã kéo ra khỏi mục Tải xuống hoàn tất và di chuyển đến {folder}
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
 #, machine
-	Dragged out of the list and moved to a place MDM couldn't learn	Đã kéo ra khỏi danh sách và di chuyển đến một nơi MDM không thể tìm hiểu
+	Dragged out of the list and moved to a place MDM couldn't learn	Đã kéo ra khỏi danh sách và di chuyển đến một nơi SDM không thể tìm hiểu
 #. message or event log entry in the main window
 #. a download's note: its file was dragged out of the download list and moved to that folder
 #, machine
@@ -2553,7 +2553,7 @@
 #. text in crashui.rs
 #. crash report window button: end the frozen MDM and start it again
 #, machine
-	End and restart MDM	Kết thúc và khởi động lại MDM
+	End and restart MDM	Kết thúc và khởi động lại SDM
 #. text in the Add torrent window
 #, machine
 	Enter a magnet link or choose a .torrent file	Nhập liên kết magnet hoặc chọn tệp .torrent
@@ -3054,7 +3054,7 @@
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and it is in memory only, gone from the list when MDM closes
 #, machine
-	From a private window: in memory only, gone from the list when MDM closes	Từ cửa sổ riêng tư: chỉ trong bộ nhớ, sẽ biến mất khỏi danh sách khi MDM đóng
+	From a private window: in memory only, gone from the list when MDM closes	Từ cửa sổ riêng tư: chỉ trong bộ nhớ, sẽ biến mất khỏi danh sách khi SDM đóng
 #. text in the download list (sizes, speeds, status)
 #. tooltip of the mark (a mask) before a download's status in the list: it came from a browser's private (incognito) window, and MDM's list keeps it after a restart (Options → General → Keep private-window downloads in the list)
 #, machine
@@ -3113,7 +3113,7 @@
 #. text in galleryphone.rs
 #. the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
 #, machine
-	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Thư viện cần gallery-dl, mà MDM chưa thể cài đặt trên điện thoại. Thay vào đó, hãy thêm ảnh dưới dạng tệp (Thêm liên kết).
+	Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).	Thư viện cần gallery-dl, mà SDM chưa thể cài đặt trên điện thoại. Thay vào đó, hãy thêm ảnh dưới dạng tệp (Thêm liên kết).
 #. text in gallerydlg.rs; text in galleryphone.rs
 #. in Download a gallery, before gallery-dl is installed
 #, machine
@@ -3488,7 +3488,7 @@
 #. text in the Download video window
 #. the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
 #, machine
-	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram không cung cấp video này: có thể bạn cần đăng nhập hoặc họ đang giới hạn yêu cầu trong một thời gian. Hãy đăng nhập bằng trình duyệt của MDM hoặc thử lại sau.
+	Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later.	Instagram không cung cấp video này: có thể bạn cần đăng nhập hoặc họ đang giới hạn yêu cầu trong một thời gian. Hãy đăng nhập bằng trình duyệt của SDM hoặc thử lại sau.
 #. text in extracting archives (a download's log, the Archive password window)
 #. in the "7-Zip needed" window, under why
 #, machine
@@ -3584,7 +3584,7 @@
 	It could not start: {error}	Không thể khởi động: {error}
 #. message or event log entry in the main window
 #, machine
-	it does not answer. Check that MDM runs there, on the same network.	Không phản hồi. Kiểm tra xem MDM có đang chạy trên thiết bị đó, cùng mạng hay không.
+	it does not answer. Check that MDM runs there, on the same network.	Không phản hồi. Kiểm tra xem SDM có đang chạy trên thiết bị đó, cùng mạng hay không.
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
@@ -3600,7 +3600,7 @@
 #. text in extracting archives (a download's log, the Archive password window)
 #. why an archive wasn't extracted (after "Couldn't extract {name}: ")
 #, machine
-	it is not an archive MDM extracts	nó không phải là tệp lưu trữ mà MDM giải nén
+	it is not an archive MDM extracts	nó không phải là tệp lưu trữ mà SDM giải nén
 #. message or event log entry in the main window
 #. Send to device: why it was not sent: the address isn't on the local network
 #, machine
@@ -3640,7 +3640,7 @@
 #. text in the Batch download window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Có thể thêm một nhóm tên tệp tuần tự như img001.jpg, img002.jpg, v.v.,\nimg100.jpg vào hàng đợi tải xuống của MDM. Sử dụng ký tự đại diện dấu hoa thị cho mẫu tên tệp.
+	It's possible to add a group of sequential file names like img001.jpg, img002.jpg, etc.,\nimg100.jpg to MDM download queue. Use the asterisk wildcard for the file name pattern.	Có thể thêm một nhóm tên tệp tuần tự như img001.jpg, img002.jpg, v.v.,\nimg100.jpg vào hàng đợi tải xuống của SDM. Sử dụng ký tự đại diện dấu hoa thị cho mẫu tên tệp.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3744,7 +3744,7 @@
 #. text in helpers.rs
 #. Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
 #, machine
-	Keep MDM's helpers up to date automatically	Tự động cập nhật các trình hỗ trợ của MDM
+	Keep MDM's helpers up to date automatically	Tự động cập nhật các trình hỗ trợ của SDM
 #. message or event log entry in the main window; text in the Options window
 #. checkbox: downloads started from a browser's private (incognito) window are saved in MDM's download list like any other, so they are still there after MDM restarts
 #, machine
@@ -3752,7 +3752,7 @@
 #. text in the Options window
 #. checkbox: closing keeps MDM running, in the notification area when available or else the taskbar, instead of quitting
 #, machine
-	Keep running when closing the window	Giữ MDM chạy khi đóng cửa sổ
+	Keep running when closing the window	Giữ SDM chạy khi đóng cửa sổ
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #, machine
 	Keep sharing torrents after they finish	Tiếp tục chia sẻ torrent sau khi hoàn tất
@@ -3849,7 +3849,7 @@
 #. checkbox in the Options window
 #. Options → Remote check box (off by default)
 #, machine
-	Let phones and computers on the local network control MDM	Cho phép điện thoại và máy tính trên mạng cục bộ điều khiển MDM
+	Let phones and computers on the local network control MDM	Cho phép điện thoại và máy tính trên mạng cục bộ điều khiển SDM
 #. checkbox in the Options window
 #. Options → Remote → aria2 RPC check box: web pages of other sites may call it (AriaNg opened in a browser tab); they still need the secret
 #, machine
@@ -4114,7 +4114,7 @@
 #. text in the Add torrent window
 #. Torrent settings: the hover text of "Connect over uTP too (UDP)"
 #, machine
-	Many peers take only uTP. Without it, MDM can't reach them.	Nhiều máy ngang hàng chỉ dùng uTP. Nếu không bật tính năng này, MDM không thể kết nối với họ.
+	Many peers take only uTP. Without it, MDM can't reach them.	Nhiều máy ngang hàng chỉ dùng uTP. Nếu không bật tính năng này, SDM không thể kết nối với họ.
 #. text in phonesettings.rs; checkbox in the Add torrent window
 #. Torrent settings: ask the router (UPnP) to forward the port
 #, machine
@@ -4176,102 +4176,102 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: the remote control isn't listening (no network, port taken): the Remote page says why
 #, machine
-	MDM can't be reached on the network now: Options → Remote says why.	Không thể truy cập MDM trên mạng ngay bây giờ: Tùy chọn → Điều khiển từ xa cho biết lý do.
+	MDM can't be reached on the network now: Options → Remote says why.	Không thể truy cập SDM trên mạng ngay bây giờ: Tùy chọn → Điều khiển từ xa cho biết lý do.
 #. text in remote.rs
 #. remote control page (on a phone): the address typed isn't one MDM downloads (not http, https, ftp or magnet)
 #, machine
-	MDM cannot download this address.	MDM không thể tải xuống địa chỉ này.
+	MDM cannot download this address.	SDM không thể tải xuống địa chỉ này.
 #. text in remote.rs
 #. remote control page (on a phone): adding a download failed
 #, machine
-	MDM could not add it.	MDM không thể thêm nó.
+	MDM could not add it.	SDM không thể thêm nó.
 #. text in remote.rs
 #. remote control page (on a phone): an action failed
 #, machine
-	MDM could not do it.	MDM không thể thực hiện nó.
+	MDM could not do it.	SDM không thể thực hiện nó.
 #. text in torrent downloads
 #. question before starting/resuming a torrent that would modify files MDM did not create; Yes authorizes writes, No leaves files unchanged
 #, machine
-	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	MDM không tạo các tệp này. Khi bắt đầu torrent, các tệp có thể bị đổi kích thước và nội dung có thể bị thay thế, kể cả những tệp không được chọn nhưng có các phần dữ liệu dùng chung. Bạn có muốn dùng các tệp này cho torrent không?
+	MDM didn't create these files. Starting the torrent can resize them and replace their contents, including unticked files that share pieces. Use them for this torrent?	SDM không tạo các tệp này. Khi bắt đầu torrent, các tệp có thể bị đổi kích thước và nội dung có thể bị thay thế, kể cả những tệp không được chọn nhưng có các phần dữ liệu dùng chung. Bạn có muốn dùng các tệp này cho torrent không?
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached while pairing
 #, machine
-	MDM does not answer. Check that it is running and on the same network.	MDM không trả lời. Kiểm tra xem nó có đang chạy và trên cùng một mạng không.
+	MDM does not answer. Check that it is running and on the same network.	SDM không trả lời. Kiểm tra xem nó có đang chạy và trên cùng một mạng không.
 #. text in remote.rs
 #. remote control page (on a phone): MDM can't be reached now; the page keeps trying by itself
 #. the trailing ... means it is still going on: keep it
 #, machine
-	MDM does not answer. Trying again...	MDM không trả lời. Đang thử lại...
+	MDM does not answer. Trying again...	SDM không trả lời. Đang thử lại...
 #. text in helpersphone.rs
 #. the phone's Helpers: what the page is about
 #, machine
-	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	MDM tự tải xuống các bản sao của những chương trình này, xác minh chúng bằng chữ ký của nhà phát hành và luôn cập nhật chúng.
+	MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.	SDM tự tải xuống các bản sao của những chương trình này, xác minh chúng bằng chữ ký của nhà phát hành và luôn cập nhật chúng.
 #. text in helpers.rs
 #. Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install it, or use another program	MDM không có bản dành cho hệ thống này: cài đặt hoặc dùng chương trình khác
+	MDM has no copy for this system: install it, or use another program	SDM không có bản dành cho hệ thống này: cài đặt hoặc dùng chương trình khác
 #. text in helpers.rs
 #. Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
 #, machine
-	MDM has no copy for this system: install Node.js or Deno, or use another program	MDM không có bản sao cho hệ thống này: hãy cài đặt Node.js hoặc Deno, hoặc sử dụng chương trình khác
+	MDM has no copy for this system: install Node.js or Deno, or use another program	SDM không có bản sao cho hệ thống này: hãy cài đặt Node.js hoặc Deno, hoặc sử dụng chương trình khác
 #. text in softgl.rs
 #, machine
-	MDM has no data folder	MDM không có thư mục dữ liệu
+	MDM has no data folder	SDM không có thư mục dữ liệu
 #. text in remote.rs
 #. remote control page (on a phone): no pairing code is shown in MDM; "Pair a device" is MDM's button
 #, machine
-	MDM shows no code now. Click Pair a device there first.	MDM không hiển thị mã nào bây giờ. Nhấp vào Ghép nối thiết bị ở đó trước.
+	MDM shows no code now. Click Pair a device there first.	SDM không hiển thị mã nào bây giờ. Nhấp vào Ghép nối thiết bị ở đó trước.
 #. text in videophone.rs
 #. the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	Trình duyệt của MDM chưa đăng nhập vào {site}. Hãy đăng nhập vào đó, sau đó chạm vào Đã đăng nhập, thử lại.
+	MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.	Trình duyệt của SDM chưa đăng nhập vào {site}. Hãy đăng nhập vào đó, sau đó chạm vào Đã đăng nhập, thử lại.
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked ffmpeg builds can't be read ({detail})	Không thể đọc danh sách bản dựng ffmpeg đã kiểm tra của MDM ({detail})
+	MDM's list of checked ffmpeg builds can't be read ({detail})	Không thể đọc danh sách bản dựng ffmpeg đã kiểm tra của SDM ({detail})
 #. text in errors.rs
 #. error installing ffmpeg: MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Không thể tải xuống danh sách bản dựng ffmpeg đã kiểm tra của MDM: {error}
+	MDM's list of checked ffmpeg builds could not be downloaded: {error}	Không thể tải xuống danh sách bản dựng ffmpeg đã kiểm tra của SDM: {error}
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked ffmpeg builds has none for this computer	Danh sách bản dựng ffmpeg được MDM kiểm tra không có bản dựng nào dành cho hệ điều hành và bộ xử lý của máy tính này
+	MDM's list of checked ffmpeg builds has none for this computer	Danh sách bản dựng ffmpeg được SDM kiểm tra không có bản dựng nào dành cho hệ điều hành và bộ xử lý của máy tính này
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Danh sách bản dựng ffmpeg đã kiểm tra của MDM cũ hơn danh sách đã dùng, nên ffmpeg không được cài đặt
+	MDM's list of checked ffmpeg builds is older than one already used, so ffmpeg wasn't installed	Danh sách bản dựng ffmpeg đã kiểm tra của SDM cũ hơn danh sách đã dùng, nên ffmpeg không được cài đặt
 #. text in errors.rs
 #. error installing ffmpeg: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Danh sách bản dựng ffmpeg đã kiểm tra của MDM không được ký bằng khóa của MDM, nên ffmpeg không được cài đặt
+	MDM's list of checked ffmpeg builds isn't signed by MDM's key, so ffmpeg wasn't installed	Danh sách bản dựng ffmpeg đã kiểm tra của SDM không được ký bằng khóa của SDM, nên ffmpeg không được cài đặt
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts couldn't be read; {detail} = the technical detail, in English
 #, machine
-	MDM's list of checked software renderers can't be read ({detail})	Không thể đọc danh sách trình kết xuất phần mềm đã kiểm tra của MDM ({detail})
+	MDM's list of checked software renderers can't be read ({detail})	Không thể đọc danh sách trình kết xuất phần mềm đã kiểm tra của SDM ({detail})
 #. text in errors.rs
 #. error installing Mesa's software renderer (it draws MDM's windows where there is no graphics card): MDM installs only builds named in a list it publishes, signed with its key, and that list couldn't be downloaded; {error} = why
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	MDM's list of checked software renderers could not be downloaded: {error}	Không thể tải xuống danh sách trình kết xuất phần mềm đã kiểm tra của MDM: {error}
+	MDM's list of checked software renderers could not be downloaded: {error}	Không thể tải xuống danh sách trình kết xuất phần mềm đã kiểm tra của SDM: {error}
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts has none for this computer's system and processor
 #, machine
-	MDM's list of checked software renderers has none for this computer	Danh sách trình kết xuất phần mềm đã kiểm tra của MDM không có bản nào cho máy tính này
+	MDM's list of checked software renderers has none for this computer	Danh sách trình kết xuất phần mềm đã kiểm tra của SDM không có bản nào cho máy tính này
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts is older than one this copy of MDM already used (it never goes back to an older list)
 #, machine
-	MDM's list of checked software renderers is older than one already used, so nothing was installed	Danh sách trình kết xuất phần mềm đã kiểm tra của MDM cũ hơn bản đã dùng, nên không có gì được cài đặt
+	MDM's list of checked software renderers is older than one already used, so nothing was installed	Danh sách trình kết xuất phần mềm đã kiểm tra của SDM cũ hơn bản đã dùng, nên không có gì được cài đặt
 #. text in errors.rs
 #. error installing Mesa's software renderer: the list of builds MDM accepts doesn't carry MDM's own signature
 #, machine
-	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Danh sách trình kết xuất phần mềm đã kiểm tra của MDM không được ký bằng khóa của MDM, nên không có gì được cài đặt
+	MDM's list of checked software renderers isn't signed by MDM's key, so nothing was installed	Danh sách trình kết xuất phần mềm đã kiểm tra của SDM không được ký bằng khóa của SDM, nên không có gì được cài đặt
 #. text in phoneoptions.rs
 #. the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
 #, machine
-	MDM's own	Của riêng MDM
+	MDM's own	Của riêng SDM
 #. text in whereis.rs
 #. how far a download's server is, by its round trip (60 to 150 ms)
 #, machine
@@ -4305,7 +4305,7 @@
 #. text in softgl.rs
 #. the software renderer's window, once Mesa's llvmpipe is downloaded and checked
 #, machine
-	Mesa's software renderer is installed. MDM draws with it from its next start.	Trình kết xuất phần mềm của Mesa đã được cài đặt. MDM sẽ dùng nó từ lần khởi động tiếp theo.
+	Mesa's software renderer is installed. MDM draws with it from its next start.	Trình kết xuất phần mềm của Mesa đã được cài đặt. SDM sẽ dùng nó từ lần khởi động tiếp theo.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4732,7 +4732,7 @@
 #. text in extension.rs
 #. a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
 #, machine
-	No browser MDM can connect to was found	Không tìm thấy trình duyệt nào mà MDM có thể kết nối
+	No browser MDM can connect to was found	Không tìm thấy trình duyệt nào mà SDM có thể kết nối
 #. text in extension.rs
 #. a check of Test browser integration: no browser's extension has reached MDM
 #, machine
@@ -4818,7 +4818,7 @@
 #. the software renderer's window, offered once at a start where Windows' own software renderer (WARP, keep the name) draws MDM because no graphics card has a driver for it; llvmpipe (keep the name) is Mesa's software renderer; {size} = its download's size (e.g. 66.3 MB)
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
-	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Không có cạc đồ họa nào ở đây có trình điều khiển mà MDM có thể dùng để vẽ, nên trình kết xuất phần mềm của Windows (WARP) vẽ các cửa sổ của nó và làm bộ xử lý bận rộn. Trình kết xuất phần mềm của Mesa (llvmpipe) vẽ chúng với ít tài nguyên hơn nhiều. Tải xuống một lần ({size}, từ các bản dựng của Mesa trên GitHub)? MDM sẽ dùng nó từ lần khởi động tiếp theo.
+	No graphics card here has a driver MDM can draw with, so Windows' software renderer (WARP) draws its windows and keeps the processor busy. Mesa's software renderer (llvmpipe) draws them with far less. Download it once ({size}, from Mesa's builds on GitHub)? MDM draws with it from its next start.	Không có cạc đồ họa nào ở đây có trình điều khiển mà SDM có thể dùng để vẽ, nên trình kết xuất phần mềm của Windows (WARP) vẽ các cửa sổ của nó và làm bộ xử lý bận rộn. Trình kết xuất phần mềm của Mesa (llvmpipe) vẽ chúng với ít tài nguyên hơn nhiều. Tải xuống một lần ({size}, từ các bản dựng của Mesa trên GitHub)? SDM sẽ dùng nó từ lần khởi động tiếp theo.
 #. text in phonesystem.rs
 #. why a download failed (phone): no network at all
 #, machine
@@ -4885,7 +4885,7 @@
 #. text in the Options window
 #. Options → Accounts: no system keyring/keychain answered (none runs, e.g. a desktop without one), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Không có chuỗi khóa hệ thống nào phản hồi, vì vậy thông tin đăng nhập và mật khẩu được giữ trong cài đặt của MDM, chỉ bạn mới có thể đọc.
+	No system keyring answered, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Không có chuỗi khóa hệ thống nào phản hồi, vì vậy thông tin đăng nhập và mật khẩu được giữ trong cài đặt của SDM, chỉ bạn mới có thể đọc.
 #. text in phonebrowser.rs
 #. the phone's browser: the tab switcher when there are no tabs
 #, machine
@@ -5129,7 +5129,7 @@
 #. text in the Options window
 #. Options → Remote → Status: the remote control is off
 #, machine
-	Off: nothing on the network can reach MDM.	Tắt: không có gì trên mạng có thể truy cập MDM.
+	Off: nothing on the network can reach MDM.	Tắt: không có gì trên mạng có thể truy cập SDM.
 #. text in rssdlg.rs
 #. RSS feeds window, Download rules: under the rule's feeds; the rule was turned off because every feed it watched was removed
 #, machine
@@ -5210,7 +5210,7 @@
 #. text in the Options window
 #. Archive passwords window: how the list is used
 #, machine
-	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Mỗi dòng một mật khẩu; MDM sẽ thử lần lượt các mật khẩu này trên kho lưu trữ được mã hóa trước khi hỏi. Mật khẩu phù hợp sẽ chuyển lên đầu.
+	One password per line, tried in this order on an encrypted archive before MDM asks. The one that fits moves to the top.	Mỗi dòng một mật khẩu; SDM sẽ thử lần lượt các mật khẩu này trên kho lưu trữ được mã hóa trước khi hỏi. Mật khẩu phù hợp sẽ chuyển lên đầu.
 #. option (radio button) in the Scheduler window
 #, machine
 	One-time downloading	Tải xuống một lần
@@ -5241,7 +5241,7 @@
 #. text in the Options window
 #. Options → Remote, at the bottom of the page
 #, machine
-	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Chỉ các thiết bị đã ghép nối mới có thể xem hoặc thay đổi bất cứ điều gì. Lần đầu tiên, trình duyệt của điện thoại cảnh báo về chứng chỉ của MDM: dấu vân tay của nó là dấu vân tay ở trên.
+	Only paired devices see or change anything. The first time, the phone's browser warns about MDM's own certificate: its fingerprint is the one above.	Chỉ các thiết bị đã ghép nối mới có thể xem hoặc thay đổi bất cứ điều gì. Lần đầu tiên, trình duyệt của điện thoại cảnh báo về chứng chỉ của SDM: dấu vân tay của nó là dấu vân tay ở trên.
 #. text in playlistdlg.rs; text in playlistphone.rs
 #. in Download video, a list longer than MDM lists: only its first {n} videos are shown
 #. {n} = a number (keep the braces as they are)
@@ -5678,7 +5678,7 @@
 #. text in the Options window
 #. Options → Remote → aria2 RPC: what it does; AriaNg and aria2 are programs' names
 #, machine
-	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Các chương trình được tạo cho aria2 (AriaNg, tiện ích mở rộng trình duyệt gửi tải xuống đến aria2, tập lệnh) có thể gửi tải xuống của chúng đến MDM. Cung cấp cho chúng địa chỉ và mật khẩu bên dưới.
+	Programs made for aria2 (AriaNg, browser add-ons that send downloads to aria2, scripts) can send their downloads to MDM. Give them the address and the secret below.	Các chương trình được tạo cho aria2 (AriaNg, tiện ích mở rộng trình duyệt gửi tải xuống đến aria2, tập lệnh) có thể gửi tải xuống của chúng đến SDM. Cung cấp cho chúng địa chỉ và mật khẩu bên dưới.
 #. text in phoneoptions.rs; text in a download's Properties window
 #. the phone's download Properties page's title
 #, machine
@@ -5971,7 +5971,7 @@
 #. text in crashui.rs
 #. crash report window button: start MDM again
 #, machine
-	Restart MDM	Khởi động lại MDM
+	Restart MDM	Khởi động lại SDM
 #. button in the Options window; text in the Options window
 #, machine
 	Restore the built-in categories	Khôi phục các danh mục tích hợp
@@ -6251,7 +6251,7 @@
 #. text in the Options window
 #. Options → Remote → Send to devices: what the window does; "Remote" and "Pair a device" are MDM's page and button on the other device
 #, machine
-	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Gửi các bản tải xuống đến điện thoại hoặc máy tính khác có MDM trên mạng này. Trên đó, hãy bật Điều khiển từ xa và nhấp vào Ghép nối thiết bị, sau đó nhập mã của nó vào đây.
+	Send downloads to a phone or another computer with MDM on this network. On it, turn on Remote and click Pair a device, then type its code here.	Gửi các bản tải xuống đến điện thoại hoặc máy tính khác có SDM trên mạng này. Trên đó, hãy bật Điều khiển từ xa và nhấp vào Ghép nối thiết bị, sau đó nhập mã của nó vào đây.
 #. text in crashui.rs; text in phonesystem.rs
 #. crash report window button: open GitHub's crash report form filled in
 #, machine
@@ -6533,11 +6533,11 @@
 #. the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Đăng nhập vào {site} trong trình duyệt của MDM, sau đó quay lại và nhấn Đã đăng nhập, thử lại. MDM chỉ lấy cookie của trang đó, không bao giờ lấy mật khẩu của bạn.
+	Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.	Đăng nhập vào {site} trong trình duyệt của SDM, sau đó quay lại và nhấn Đã đăng nhập, thử lại. SDM chỉ lấy cookie của trang đó, không bao giờ lấy mật khẩu của bạn.
 #. text in videophone.rs
 #. the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
 #, machine
-	Sign in with MDM's browser	Đăng nhập bằng trình duyệt của MDM
+	Sign in with MDM's browser	Đăng nhập bằng trình duyệt của SDM
 #. text in the Options window
 #. Options → Accounts (Android): where the debrid accounts' sign-ins and the other passwords are kept (encrypted with a key held by Android's keystore)
 #, machine
@@ -6581,19 +6581,19 @@
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
 #, machine
-	Since {date}: MDM tries it again after a driver update	Kể từ {date}: MDM sẽ thử lại sau khi cập nhật trình điều khiển
+	Since {date}: MDM tries it again after a driver update	Kể từ {date}: SDM sẽ thử lại sau khi cập nhật trình điều khiển
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
 #, machine
-	Since {date}: MDM tries it again at its next start	Kể từ {date}: MDM sẽ thử lại vào lần khởi động tiếp theo
+	Since {date}: MDM tries it again at its next start	Kể từ {date}: SDM sẽ thử lại vào lần khởi động tiếp theo
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
 #, machine
-	Since {date}: MDM tries it again on {retry}	Kể từ {date}: MDM sẽ thử lại vào {retry}
+	Since {date}: MDM tries it again on {retry}	Kể từ {date}: SDM sẽ thử lại vào {retry}
 #. message or event log entry in the main window
 #. View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
 #, machine
-	Since {date}: MDM tries it again on {retry}, or after a driver update	Kể từ {date}: MDM sẽ thử lại vào {retry} hoặc sau khi cập nhật trình điều khiển
+	Since {date}: MDM tries it again on {retry}, or after a driver update	Kể từ {date}: SDM sẽ thử lại vào {retry} hoặc sau khi cập nhật trình điều khiển
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -6650,7 +6650,7 @@
 	Sites Logins	Đăng nhập trang web
 #. text in helpers.rs
 #, machine
-	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Các trang web gửi video và âm thanh riêng biệt với chất lượng tốt nhất, rồi ffmpeg ghép chúng lại. Trên hệ thống này, MDM sử dụng ffmpeg của bạn: cài đặt ffmpeg bằng trình quản lý gói.
+	Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.	Các trang web gửi video và âm thanh riêng biệt với chất lượng tốt nhất, rồi ffmpeg ghép chúng lại. Trên hệ thống này, SDM sử dụng ffmpeg của bạn: cài đặt ffmpeg bằng trình quản lý gói.
 #. text in helpers.rs
 #, machine
 	Sites send their best quality as separate video and audio. ffmpeg puts them together into one file that plays anywhere.	Các trang web gửi chất lượng tốt nhất của chúng dưới dạng video và âm thanh riêng biệt. ffmpeg ghép chúng lại thành một tệp có thể phát ở bất cứ đâu.
@@ -7071,7 +7071,7 @@
 	Sunday	Chủ Nhật
 #. link (opens a web page) in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	Support MDM on GitHub Sponsors	Hỗ trợ MDM trên GitHub Sponsors
+	Support MDM on GitHub Sponsors	Hỗ trợ SDM trên GitHub Sponsors
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -7245,7 +7245,7 @@
 #. in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
 #. the trailing ... means it is still going on: keep it
 #, machine
-	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Chất lượng cao nhất, MP3, Opus và FLAC cần ffmpeg, nhưng MDM không có bản dành cho Windows 32-bit: chọn bản của bạn trong Trợ giúp...
+	The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...	Chất lượng cao nhất, MP3, Opus và FLAC cần ffmpeg, nhưng SDM không có bản dành cho Windows 32-bit: chọn bản của bạn trong Trợ giúp...
 #. text in the Download video window
 #. in Download video, on macOS and Linux (no button: the system installs it)
 #, machine
@@ -7384,7 +7384,7 @@
 #. message or event log entry in the main window
 #. {error} = an error message (keep the braces as they are)
 #, machine
-	The download list could not be saved: {error}. Changes are kept while MDM runs.	Không thể lưu danh sách tải xuống: {error}. Các thay đổi được giữ lại khi MDM chạy.
+	The download list could not be saved: {error}. Changes are kept while MDM runs.	Không thể lưu danh sách tải xuống: {error}. Các thay đổi được giữ lại khi SDM chạy.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
 	The download manager you already know, rebuilt to be faster. Free and open source under the GNU GPL, version 3 or later. Videos are found by yt-dlp; torrents run on librqbit.	Trình quản lý tải xuống mà bạn đã biết, được xây dựng lại để nhanh hơn. Miễn phí và mã nguồn mở theo GNU GPL, phiên bản 3 trở lên. Video được tìm thấy bởi yt-dlp; torrent chạy trên librqbit.
@@ -7394,14 +7394,14 @@
 #. text in errors.rs
 #. error installing ffmpeg: the file downloaded isn't the build named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg đã tải xuống không phải là bản dựng được đặt tên trong danh sách bản dựng đã kiểm tra của MDM, nên nó không được cài đặt
+	the downloaded ffmpeg isn't the build MDM's list of checked builds names, so it wasn't installed	ffmpeg đã tải xuống không phải là bản dựng được đặt tên trong danh sách bản dựng đã kiểm tra của SDM, nên nó không được cài đặt
 #. text in errors.rs
 #, machine
 	the downloaded program doesn't match its signed checksum	chương trình đã tải xuống không khớp với tổng kiểm tra đã ký của nó
 #. text in errors.rs
 #. error installing Mesa's software renderer: a file downloaded isn't the one named in the list of builds MDM accepts (its checksum differs), so it was thrown away
 #, machine
-	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	Trình kết xuất phần mềm đã tải xuống không phải là bản dựng mà danh sách các bản dựng đã kiểm tra của MDM nêu tên, nên nó không được cài đặt
+	the downloaded software renderer isn't the build MDM's list of checked builds names, so it wasn't installed	Trình kết xuất phần mềm đã tải xuống không phải là bản dựng mà danh sách các bản dựng đã kiểm tra của SDM nêu tên, nên nó không được cài đặt
 #. message or event log entry in the main window
 #. in the empty download list, under its title
 #, machine
@@ -7655,7 +7655,7 @@
 #. text in errors.rs
 #. why a download failed (#701): a file host answered with its own web page (a countdown before the link, a captcha, a sign-in) where the file was expected. The browser gets past it; MDM's browser extension then hands the real file back to MDM
 #, machine
-	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	Trang web đã trả về một trang thay vì tệp (trang chờ, mã CAPTCHA hoặc trang đăng nhập): mở liên kết trong trình duyệt, hoàn tất ở đó rồi tệp sẽ được chuyển lại cho MDM
+	the site sent a web page instead of the file (a waiting page, a captcha or a sign-in): open the link in your browser, finish there, and the download comes back to MDM	Trang web đã trả về một trang thay vì tệp (trang chờ, mã CAPTCHA hoặc trang đăng nhập): mở liên kết trong trình duyệt, hoàn tất ở đó rồi tệp sẽ được chuyển lại cho SDM
 #. text in the Download video window
 #. the Download video window: the site's page came cut short or the connection dropped while yt-dlp read it (asked twice already)
 #, machine
@@ -7690,27 +7690,27 @@
 	The site's certificate isn't trusted, by yt-dlp nor by this computer: an antivirus's web filter or a proxy that reads HTTPS may be in the way. Turn its HTTPS scanning off, or add its certificate to the computer's, then look the page up again.	Chứng chỉ của trang web không được tin cậy, cả bởi yt-dlp lẫn máy tính này: bộ lọc web của phần mềm diệt vi-rút hoặc proxy đọc HTTPS có thể đang chặn. Hãy tắt tính năng quét HTTPS của nó, hoặc thêm chứng chỉ của nó vào máy tính, sau đó tra cứu lại trang.
 #. text in errors.rs
 #, machine
-	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web đã hết hạn vào {date}, vì vậy MDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
+	the site's security certificate expired on {date}, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web đã hết hạn vào {date}, vì vậy SDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
 #. text in errors.rs
 #. why a download failed: the site's security certificate (what proves a secure, HTTPS, site is the one it says) is past its end date. Browsers warn about the same site
 #, machine
-	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web đã hết hạn, vì vậy MDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
+	the site's security certificate has expired, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web đã hết hạn, vì vậy SDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
 #. text in errors.rs
 #. why a download failed: the site's security certificate was made for other site names than the one in the address
 #, machine
-	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web dành cho tên trang web khác, vì vậy MDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
+	the site's security certificate is for another site name, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web dành cho tên trang web khác, vì vậy SDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is self-signed
 #, machine
-	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web được tự ký, vì vậy MDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
+	the site's security certificate is self-signed, so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web được tự ký, vì vậy SDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
 #. text in errors.rs
 #. why a download failed: the site's security certificate is made for other uses than a website (its "extended key usage" leaves out web servers)
 #, machine
-	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	chứng chỉ bảo mật của trang web không được tạo cho các trang web, vì vậy MDM không thể chắc chắn đó là trang web thật
+	the site's security certificate isn't made for websites, so MDM can't be sure it's the real site	chứng chỉ bảo mật của trang web không được tạo cho các trang web, vì vậy SDM không thể chắc chắn đó là trang web thật
 #. text in errors.rs
 #. why a download failed: the site's security certificate was signed by the site itself or by an issuer this computer doesn't trust. Browsers warn about the same site
 #, machine
-	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web không đáng tin cậy (nó tự ký hoặc từ một nhà phát hành không xác định), vì vậy MDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
+	the site's security certificate isn't trusted (it's self-signed or from an unknown issuer), so MDM can't be sure it's the real site (your browser warns about it too)	chứng chỉ bảo mật của trang web không đáng tin cậy (nó tự ký hoặc từ một nhà phát hành không xác định), vì vậy SDM không thể chắc chắn đó là trang web thật (trình duyệt của bạn cũng cảnh báo về điều đó)
 #. text in errors.rs
 #. why a download failed: the site's security certificate's validity hasn't begun; usually this computer's date or time is wrong
 #, machine
@@ -7718,11 +7718,11 @@
 #. text in errors.rs
 #. why a download failed: the site's security certificate was refused for another reason (a bad signature, a broken certificate)
 #, machine
-	the site's security certificate was refused, so MDM can't be sure it's the real site	chứng chỉ bảo mật của trang web đã bị từ chối, vì vậy MDM không thể chắc chắn đó là trang web thật
+	the site's security certificate was refused, so MDM can't be sure it's the real site	chứng chỉ bảo mật của trang web đã bị từ chối, vì vậy SDM không thể chắc chắn đó là trang web thật
 #. text in errors.rs
 #. why a download failed: the issuer of the site's security certificate took it back
 #, machine
-	the site's security certificate was revoked by its issuer, so MDM won't trust it	chứng chỉ bảo mật của trang web đã bị nhà phát hành thu hồi, vì vậy MDM sẽ không tin tưởng nó
+	the site's security certificate was revoked by its issuer, so MDM won't trust it	chứng chỉ bảo mật của trang web đã bị nhà phát hành thu hồi, vì vậy SDM sẽ không tin tưởng nó
 #. text in crashui.rs
 #. crash report window: the symbols couldn't be downloaded; the report still works
 #, machine
@@ -7730,7 +7730,7 @@
 #. text in the Options window
 #. Options → Accounts (Linux): the system keyring is locked (MDM never unlocks it: that would ask for its password), so the sign-ins stay in MDM's settings folder, which only the user's account may read
 #, machine
-	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Chuỗi khóa hệ thống bị khóa và MDM không mở khóa, vì vậy thông tin đăng nhập và mật khẩu được giữ trong cài đặt của MDM, chỉ bạn mới có thể đọc.
+	The system keyring is locked and MDM doesn't unlock it, so sign-ins and passwords are kept in MDM's settings, which only you can read.	Chuỗi khóa hệ thống bị khóa và SDM không mở khóa, vì vậy thông tin đăng nhập và mật khẩu được giữ trong cài đặt của SDM, chỉ bạn mới có thể đọc.
 #. text in the Options window
 #. Options → Connection → DNS: the operating system's own DNS (the default)
 #, machine
@@ -7912,7 +7912,7 @@
 #. text in errors.rs
 #. why a file can't be taken out of a ZIP on its server (#1775): it is compressed with a method MDM doesn't unpack there; {method} is the method's name (BZIP2, LZMA, Deflate64…)
 #, machine
-	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	tệp này được nén theo cách MDM không thể giải nén từ máy chủ ({method}): tải xuống toàn bộ kho lưu trữ
+	this file is packed in a way MDM can't unpack from the server ({method}): download the whole archive	tệp này được nén theo cách SDM không thể giải nén từ máy chủ ({method}): tải xuống toàn bộ kho lưu trữ
 #. text in remote.rs
 #. remote control page (on a phone): the file chosen is too large for a .torrent file
 #, machine
@@ -7954,7 +7954,7 @@
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
-	this isn't a ZIP archive MDM can look inside on the server: download the whole file	đây không phải là kho lưu trữ ZIP mà MDM có thể xem bên trong trên máy chủ: tải xuống toàn bộ tệp
+	this isn't a ZIP archive MDM can look inside on the server: download the whole file	đây không phải là kho lưu trữ ZIP mà SDM có thể xem bên trong trên máy chủ: tải xuống toàn bộ tệp
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -8016,7 +8016,7 @@
 #. text in the Download video window
 #. the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
 #, machine
-	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Trang web này chỉ cho phép người dùng đã đăng nhập xem video này. Đăng nhập bằng trình duyệt của MDM, sau đó thử lại.
+	This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again.	Trang web này chỉ cho phép người dùng đã đăng nhập xem video này. Đăng nhập bằng trình duyệt của SDM, sau đó thử lại.
 #. text in phonebrowser.rs
 #. the phone's browser: the security indicator: a certificate error
 #, machine
@@ -8101,7 +8101,7 @@
 #. message or event log entry in the main window
 #. event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
 #, machine
-	Through {service}: the service downloads the torrent, then MDM its files	Qua {service}: dịch vụ tải xuống torrent, sau đó MDM tải xuống các tệp của nó
+	Through {service}: the service downloads the torrent, then MDM its files	Qua {service}: dịch vụ tải xuống torrent, sau đó SDM tải xuống các tệp của nó
 #. text in the Scheduler window
 #, machine
 	Thursday	Thứ Năm
@@ -8390,7 +8390,7 @@
 #. Options → Add an account: waiting while the user types the code at the service's page; {page} its address, {time} minutes:seconds left
 #. {time} = a time of day (keep the braces as they are)
 #, machine
-	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	Nhập mã này tại {page} và cho phép MDM; đang chờ bạn (mã sẽ hết hạn sau {time}).
+	Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).	Nhập mã này tại {page} và cho phép SDM; đang chờ bạn (mã sẽ hết hạn sau {time}).
 #. tooltip (why a control is greyed) in the Find window
 #. tooltip of the greyed Find button
 #, machine
@@ -8455,7 +8455,7 @@
 #. text in finish.rs
 #. Snooze menu of the Download complete window: show no Download complete window until MDM is started again
 #, machine
-	Until MDM restarts	Cho đến khi MDM khởi động lại
+	Until MDM restarts	Cho đến khi SDM khởi động lại
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
@@ -8581,13 +8581,13 @@
 #. text in helpers.rs
 #. Video helpers: button: go back to the copy MDM downloads and checks itself
 #, machine
-	Use MDM's own copy	Sử dụng bản sao của MDM
+	Use MDM's own copy	Sử dụng bản sao của SDM
 #. text in helpers.rs
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
 #. Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Use MDM's own copy of {name}	Sử dụng bản sao của MDM cho {name}
+	Use MDM's own copy of {name}	Sử dụng bản sao của SDM cho {name}
 #. checkbox in the Options window
 #. Options → Sites Logins: checkbox under Cookies for video sites: yt-dlp also reads the person's own yt-dlp config file
 #, machine
@@ -8954,7 +8954,7 @@
 #. text in the Options window
 #. Options → Accounts: Windows Credential Manager didn't answer, so the sign-ins stay in MDM's settings, encrypted so that only this Windows account can read them
 #, machine
-	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Trình quản lý Thông tin xác thực của Windows không phản hồi, vì vậy thông tin đăng nhập và mật khẩu được giữ trong cài đặt của MDM, được mã hóa cho tài khoản Windows của bạn.
+	Windows Credential Manager didn't answer, so sign-ins and passwords are kept in MDM's settings, encrypted for your Windows account.	Trình quản lý Thông tin xác thực của Windows không phản hồi, vì vậy thông tin đăng nhập và mật khẩu được giữ trong cài đặt của SDM, được mã hóa cho tài khoản Windows của bạn.
 #. text in a dialog box
 #. why the computer could not be put to sleep (fills {error})
 #, machine
@@ -8989,7 +8989,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): pairing failed and the code is void now
 #, machine
-	Wrong code. Show a new code in MDM and try again.	Sai mã. Hiển thị mã mới trong MDM và thử lại.
+	Wrong code. Show a new code in MDM and try again.	Sai mã. Hiển thị mã mới trong SDM và thử lại.
 #. text in the Options window; text in remote.rs
 #. Options → Remote → Send to devices: the code typed is wrong; {n} = how many more codes may be tried
 #. remote control page (on a phone): pairing failed; {n} = how many more codes may be tried
@@ -9051,7 +9051,7 @@
 	Your browser	Trình duyệt của bạn
 #. text in the Options window
 #, machine
-	Your default browser isn't one MDM knows: a current Chrome's User-Agent	Trình duyệt mặc định không nằm trong danh sách trình duyệt MDM nhận diện: User-Agent của Chrome hiện tại
+	Your default browser isn't one MDM knows: a current Chrome's User-Agent	Trình duyệt mặc định không nằm trong danh sách trình duyệt SDM nhận diện: User-Agent của Chrome hiện tại
 #. text in the Options window
 #. tooltip; {browser} is a browser and its version, e.g. "Brave 157"
 #, machine
@@ -9068,7 +9068,7 @@
 #. Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Your own program ({version}) is too old: MDM needs {oldest} or newer	Chương trình của bạn ({version}) đã quá cũ: MDM cần {oldest} trở lên
+	Your own program ({version}) is too old: MDM needs {oldest} or newer	Chương trình của bạn ({version}) đã quá cũ: SDM cần {oldest} trở lên
 #. text in helpers.rs
 #. Video helpers: {path} = the program the person chose, {version} = its version
 #. {version} = a version number (keep the braces as they are)
@@ -9092,7 +9092,7 @@
 #. text in the Options window
 #. Options → Sites Logins → Use my yt-dlp config file: its tooltip
 #, machine
-	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp cũng đọc các tệp cấu hình riêng (trên Windows: %APPDATA%\\yt-dlp\\config.txt; trên Linux và macOS: ~/.config/yt-dlp/config). MDM vẫn ưu tiên hầu hết các lựa chọn về thư mục, tên và chất lượng, nhưng các tùy chọn bỏ qua hoặc lọc video trong tệp cấu hình cũng được áp dụng.
+	yt-dlp also reads its own config files (on Windows %APPDATA%\\yt-dlp\\config.txt, on Linux and macOS ~/.config/yt-dlp/config). Most of what MDM chooses, the folder, the name and the quality, still wins, but options there that skip or filter videos apply too.	yt-dlp cũng đọc các tệp cấu hình riêng (trên Windows: %APPDATA%\\yt-dlp\\config.txt; trên Linux và macOS: ~/.config/yt-dlp/config). SDM vẫn ưu tiên hầu hết các lựa chọn về thư mục, tên và chất lượng, nhưng các tùy chọn bỏ qua hoặc lọc video trong tệp cấu hình cũng được áp dụng.
 #. text in the Download video window
 #. the Download video window: yt-dlp couldn't read the cookies of the browser chosen in Options (Chrome, Edge...), which holds them while it runs; {browser} = its name
 #, machine
@@ -9211,7 +9211,7 @@
 #. text in the Options window
 #. Options → Remote → Pair a device: done; {device} = the name it was given
 #, machine
-	{device} is paired. It can control MDM now.	{device} đã được ghép nối. Giờ đây, nó có thể điều khiển MDM.
+	{device} is paired. It can control MDM now.	{device} đã được ghép nối. Giờ đây, nó có thể điều khiển SDM.
 #. text in the Options window
 #. Options → Remote → Send to devices: paired; {device} = its name
 #, machine
@@ -9270,7 +9270,7 @@
 	{file} leaves this queue. It stays in Downloads, where you can start it yourself.	{file} rời khỏi hàng đợi này. Tệp vẫn còn trong mục Tải xuống, nơi bạn có thể tự bắt đầu.
 #. text in a dialog box
 #, machine
-	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} đã được di chuyển đi nơi khác khi kéo ra khỏi MDM, nhưng MDM không thể biết vị trí mới. Tìm tệp ở nơi bạn đã thả.
+	{file} was moved elsewhere by dragging it out of MDM, and MDM couldn't learn where. Look for it where you dropped it.	{file} đã được di chuyển đi nơi khác khi kéo ra khỏi SDM, nhưng SDM không thể biết vị trí mới. Tìm tệp ở nơi bạn đã thả.
 #. text in the Checksum window
 #. {algorithm} = a checksum algorithm such as "SHA-256" (keep the braces as they are)
 #, machine
@@ -9282,7 +9282,7 @@
 #. text in torrent downloads
 #. said after Delete with files when some files stayed on the disk; {file} is the download's name; the files' paths follow it
 #, machine
-	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: các tệp này vẫn còn trên đĩa vì MDM không tạo ra chúng hoặc một lượt tải xuống khác đang sử dụng chúng:
+	{file}: these files stayed on the disk, because MDM didn't create them or another download uses them:	{file}: các tệp này vẫn còn trên đĩa vì SDM không tạo ra chúng hoặc một lượt tải xuống khác đang sử dụng chúng:
 #. text in the Link grabber window
 #. Link grabber's Source line: a Google Drive folder ({folder}: its name) in which a folder showed the most items Drive's page lists ({n}: 50), so it may hold more than are listed; what gets them all (Drive's own Download button, which makes a zip)
 #. {n} = a number (keep the braces as they are)
@@ -9401,7 +9401,7 @@
 #. in the "7-Zip needed" window: {name} is the archive's file name; 7-Zip is a program's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} là tệp lưu trữ 7z hoặc RAR. MDM giải nén các tệp này bằng 7-Zip, nhưng 7-Zip chưa được cài đặt.
+	{name} is a 7z or RAR archive. MDM extracts those with 7-Zip, which isn't installed.	{name} là tệp lưu trữ 7z hoặc RAR. SDM giải nén các tệp này bằng 7-Zip, nhưng 7-Zip chưa được cài đặt.
 #. text in errors.rs
 #. error: a helper (yt-dlp, ffmpeg, gallery-dl, Node.js) is being downloaded already, by MDM's automatic update or another copy of MDM; {name} = its name
 #. {name} = a file name (keep the braces as they are)
@@ -9451,7 +9451,7 @@
 #. error: a program chosen as a helper is too old; {name} = gallery-dl, {version} = its version, {oldest} = the oldest one MDM can use
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
 #, machine
-	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} đã quá cũ: MDM cần {oldest} trở lên
+	{name} {version} is too old: MDM needs {oldest} or newer	{name} {version} đã quá cũ: SDM cần {oldest} trở lên
 #. message or event log entry in the main window
 #. a video's or gallery's log: it failed in a way that usually means yt-dlp (or gallery-dl) is out of date with the site; {name} = yt-dlp or gallery-dl, {version} = the version used
 #. {name} = a file name; {version} = a version number (keep the braces as they are)
@@ -9543,7 +9543,7 @@
 #. text in helpers.rs
 #. Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
 #, machine
-	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, bản sao cũ hơn của MDM: Node.js sẽ thay thế ở bản cập nhật tiếp theo
+	{runtime}, MDM's earlier copy: Node.js takes its place at the next update	{runtime}, bản sao cũ hơn của SDM: Node.js sẽ thay thế ở bản cập nhật tiếp theo
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
@@ -9559,7 +9559,7 @@
 #. text in errors.rs
 #. a debrid service's error: too many requests; MDM waits and retries
 #, machine
-	{service} asks to slow down; MDM will try again in a minute	{service} yêu cầu giảm tốc độ; MDM sẽ thử lại sau một phút
+	{service} asks to slow down; MDM will try again in a minute	{service} yêu cầu giảm tốc độ; SDM sẽ thử lại sau một phút
 #. text in errors.rs
 #. a debrid service's error: it wants the user to allow this computer (it sent an email)
 #, machine
@@ -9569,7 +9569,7 @@
 	{service} can't get this torrent: nobody shares it, or its link can't be read	{service} không thể tải torrent này: không có ai chia sẻ hoặc không thể đọc liên kết
 #. text in errors.rs
 #, machine
-	{service} can't reach this file host right now; MDM will try again later	{service} hiện không thể truy cập máy chủ lưu trữ tệp này; MDM sẽ thử lại sau
+	{service} can't reach this file host right now; MDM will try again later	{service} hiện không thể truy cập máy chủ lưu trữ tệp này; SDM sẽ thử lại sau
 #. text in errors.rs
 #. a torrent through a debrid service: a file ticked in Add torrent isn't among the files the service has, so nothing was downloaded (rather than every file); {service} its name, {file} the file's path in the torrent
 #, machine
@@ -9608,7 +9608,7 @@
 	{service}: this needs a premium account	{service}: cần tài khoản Premium
 #. text in errors.rs
 #, machine
-	{service}: too many downloads at once through your account; MDM will try again	{service}: quá nhiều lượt tải xuống cùng lúc thông qua tài khoản của bạn; MDM sẽ thử lại
+	{service}: too many downloads at once through your account; MDM will try again	{service}: quá nhiều lượt tải xuống cùng lúc thông qua tài khoản của bạn; SDM sẽ thử lại
 #. text in errors.rs
 #. a debrid service's error: the account's limit (traffic) for this host is used up
 #, machine
@@ -9790,7 +9790,7 @@ extension	Add it from the Chrome Web Store	Thêm từ Chrome Web Store
 #. text in the browser extension
 #. on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short
 #, machine
-extension	Added to MDM	Đã thêm vào MDM
+extension	Added to MDM	Đã thêm vào SDM
 #. text in the browser extension
 #. shown briefly on the download button over a video after a quality was picked: the download was added to the app's download queue, to start later
 #, machine
@@ -10037,7 +10037,7 @@ extension	Forget	Quên
 #. text in the browser extension
 #. button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short
 #, machine
-extension	Get MDM	Tải MDM
+extension	Get MDM	Tải SDM
 #. text in the browser extension
 #. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
@@ -10161,7 +10161,7 @@ extension	Looking up took too long	Việc tìm kiếm mất quá nhiều thời 
 #. text in the browser extension
 #. on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short
 #, machine
-extension	MDM didn't answer	MDM không phản hồi
+extension	MDM didn't answer	SDM không phản hồi
 #. text in the browser extension
 #. heading in the toolbar button's popup over the list of the videos, sounds and streams the current web page has loaded
 #, machine
@@ -10431,7 +10431,7 @@ extension	Send to Link grabber	Gửi đến Trình lấy liên kết
 #. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Sending to MDM...	Đang gửi đến MDM...
+extension	Sending to MDM...	Đang gửi đến SDM...
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
@@ -10512,7 +10512,7 @@ extension	Subtitles	Phụ đề
 #. text in the browser extension
 #. link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)
 #, machine
-extension	Support MDM	Hỗ trợ MDM
+extension	Support MDM	Hỗ trợ SDM
 #. text in the browser extension
 #. check box in the toolbar button's popup: on, downloads go to the app; off, the browser keeps them
 #, machine
@@ -11006,7 +11006,7 @@ menu	Aero	Aero
 #. menu command in the main window
 #. View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
 #, machine
-menu	Applies the next time MDM starts	Có hiệu lực vào lần khởi động MDM tiếp theo
+menu	Applies the next time MDM starts	Có hiệu lực vào lần khởi động SDM tiếp theo
 #. menu command in the main window
 #. View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
 #, machine
@@ -11302,7 +11302,7 @@ menu	OpenGL froze inside the graphics driver here	OpenGL bị treo trong trình 
 #. menu command in the main window
 #. View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
 #, machine
-menu	OpenGL here is too old to draw MDM	OpenGL ở đây quá cũ để vẽ MDM
+menu	OpenGL here is too old to draw MDM	OpenGL ở đây quá cũ để vẽ SDM
 #. menu command in the main window
 #. View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window stayed empty for 10 seconds, so MDM started again another way
 #, machine
@@ -11410,7 +11410,7 @@ menu	Software (llvmpipe) draws from the next start	Phần mềm (llvmpipe) vẽ 
 #. menu command in the main window
 #. View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
 #, machine
-menu	Software (llvmpipe): no graphics card here has a driver for MDM	Phần mềm (llvmpipe): không có cạc đồ họa nào ở đây có trình điều khiển cho MDM
+menu	Software (llvmpipe): no graphics card here has a driver for MDM	Phần mềm (llvmpipe): không có cạc đồ họa nào ở đây có trình điều khiển cho SDM
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11432,7 +11432,7 @@ menu	Stop Download	Dừng tải xuống
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Support &MDM	Hỗ trợ &MDM
+menu	Support &MDM	Hỗ trợ &SDM
 #. menu command in the main window
 #. View menu: submenu choosing how the text is drawn (smooth or classic)
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
