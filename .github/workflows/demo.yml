@@ -9,12 +9,14 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Get the APKs of run 47512245548
+      - name: Get the APKs of the latest successful Android run on sdm-rebrand
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          RUN_ID=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow android.yml --branch sdm-rebrand --status success --limit 1 --json databaseId -q '.[0].databaseId')
+          echo "APK source run: $RUN_ID"
           mkdir apks
-          gh run download 47512245548 --repo "$GITHUB_REPOSITORY" -n android-debug-apks -D apks
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" -n android-debug-apks -D apks
           mkdir -p demo
           find apks -name '*.apk' -exec ls -l {} \; | tee demo/apk-sizes.txt
       - name: Write the demo script
