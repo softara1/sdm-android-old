@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: sdm-rebrand
-      - name: Patch preview row, agent UAs, live fetch and crash-report URLs to SDM
+      - name: Patch torrent client name, torbox app name, crash reporter UA
         run: |
           set -e
           python3 - <<'PY'
@@ -25,34 +25,20 @@ jobs:
               if t != orig:
                   p.write_text(t); print("patched", path)
 
-          sub("crates/app/src/phonekit.rs", [
-            ('.summary("/storage/emulated/0/Download/MisterDownloadManager")',
-             '.summary("/storage/emulated/0/Download/SDM")'),
+          sub("crates/torrent/src/lib.rs", [
+            ('"MisterDownloadManager/{}.{}"', '"SDM/{}.{}"'),
           ])
           sub("crates/debrid/src/lib.rs", [
-            ('concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION"))',
-             'concat!("SDM/", env!("CARGO_PKG_VERSION"))'),
-          ])
-          sub("crates/engine/src/agent.rs", [
-            ('concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION"))',
-             'concat!("SDM/", env!("CARGO_PKG_VERSION"))'),
-            ('assert!(OWN_USER_AGENT.starts_with("MisterDownloadManager/"));',
-             'assert!(OWN_USER_AGENT.starts_with("SDM/"));'),
-          ])
-          sub("crates/app/src/crashui.rs", [
-            ('.user_agent(concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION")))',
-             '.user_agent(concat!("SDM/", env!("CARGO_PKG_VERSION")))'),
-          ])
-          sub("crates/tools/src/agents.rs", [
-            ('"https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/data/user-agents.json"',
-             '"https://raw.githubusercontent.com/softara1/sdm-android/main/data/user-agents.json"'),
+            ('"https://torbox.app/oauth/device?app=MisterDownloadManager"',
+             '"https://torbox.app/oauth/device?app=SDM"'),
           ])
           sub("crates/crash/src/github.rs", [
-            ('pub const REPO: &str = "anefzaoui/misterdownloadmanager";',
-             'pub const REPO: &str = "softara1/sdm-android";'),
+            ('.header("User-Agent", "MisterDownloadManager crash reporter")',
+             '.header("User-Agent", "SDM crash reporter")'),
           ])
           sub("crates/engine/src/state.rs", [
-            ('/Download/MisterDownloadManager/', '/Download/SDM/'),
+            ('at("/storage/emulated/0/Download/./MisterDownloadManager//a.zip")',
+             'at("/storage/emulated/0/Download/./SDM//a.zip")'),
           ])
           PY
       - name: Commit and push
@@ -60,5 +46,5 @@ jobs:
           git config user.name ci
           git config user.email ci@users.noreply.github.com
           git add -A
-          git commit -q -m 'SDM naming: preview folder row, HTTP user agents, UA-list and crash-report URLs point at the SDM fork'
+          git commit -q -m 'SDM naming: torrent client name, torbox app id, crash reporter UA'
           git push origin sdm-rebrand
