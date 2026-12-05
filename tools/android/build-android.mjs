@@ -110,7 +110,8 @@ async function release(argv) {
 
   const tools = await preflight({ release: !unsigned, fix: flag(argv, "--fix"), abis, rust: !native });
   if (!tools.ok) return 1;
-  const versionCode = gitVersionCode();
+  // SDM 1.0.0 is the first version: its versionCode is 1 (not git minutes).
+  const versionCode = 1;
   if (!versionCode) throw new Error("no versionCode: build from a git checkout");
   const commit = gitHead();
   console.log(`Release ${versionName} (${versionCode}), commit ${commit}, ${unsigned ? "unsigned" : "signed"}, ${abis.join(" ")}\n`);
