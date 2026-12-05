@@ -35,8 +35,8 @@ PLAY_APK=$2
 OUT=$3
 mkdir -p "$OUT"
 
-PKG=com.misterdownloadmanager.android.debug
-[ "$RELEASE" = 1 ] && PKG=com.misterdownloadmanager.android
+PKG=org.softara.sdm.debug
+[ "$RELEASE" = 1 ] && PKG=org.softara.sdm
 # Every adb call bounded, `wait_for`, MDM's transfer job.
 . "$(dirname "$0")/device.sh"
 # The app's own storage (getFilesDir()/mdm: the list, the settings, the logs, ipc.json).
