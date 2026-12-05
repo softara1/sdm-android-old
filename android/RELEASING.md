@@ -1,6 +1,6 @@
 # Releasing the Android app
 
-How the maintainer builds, signs and checks a release of Mister Download Manager for Android.
+How the maintainer builds, signs and checks a release of SDM - Sudan Download Manager for Android.
 Building from source for yourself needs none of this: see [README.md](README.md).
 
 ## What a release is
@@ -86,7 +86,7 @@ must print this certificate SHA-256 digest.
 ```
 SHA-256: C6:E3:0C:28:EF:5A:F7:5F:9B:DE:5B:73:43:76:93:7C:69:65:15:5E:EC:E7:B5:AD:0F:49:C6:3B:6E:91:C3:62
 SHA-1:   D8:FD:CF:B5:19:25:80:D2:52:E1:88:E0:59:D5:9B:1D:46:CF:2F:3D
-Owner:   CN=Ahmed Nefzaoui, O=Mister Download Manager, C=AE
+Owner:   CN=Ahmed Nefzaoui, O=SDM - Sudan Download Manager, C=AE
 ```
 
 ```

@@ -1614,7 +1614,7 @@ impl App {
         // The head: the icon, the name, the version.
         let name = kit::layout(
             ui,
-            crate::i18n::t("Mister Download Manager"),
+            crate::i18n::t("SDM - Sudan Download Manager"),
             kit::Type::TitleLarge.font(),
             t.on_surface,
             w - 2.0 * kit::dp::MARGIN - 64.0,
@@ -1698,6 +1698,12 @@ impl App {
                 crate::launch::open(crate::help::contributors_page(crate::i18n::code()));
             }
         }
+        // SDM: the Softara team's credit, one linked line to the Softara forum.
+        let sdm_credit: Vec<(&str, bool)> =
+            vec![(crate::i18n::t(crate::i18n::mark("Softara team")), true)];
+        if linked_line(ui, egui::Id::unique("phone-about-sdm"), &sdm_credit).is_some() {
+            crate::launch::open("https://softara.yoo7.com");
+        }
         kit::divider(ui, 0.0);
         let id = |k: &str| egui::Id::unique(("phone-about-row", k));
         // Updates: checked here (the full edition); Google Play's edition says where they come
@@ -1716,6 +1722,11 @@ impl App {
         let r = Row::new(crate::i18n::t("Help")).icon(Ico::Info);
         if kit::row(ui, id("help"), &r).clicked() {
             self.run(Cmd::HelpPage("README.md"), None, &ui.ctx().clone());
+        }
+        // SDM: support is the Softara forum.
+        let r = Row::new(crate::i18n::t("Support")).icon(Ico::Globe);
+        if kit::row(ui, id("support"), &r).clicked() {
+            crate::launch::open("https://softara.yoo7.com");
         }
         // Tell a friend: Android's share sheet with the message.
         let friend = crate::i18n::t("Tell a &friend").replace('&', "");

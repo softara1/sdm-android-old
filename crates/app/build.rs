@@ -41,8 +41,8 @@ fn main() {
             .set("FileVersion", &v.display())
             .set("ProductVersion", &v.display());
         res.set_icon("assets/icons/app/mdm.ico")
-            .set("ProductName", "Mister Download Manager")
-            .set("FileDescription", "Mister Download Manager")
+            .set("ProductName", "SDM - Sudan Download Manager")
+            .set("FileDescription", "SDM - Sudan Download Manager")
             .set("CompanyName", "Ahmed Nefzaoui")
             .set(
                 "LegalCopyright",

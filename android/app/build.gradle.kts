@@ -131,7 +131,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "com.misterdownloadmanager.android"
+        applicationId = "org.softara.sdm"
         minSdk = 26
         targetSdk = 36
         versionCode = mdmVersionCode

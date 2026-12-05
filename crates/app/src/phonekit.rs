@@ -3406,7 +3406,7 @@ impl Parts {
                     t("Delete"),
                     &crate::i18n::fmt(
                         t(
-                            "Are you sure you want to delete \"{name}\" from Mister Download Manager list of downloads?",
+                            "Are you sure you want to delete \"{name}\" from SDM - Sudan Download Manager list of downloads?",
                         ),
                         &[("name", "big-buck-bunny.mkv")],
                     ),
@@ -3738,7 +3738,7 @@ impl Parts {
             Ico::Download,
             tr("No downloads yet"),
             tr(
-                "Share a link to Mister Download Manager from any app, or copy it and tap Add link.",
+                "Share a link to SDM - Sudan Download Manager from any app, or copy it and tap Add link.",
             ),
             Some(tr("Add link")),
         );

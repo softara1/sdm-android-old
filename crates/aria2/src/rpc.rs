@@ -462,9 +462,9 @@ impl<'a> Calls<'a> {
                     "GZip",
                     "HTTPS",
                     "Message Digest",
-                    format!("Mister Download Manager {}", self.info.version),
+                    format!("SDM - Sudan Download Manager {}", self.info.version),
                 ],
-                "server": format!("Mister Download Manager {}", self.info.version),
+                "server": format!("SDM - Sudan Download Manager {}", self.info.version),
             })),
             "aria2.getSessionInfo" => Ok(json!({ "sessionId": self.info.session })),
             // MDM saves its list by itself, at every change.
@@ -1277,7 +1277,7 @@ mod tests {
         assert!(
             v["enabledFeatures"]
                 .to_string()
-                .contains("Mister Download Manager")
+                .contains("SDM - Sudan Download Manager")
         );
     }
 

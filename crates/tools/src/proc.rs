@@ -1792,7 +1792,7 @@ pub fn spawn(mut cmd: Command, name: &str) -> Result<Spawned, ProcError> {
     if running.ended {
         return Err(ProcError::Start(
             name.to_owned(),
-            std::io::Error::other("Mister Download Manager is closing"),
+            std::io::Error::other("SDM - Sudan Download Manager is closing"),
         ));
     }
     let mut child = cmd

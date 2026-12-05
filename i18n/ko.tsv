@@ -1,4 +1,4 @@
-# Mister Download Manager in Korean (한국어): tools/i18n/translate.py
+# SDM - Sudan Download Manager in Korean (한국어): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	한국어
@@ -31,7 +31,7 @@
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 #, machine
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	Mister Download Manager 다운로드 목록에서 {n}개 다운로드를 삭제하시겠습니까?
+@plural	Are you sure you want to delete {n} download from SDM - Sudan Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from SDM - Sudan Download Manager list of downloads?	SDM - Sudan Download Manager 다운로드 목록에서 {n}개 다운로드를 삭제하시겠습니까?
 #. count in the Add torrent window
 #. while a magnet link's file list is fetched; {n} = peers that answered
 #. {n} = a number (keep the braces as they are)
@@ -535,7 +535,7 @@
 	About	정보
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	About Mister Download Manager	Mister Download Manager 정보
+	About SDM - Sudan Download Manager	SDM - Sudan Download Manager 정보
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -670,7 +670,7 @@
 #. window title in extension.rs
 #. title of the window that offers the browser extension
 #, machine
-	Add Mister Download Manager to your browser	브라우저에 Mister Download Manager 추가
+	Add SDM - Sudan Download Manager to your browser	브라우저에 SDM - Sudan Download Manager 추가
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 #, machine
@@ -938,7 +938,7 @@
 	Always into a folder named after it	항상 이름과 같은 폴더에
 #. checkbox in a dialog box
 #, machine
-	Always turn on Speed Limiter on Mister Download Manager startup	Mister Download Manager 시작 시 항상 속도 제한기 켜기
+	Always turn on Speed Limiter on SDM - Sudan Download Manager startup	SDM - Sudan Download Manager 시작 시 항상 속도 제한기 켜기
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 #, machine
@@ -1065,7 +1065,7 @@
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	Mister Download Manager 다운로드 목록에서 "{name}"을(를) 삭제하시겠습니까?
+	Are you sure you want to delete "{name}" from SDM - Sudan Download Manager list of downloads?	SDM - Sudan Download Manager 다운로드 목록에서 "{name}"을(를) 삭제하시겠습니까?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1294,7 +1294,7 @@
 	Browser extension	브라우저 확장
 #. text in extension.rs
 #, machine
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	이 컴퓨터에 브라우저 통합이 설정되지 않아 브라우저가 아직 Mister Download Manager에 연결할 수 없습니다.
+	Browser integration isn't set up on this computer, so no browser can reach SDM - Sudan Download Manager yet.	이 컴퓨터에 브라우저 통합이 설정되지 않아 브라우저가 아직 SDM - Sudan Download Manager에 연결할 수 없습니다.
 #. text in phonebrowser.rs
 #. the phone's browser's settings page's title
 #, machine
@@ -1563,7 +1563,7 @@
 	Choose columns to show	표시할 열 선택
 #. text in langpick.rs
 #, machine
-	Choose the language Mister Download Manager shows its windows in:	표시할 Mister Download Manager 창의 언어를 선택하세요:
+	Choose the language SDM - Sudan Download Manager shows its windows in:	표시할 SDM - Sudan Download Manager 창의 언어를 선택하세요:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 #, machine
@@ -2413,7 +2413,7 @@
 #, machine
 	Downloads complete	다운로드 완료
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what SDM - Sudan Download Manager is
 #, machine
 	Downloads files, videos and torrents	파일, 비디오 및 토렌트 다운로드
 #. message or event log entry in the main window
@@ -2643,7 +2643,7 @@
 	Exit	끝내기
 #. checkbox in a download's progress window; checkbox in the Scheduler window
 #, machine
-	Exit Mister Download Manager when done	완료 시 Mister Download Manager 종료
+	Exit SDM - Sudan Download Manager when done	완료 시 SDM - Sudan Download Manager 종료
 #. text in the Checksum window
 #, machine
 	Expected checksum (MD5, SHA-1, SHA-256, SHA-512 or CRC32):	예상 체크섬(MD5, SHA-1, SHA-256, SHA-512 또는 CRC32):
@@ -3060,7 +3060,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	어떤 앱에서든 링크를 공유하고 Mister Download Manager을 선택하세요.
+	From any app, Share a link and choose SDM - Sudan Download Manager.	어떤 앱에서든 링크를 공유하고 SDM - Sudan Download Manager을 선택하세요.
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 #, machine
@@ -3323,7 +3323,7 @@
 	History	방문 기록
 #. text in the Options window
 #, machine
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	Alt 키를 누른 채 링크를 클릭하면 Mister Download Manager 대신 브라우저가 다운로드합니다.
+	Hold Alt while clicking a link to let the browser download it instead of SDM - Sudan Download Manager.	Alt 키를 누른 채 링크를 클릭하면 SDM - Sudan Download Manager 대신 브라우저가 다운로드합니다.
 #. text in phonebrowser.rs
 #. the phone's browser: a button, the home page
 #, machine
@@ -3391,7 +3391,7 @@
 	Hungary	헝가리
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	저는 Mister Download Manager로 다운로드합니다. 빠르고 무료이며 이미 알고 있는 다운로드 관리자와 비슷합니다. {link}
+	I download with SDM - Sudan Download Manager: fast, free, and it looks like the download manager you already know. {link}	저는 SDM - Sudan Download Manager로 다운로드합니다. 빠르고 무료이며 이미 알고 있는 다운로드 관리자와 비슷합니다. {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3407,9 +3407,9 @@
 #, machine
 	If it can't be reached, use the system's DNS	연결할 수 없는 경우 시스템 DNS 사용
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps SDM - Sudan Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	macOS에서 다른 앱의 데이터에 접근할지 묻는 메시지가 표시되면 허용하세요. 또는 시스템 설정 → 개인 정보 보호 및 보안 → 전체 디스크 접근에서 Mister Download Manager을(를) 켜세요. 그런 다음 설정 버튼을 누르세요.
+	If macOS asks whether it may access data from other apps, allow it. Or turn on SDM - Sudan Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	macOS에서 다른 앱의 데이터에 접근할지 묻는 메시지가 표시되면 허용하세요. 또는 시스템 설정 → 개인 정보 보호 및 보안 → 전체 디스크 접근에서 SDM - Sudan Download Manager을(를) 켜세요. 그런 다음 설정 버튼을 누르세요.
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -3429,7 +3429,7 @@
 #, machine
 	In a queue	큐에 있음
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with SDM - Sudan Download Manager"
 #, machine
 	In Android's settings: Open by default	Android 설정에서: 기본으로 열기
 #. text in phoneoptions.rs
@@ -3828,7 +3828,7 @@
 	Latvia	라트비아
 #. text in the Options window
 #, machine
-	Launch Mister Download Manager on startup	시작 시 Mister Download Manager 실행
+	Launch SDM - Sudan Download Manager on startup	시작 시 SDM - Sudan Download Manager 실행
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3900,7 +3900,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	줄 {line}: Mister Download Manager에서 {name}을(를) 자체적으로 설정합니다.
+	Line {line}: SDM - Sudan Download Manager sets {name} itself	줄 {line}: SDM - Sudan Download Manager에서 {name}을(를) 자체적으로 설정합니다.
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -4053,11 +4053,11 @@
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
 #, machine
-	macOS keeps Mister Download Manager out of a browser's folder.	macOS에서 Mister Download Manager이 브라우저 폴더에 접근하지 못하도록 합니다.
+	macOS keeps SDM - Sudan Download Manager out of a browser's folder.	macOS에서 SDM - Sudan Download Manager이 브라우저 폴더에 접근하지 못하도록 합니다.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
 #, machine
-	macOS keeps Mister Download Manager out of {browser}'s folder.	macOS에서 Mister Download Manager이 {browser} 폴더에 접근하지 못하도록 합니다.
+	macOS keeps SDM - Sudan Download Manager out of {browser}'s folder.	macOS에서 SDM - Sudan Download Manager이 {browser} 폴더에 접근하지 못하도록 합니다.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4327,67 +4327,67 @@
 	Missing	누락
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
-	Mister Download Manager	Mister Download Manager
+	SDM - Sudan Download Manager	SDM - Sudan Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
 #, machine
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Mister Download Manager에서 창을 열 수 없습니다. 이 시스템에 {libraries} 라이브러리가 없습니다.
+	SDM - Sudan Download Manager can't open its window: this system lacks {libraries}.	SDM - Sudan Download Manager에서 창을 열 수 없습니다. 이 시스템에 {libraries} 라이브러리가 없습니다.
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
 #, machine
-	Mister Download Manager closed unexpectedly	Mister Download Manager이(가) 예기치 않게 종료되었습니다.
+	SDM - Sudan Download Manager closed unexpectedly	SDM - Sudan Download Manager이(가) 예기치 않게 종료되었습니다.
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	지난번에 Mister Download Manager이(가) 예기치 않게 종료되었습니다. 보고서를 보내면 문제를 해결하는 데 도움이 됩니다. GitHub 양식이 채워진 상태로 열리면 거기에서 보낼 수 있습니다.
+	SDM - Sudan Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	지난번에 SDM - Sudan Download Manager이(가) 예기치 않게 종료되었습니다. 보고서를 보내면 문제를 해결하는 데 도움이 됩니다. GitHub 양식이 채워진 상태로 열리면 거기에서 보낼 수 있습니다.
 #. text in the Options window
 #. window title: the Options window
 #, machine
-	Mister Download Manager Configuration	Mister Download Manager 구성
+	SDM - Sudan Download Manager Configuration	SDM - Sudan Download Manager 구성
 #. text in crashui.rs
 #, machine
-	Mister Download Manager crash report	Mister Download Manager 크래시 보고서
+	SDM - Sudan Download Manager crash report	SDM - Sudan Download Manager 크래시 보고서
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
 #, machine
-	Mister Download Manager hit an internal error	Mister Download Manager에 내부 오류가 발생했습니다.
+	SDM - Sudan Download Manager hit an internal error	SDM - Sudan Download Manager에 내부 오류가 발생했습니다.
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
 #, machine
-	Mister Download Manager is downloading	Mister Download Manager 다운로드 중
+	SDM - Sudan Download Manager is downloading	SDM - Sudan Download Manager 다운로드 중
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
-	Mister Download Manager is running the queue "{queue}"	Mister Download Manager에서 "{queue}" 큐를 실행 중입니다.
+	SDM - Sudan Download Manager is running the queue "{queue}"	SDM - Sudan Download Manager에서 "{queue}" 큐를 실행 중입니다.
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Mister Download Manager의 모든 창이 이 언어로 표시됩니다. 나중에 보기 → 언어에서 변경할 수 있습니다.
+	SDM - Sudan Download Manager shows every window in it. View → Language changes it later.	SDM - Sudan Download Manager의 모든 창이 이 언어로 표시됩니다. 나중에 보기 → 언어에서 변경할 수 있습니다.
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
 #, machine
-	Mister Download Manager stopped responding	Mister Download Manager이(가) 응답을 중지했습니다.
+	SDM - Sudan Download Manager stopped responding	SDM - Sudan Download Manager이(가) 응답을 중지했습니다.
 #. text in crashui.rs
 #, machine
-	Mister Download Manager stopped responding for a while	Mister Download Manager이(가) 잠시 응답을 중지했습니다.
+	SDM - Sudan Download Manager stopped responding for a while	SDM - Sudan Download Manager이(가) 잠시 응답을 중지했습니다.
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Mister Download Manager는 모든 연결을 최종 파일(그 옆의 스파스 부분 파일)에 직접 기록하므로 임시 디렉터리 및 조립 단계가 필요하지 않습니다.
+	SDM - Sudan Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	SDM - Sudan Download Manager는 모든 연결을 최종 파일(그 옆의 스파스 부분 파일)에 직접 기록하므로 임시 디렉터리 및 조립 단계가 필요하지 않습니다.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager {version} is available (released {date}).	Mister Download Manager {version}을 사용할 수 있습니다({date}에 릴리스됨).
+	SDM - Sudan Download Manager {version} is available (released {date}).	SDM - Sudan Download Manager {version}을 사용할 수 있습니다({date}에 릴리스됨).
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager's own copy, version {version}	Mister Download Manager 자체 복사본, 버전 {version}
+	SDM - Sudan Download Manager's own copy, version {version}	SDM - Sudan Download Manager 자체 복사본, 버전 {version}
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
 #, machine
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Mister Download Manager의 X11 창에는 {libraries} 라이브러리가 필요하지만 이 시스템에 없습니다. 대신 Wayland에서 열리므로 메뉴가 제목과 다른 위치에 열릴 수 있습니다.
+	SDM - Sudan Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	SDM - Sudan Download Manager의 X11 창에는 {libraries} 라이브러리가 필요하지만 이 시스템에 없습니다. 대신 Wayland에서 열리므로 메뉴가 제목과 다른 위치에 열릴 수 있습니다.
 #. text in the Scheduler window
 #. Monday, as short as a calendar's column head (two letters in English)
 #, machine
@@ -5294,14 +5294,14 @@
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	Mister Download Manager으로 링크 열기
+	Open links with SDM - Sudan Download Manager	SDM - Sudan Download Manager으로 링크 열기
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	Mister Download Manager에서 마그넷 링크 및 .torrent 파일 열기
+	Open magnet links and .torrent files with SDM - Sudan Download Manager	SDM - Sudan Download Manager에서 마그넷 링크 및 .torrent 파일 열기
 #. text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	Mister Download Manager 열기
+	Open SDM - Sudan Download Manager	SDM - Sudan Download Manager 열기
 #. text in extension.rs
 #. step 2 of turning on the Safari extension; Cmd is the Command key
 #, machine
@@ -5430,7 +5430,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Mister Download Manager과(와) 페어링
+	Pair with SDM - Sudan Download Manager	SDM - Sudan Download Manager과(와) 페어링
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -6220,7 +6220,7 @@
 	Select or unselect the download with the dotted outline	점선 윤곽선이 있는 다운로드 선택 또는 선택 취소
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	Mister Download Manager 이벤트에 대한 소리 선택
+	Select sounds for SDM - Sudan Download Manager events	SDM - Sudan Download Manager 이벤트에 대한 소리 선택
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	상자에 있는 다운로드 선택
@@ -6362,7 +6362,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	다른 앱에서 Mister Download Manager 링크를 공유하거나, 링크를 복사하여 링크 추가를 탭하세요.
+	Share a link to SDM - Sudan Download Manager from any app, or copy it and tap Add link.	다른 앱에서 SDM - Sudan Download Manager 링크를 공유하거나, 링크를 복사하여 링크 추가를 탭하세요.
 #. text in phonebrowser.rs
 #. the phone's browser: a link's long-press sheet: share its address
 #, machine
@@ -6375,7 +6375,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	링크(또는 페이지)를 공유하고 Mister Download Manager을(를) 선택하세요. 또는 복사한 다음 앱을 열고 링크 추가를 탭하세요.
+	Share the link (or the page) and choose SDM - Sudan Download Manager. Or copy it, open the app and tap Add link.	링크(또는 페이지)를 공유하고 SDM - Sudan Download Manager을(를) 선택하세요. 또는 복사한 다음 앱을 열고 링크 추가를 탭하세요.
 #. text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -6839,7 +6839,7 @@
 	Start download at	다운로드 시작 시각
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	Mister Download Manager 시작 시 다운로드 시작
+	Start download on SDM - Sudan Download Manager startup	SDM - Sudan Download Manager 시작 시 다운로드 시작
 #. checkbox in the Options window
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	"파일 정보 다운로드" 대화 상자를 표시하는 동안 즉시 다운로드 시작
@@ -6892,7 +6892,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	컴퓨터와 함께 시작하면 최소화된 상태로 시작됩니다. 여기에는 알림 영역에 아이콘이 표시되지 않습니다.
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch SDM - Sudan Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	컴퓨터와 함께 시작하면 알림 영역에서 대기합니다.
 #. message or event log entry in the main window
@@ -7260,11 +7260,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	브라우저가 Mister Download Manager을(를) 찾을 수 있습니다.
+	The browsers can find SDM - Sudan Download Manager	브라우저가 SDM - Sudan Download Manager을(를) 찾을 수 있습니다.
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	브라우저가 올바른 항목보다 먼저 이 항목을 읽으며, 이 항목은 다른 Mister Download Manager 복사본 또는 사라진 복사본으로 연결됩니다. 설정 버튼을 누르면 브라우저가 먼저 읽는 사용자 계정의 자체 항목이 생성됩니다.
+	The browsers read it before the right one, and it leads to another copy of SDM - Sudan Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	브라우저가 올바른 항목보다 먼저 이 항목을 읽으며, 이 항목은 다른 SDM - Sudan Download Manager 복사본 또는 사라진 복사본으로 연결됩니다. 설정 버튼을 누르면 브라우저가 먼저 읽는 사용자 계정의 자체 항목이 생성됩니다.
 #. text in the Options window
 #. Options → Remote → Status: the settings were changed; they apply on OK
 #, machine
@@ -7295,7 +7295,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	컴퓨터는 시작 시간 1분 전에 절전 모드에서 해제되고 큐가 실행되는 동안 절전 모드가 해제된 상태로 유지됩니다. Mister Download Manager이(가) 실행 중이어야 합니다(알림 영역에서 대기할 수 있음).
+	The computer is woken a minute before the start time and kept awake while the queue runs. SDM - Sudan Download Manager has to be running (it can wait in the notification area).	컴퓨터는 시작 시간 1분 전에 절전 모드에서 해제되고 큐가 실행되는 동안 절전 모드가 해제된 상태로 유지됩니다. SDM - Sudan Download Manager이(가) 실행 중이어야 합니다(알림 영역에서 대기할 수 있음).
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -7580,7 +7580,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	선택한 다운로드가 완료되지 않았습니다. Mister Download Manager 다운로드 목록에서 삭제하시겠습니까?
+	The selected download is not complete. Are you sure you want to delete\nit from SDM - Sudan Download Manager list of downloads?	선택한 다운로드가 완료되지 않았습니다. SDM - Sudan Download Manager 다운로드 목록에서 삭제하시겠습니까?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	선택한 품질을 더 이상 사용할 수 없습니다. 다른 품질을 선택하세요.
@@ -7874,7 +7874,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	이 다운로드는 페이지 자체에서 생성되었으므로 Mister Download Manager으로 전달할 수 없습니다.
+	This download is made by the page itself, and can't be handed to SDM - Sudan Download Manager.	이 다운로드는 페이지 자체에서 생성되었으므로 SDM - Sudan Download Manager으로 전달할 수 없습니다.
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -7922,7 +7922,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	이 Google Drive 폴더는 로그인이 필요합니다. 브라우저에서 Google에 로그인한 다음, 폴더 링크를 마우스 오른쪽 버튼으로 클릭하고 Mister Download Manager으로(으로) 다운로드를 선택하세요.
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with SDM - Sudan Download Manager.	이 Google Drive 폴더는 로그인이 필요합니다. 브라우저에서 Google에 로그인한 다음, 폴더 링크를 마우스 오른쪽 버튼으로 클릭하고 SDM - Sudan Download Manager으로(으로) 다운로드를 선택하세요.
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -8037,7 +8037,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Google Play에서 다운로드한 Mister Download Manager 버전은 {site}에서 다운로드할 수 없습니다.
+	This version of SDM - Sudan Download Manager, from Google Play, doesn't download from {site}.	Google Play에서 다운로드한 SDM - Sudan Download Manager 버전은 {site}에서 다운로드할 수 없습니다.
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	이 버전의 도우미는 앱과 함께 제공되며 앱과 함께 업데이트됩니다
@@ -8286,7 +8286,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	“Mister Download Manager”을 켜고 모든 웹 사이트에서 허용합니다.
+	Turn on "SDM - Sudan Download Manager" and allow it on all websites.	“SDM - Sudan Download Manager”을 켜고 모든 웹 사이트에서 허용합니다.
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -8446,7 +8446,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	그때까지는 모든 브라우저에서 Mister Download Manager으로 링크를 공유하거나, 링크를 복사하여 링크 추가를 탭하세요.
+	Until then, share a link from any browser to SDM - Sudan Download Manager, or copy it and tap Add link.	그때까지는 모든 브라우저에서 SDM - Sudan Download Manager으로 링크를 공유하거나, 링크를 복사하여 링크 추가를 탭하세요.
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -8876,7 +8876,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	Mister Download Manager에 오신 것을 환영합니다.
+	Welcome to SDM - Sudan Download Manager	SDM - Sudan Download Manager에 오신 것을 환영합니다.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -8947,9 +8947,9 @@
 #, machine
 	Windows refused	Windows에서 거부했습니다.
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with SDM - Sudan Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Windows는 여전히 Windows의 기본 앱에서 선택한 {apps}로 마그넷 링크 또는 .torrent 파일을 엽니다. 이는 사용자만 변경할 수 있습니다. 지금 설정이 열립니다. MAGNET 및 .torrent에 대해 Mister Download Manager을 선택하세요.
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick SDM - Sudan Download Manager for MAGNET and .torrent.	Windows는 여전히 Windows의 기본 앱에서 선택한 {apps}로 마그넷 링크 또는 .torrent 파일을 엽니다. 이는 사용자만 변경할 수 있습니다. 지금 설정이 열립니다. MAGNET 및 .torrent에 대해 SDM - Sudan Download Manager을 선택하세요.
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -9018,7 +9018,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	Mister Download Manager({version})의 최신 버전을 사용 중입니다.
+	You have the latest version of SDM - Sudan Download Manager ({version}).	SDM - Sudan Download Manager({version})의 최신 버전을 사용 중입니다.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -9530,7 +9530,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, Mister Download Manager 자체 복사본
+	{runtime}, SDM - Sudan Download Manager's own copy	{runtime}, SDM - Sudan Download Manager 자체 복사본
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -9759,9 +9759,9 @@ column	Transfer rate	전송 속도
 #, machine
 column	Upload speed	업로드 속도
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	비디오 목록: Mister Download Manager에서 선택하세요
+extension	A list of videos: choose them in SDM - Sudan Download Manager	비디오 목록: SDM - Sudan Download Manager에서 선택하세요
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -9779,7 +9779,7 @@ extension	Added to MDM	MDM에 추가됨
 #, machine
 extension	Added to the queue	대기열에 추가되었습니다
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	모두
@@ -9789,9 +9789,9 @@ extension	All	모두
 #, machine
 extension	All qualities and subtitles...	모든 화질 및 자막...
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	다른 Mister Download Manager (서버)
+extension	Another SDM - Sudan Download Manager (a server)	다른 SDM - Sudan Download Manager (서버)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -9813,7 +9813,7 @@ extension	best	최고
 #, machine
 extension	Browser extension	브라우저 확장
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in SDM - Sudan Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	단추 설정...
@@ -9822,13 +9822,13 @@ extension	Button settings...	단추 설정...
 #, machine
 extension	can't be saved	저장할 수 없음
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	Mister Download Manager에 연결할 수 없음
+extension	Can't reach SDM - Sudan Download Manager	SDM - Sudan Download Manager에 연결할 수 없음
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the other SDM - Sudan Download Manager (a server) doesn't answer; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	{server}의 Mister Download Manager에 연결할 수 없음
+extension	Can't reach the SDM - Sudan Download Manager at {server}	{server}의 SDM - Sudan Download Manager에 연결할 수 없음
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -9838,19 +9838,19 @@ extension	Can't tell which video this is: open its own page and try there	어떤
 #, machine
 extension	Cancel	취소
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the other SDM - Sudan Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	실행 중인지, 그리고 이 브라우저가 해당 인증서를 신뢰하는지 확인하세요(설정 → 다운로드 전송 → 열기).
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	지우기
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	완료된 항목 지우기
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	완료된 다운로드를 지우시겠습니까?
 #. text in the browser extension
@@ -9862,29 +9862,29 @@ extension	Codec	코덱
 #, machine
 extension	Connected	연결됨
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	Mister Download Manager에 연결됨
+extension	Connected to SDM - Sudan Download Manager	SDM - Sudan Download Manager에 연결됨
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name SDM - Sudan Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	Mister Download Manager {version}에 연결됨
+extension	Connected to SDM - Sudan Download Manager {version}	SDM - Sudan Download Manager {version}에 연결됨
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	연결됨 · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	{file}을(를) 복사했습니다. 폴더, 채팅 또는 메시지에 붙여넣으세요.
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	파일 복사
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	링크 복사
 #. text in the browser extension
@@ -9892,21 +9892,21 @@ extension	Copy link	링크 복사
 #, machine
 extension	Could not look it up	찾지 못했습니다
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	삭제
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	파일 삭제...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	파일을 삭제하시겠습니까?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	완료됨
 #. text in the browser extension
@@ -9919,13 +9919,13 @@ extension	Download	다운로드
 #, machine
 extension	Download a part from here...	여기부터 일부 다운로드...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	다시 다운로드
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	Mister Download Manager으로 모든 링크 다운로드
+extension	Download all links with SDM - Sudan Download Manager	SDM - Sudan Download Manager으로 모든 링크 다운로드
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -9935,9 +9935,9 @@ extension	Download best	최고 품질 다운로드
 #, machine
 extension	Download button over videos	동영상 위 다운로드 버튼
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	Mister Download Manager으로 선택한 링크 다운로드
+extension	Download selected links with SDM - Sudan Download Manager	SDM - Sudan Download Manager으로 선택한 링크 다운로드
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -9947,15 +9947,15 @@ extension	Download the best quality	최고 화질 다운로드
 #, machine
 extension	Download video	비디오 다운로드
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	Mister Download Manager으로 다운로드
+extension	Download with SDM - Sudan Download Manager	SDM - Sudan Download Manager으로 다운로드
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	{what} 다운로드
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	{file}을(를) 다시 다운로드 중
 #. text in the browser extension
@@ -9964,7 +9964,7 @@ extension	Downloading {file} again	{file}을(를) 다시 다운로드 중
 #, machine
 extension	Downloading: {count}	다운로드 중: {count}개
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of SDM - Sudan Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	다운로드
 #. text in the browser extension
@@ -9985,16 +9985,16 @@ extension	Drag the dots to move it to another corner, or outside the video	점�
 #, machine
 extension	Enter its https:// address.	https:// 주소를 입력하세요.
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	실패함
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	실패함: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	파일이 삭제되었거나 이동됨
 #. text in the browser extension
@@ -10010,7 +10010,7 @@ extension	Find images	이미지 찾기
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	이 페이지에 있는 이미지의 최대 크기를 찾아 원하는 이미지를 링크 그래버로 보냅니다.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	완료된 다운로드 지움
 #. text in the browser extension
@@ -10022,9 +10022,9 @@ extension	Forget	삭제
 #, machine
 extension	Get MDM	MDM 받기
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	브라우저에서 Mister Download Manager으로 다운로드를 전달합니다.
+extension	Hands downloads from the browser to SDM - Sudan Download Manager.	브라우저에서 SDM - Sudan Download Manager으로 다운로드를 전달합니다.
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -10062,9 +10062,9 @@ extension	It didn't work. Try again.	작동하지 않았습니다. 다시 시도
 #, machine
 extension	It shows no code now: click Pair a device there first.	지금 코드가 표시되지 않습니다. 먼저 거기에서 장치 페어링을 클릭하세요.
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with SDM - Sudan Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	토렌트이며, 토렌트 설정에서 Mister Download Manager으로 마그넷 링크 및 .torrent 파일 열기가 꺼져 있습니다.
+extension	It's a torrent, and Open magnet links and .torrent files with SDM - Sudan Download Manager is off in Torrent settings.	토렌트이며, 토렌트 설정에서 SDM - Sudan Download Manager으로 마그넷 링크 및 .torrent 파일 열기가 꺼져 있습니다.
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -10074,7 +10074,7 @@ extension	It's smaller than the minimum size in Options → File types.	옵션 �
 #, machine
 extension	Its address is in Options → File types, addresses left to the browser.	옵션 → 파일 형식, 브라우저에 남겨진 주소에 해당 주소가 있습니다.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	파일이 저장된 위치에 더 이상 없습니다(이동되었거나 삭제됨).
 #. text in the browser extension
@@ -10086,11 +10086,11 @@ extension	Its site is in Options → File types, sites left to the browser.	옵�
 #, machine
 extension	Its type isn't in Options → File types.	옵션 → 파일 형식에 해당 형식이 없습니다.
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	방금
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in SDM - Sudan Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	옵션의 규칙에 따라 브라우저에 남겨짐
 #. text in the browser extension
@@ -10099,7 +10099,7 @@ extension	Left to the browser by a rule in Options	옵션의 규칙에 따라 �
 #, machine
 extension	Left to the browser: {name}	브라우저에 남겨짐: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	링크 복사됨
 #. text in the browser extension
@@ -10129,7 +10129,7 @@ extension	Links sent: {sent}, {left} left out	보낸 링크: {sent}개, {left}�
 #, machine
 extension	Live	라이브
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	다운로드 찾는 중...
@@ -10150,64 +10150,64 @@ extension	MDM didn't answer	MDM이 응답하지 않음
 #, machine
 extension	Media on this page	이 페이지의 미디어
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	SDM - Sudan Download Manager	SDM - Sudan Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Mister Download Manager이(가) 제때 응답하지 않았습니다. 다시 시도하세요.
+extension	SDM - Sudan Download Manager didn't answer in time. Try again.	SDM - Sudan Download Manager이(가) 제때 응답하지 않았습니다. 다시 시도하세요.
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Mister Download Manager이(가) 제시간에 시작되지 않았습니다.
+extension	SDM - Sudan Download Manager didn't start in time	SDM - Sudan Download Manager이(가) 제시간에 시작되지 않았습니다.
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Mister Download Manager이(가) 이 확장 프로그램 복사본을 허용하지 않습니다.
+extension	SDM - Sudan Download Manager doesn't accept this copy of the extension	SDM - Sudan Download Manager이(가) 이 확장 프로그램 복사본을 허용하지 않습니다.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Mister Download Manager가 다른 비디오를 처리하는 중입니다
+extension	SDM - Sudan Download Manager is busy with other videos	SDM - Sudan Download Manager가 다른 비디오를 처리하는 중입니다
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Mister Download Manager이(가) 사용 중입니다. 다시 시도하는 중...
+extension	SDM - Sudan Download Manager is busy. Trying again...	SDM - Sudan Download Manager이(가) 사용 중입니다. 다시 시도하는 중...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Mister Download Manager이(가) 설치되지 않았거나 시작되지 않았습니다.
+extension	SDM - Sudan Download Manager isn't installed or didn't start	SDM - Sudan Download Manager이(가) 설치되지 않았거나 시작되지 않았습니다.
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Mister Download Manager이(가) 설치되지 않았거나 브라우저 통합이 설정되지 않았습니다.
+extension	SDM - Sudan Download Manager isn't installed, or its browser integration isn't set up	SDM - Sudan Download Manager이(가) 설치되지 않았거나 브라우저 통합이 설정되지 않았습니다.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Mister Download Manager이(가) 실행 중이 아님
+extension	SDM - Sudan Download Manager isn't running	SDM - Sudan Download Manager이(가) 실행 중이 아님
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Mister Download Manager이(가) 실행 중이 아닙니다.
+extension	SDM - Sudan Download Manager isn't running.	SDM - Sudan Download Manager이(가) 실행 중이 아닙니다.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	이 비디오에는 Mister Download Manager에 yt-dlp가 필요합니다
+extension	SDM - Sudan Download Manager needs yt-dlp for this video	이 비디오에는 SDM - Sudan Download Manager에 yt-dlp가 필요합니다
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Mister Download Manager이 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 브라우저에서 한 번 허용할지 묻습니다. 이 기능을 끄면 해당 권한이 취소됩니다.
+extension	SDM - Sudan Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	SDM - Sudan Download Manager이 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 브라우저에서 한 번 허용할지 묻습니다. 이 기능을 끄면 해당 권한이 취소됩니다.
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Mister Download Manager이(가) 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 이 옵션이 꺼져 있으면 확장 프로그램이 브라우저의 프록시를 읽지 않습니다.
+extension	SDM - Sudan Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	SDM - Sudan Download Manager이(가) 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 이 옵션이 꺼져 있으면 확장 프로그램이 브라우저의 프록시를 읽지 않습니다.
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	추가 작업
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	{file}에 대한 추가 작업
 #. text in the browser extension
@@ -10233,11 +10233,11 @@ extension	Never take downloads from {site}	{site}에서 다운로드하지 않�
 #, machine
 extension	No capturable links ({left} left out)	캡처할 링크 없음 ({left}개 제외)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	다운로드 이름이나 주소에 “{words}”이(가) 없습니다.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	아직 다운로드 없음
 #. text in the browser extension
@@ -10265,7 +10265,7 @@ extension	Not connected	연결되지 않음
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	연결할 수 없습니다. 이 브라우저에서 해당 주소를 한 번 열고 인증서를 수락한 다음 다시 시도하세요.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	일치하는 항목 없음
 #. text in the browser extension
@@ -10273,7 +10273,7 @@ extension	Nothing matches	일치하는 항목 없음
 #, machine
 extension	Off on this site	이 사이트에서 해제됨
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	열기
 #. text in the browser extension
@@ -10285,13 +10285,13 @@ extension	Open it	열기
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	해당 주소를 한 번 열고 인증서를 수락한 다음, 옵션, 원격, 장치 페어링(또는 misterdownloadmanager-cli pair)에서 코드를 입력하세요.
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another SDM - Sudan Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	페이지 열기
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Mister Download Manager 열기
+extension	Open SDM - Sudan Download Manager	SDM - Sudan Download Manager 열기
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -10301,13 +10301,13 @@ extension	Open post	게시물 열기
 #, machine
 extension	Open the post to download it	게시물을 열어 다운로드
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	{file} 열기
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens SDM - Sudan Download Manager's Options window; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	Mister Download Manager 옵션
+extension	Options in SDM - Sudan Download Manager	SDM - Sudan Download Manager 옵션
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -10330,20 +10330,20 @@ extension	Pair	페어링
 #, machine
 extension	Pairing code	페어링 코드
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	일시 중지
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	먼저 일시 중지하세요.
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	{file} 일시 중지
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	일시 중지됨
 #. text in the browser extension
@@ -10371,7 +10371,7 @@ extension	Protected video	보호된 동영상
 #, machine
 extension	Put the button back in its corner	버튼을 제자리로 되돌리기
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	목록에서 제거
 #. text in the browser extension
@@ -10379,11 +10379,11 @@ extension	Remove from list	목록에서 제거
 #, machine
 extension	Reset	재설정
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	다시 시작
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	{file} 다시 시작
 #. text in the browser extension
@@ -10391,11 +10391,11 @@ extension	Resume {file}	{file} 다시 시작
 #, machine
 extension	Retry	다시 시도
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	실행 중
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	다운로드 검색
 #. text in the browser extension
@@ -10411,12 +10411,12 @@ extension	Send downloads to	다운로드 보낼 위치
 #, machine
 extension	Send to Link grabber	링크 그래버로 보내기
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	MDM으로 보내는 중...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	{server}(으)로 전송 중
 #. text in the browser extension
@@ -10424,9 +10424,9 @@ extension	Sending to {server}	{server}(으)로 전송 중
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	링크 그래버로 보냈습니다. 거기서 다운로드할 항목을 선택하세요.
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	Mister Download Manager으로 보냄
+extension	Sent to SDM - Sudan Download Manager	SDM - Sudan Download Manager으로 보냄
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -10436,26 +10436,26 @@ extension	Server not reached	서버에 연결할 수 없음
 #, machine
 extension	Settings	설정
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	공유...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	표시
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	모든 다운로드 표시
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	폴더에 표시
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	폴더에 {file} 표시
 #. text in the browser extension
@@ -10476,15 +10476,15 @@ extension	Smallest size, in pixels	픽셀 단위 최소 크기
 #, machine
 extension	Smallest width, in pixels	최소 너비(픽셀)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	여기에서 다운로드를 보려면 시작하세요.
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Mister Download Manager 시작
+extension	Start SDM - Sudan Download Manager	SDM - Sudan Download Manager 시작
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	시작 중...
@@ -10501,15 +10501,15 @@ extension	Support MDM	MDM 지원
 #, machine
 extension	Take downloads from this browser	이 브라우저에서 다운로드 가져오기
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	이 다운로드에는 지금 이 작업을 수행할 수 없습니다.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	작업이 실패했습니다. 다시 시도하세요.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	해당 다운로드가 더 이상 목록에 없습니다.
 #. text in the browser extension
@@ -10521,9 +10521,9 @@ extension	The browser doesn't let add-ons read this page.	브라우저에서 추
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Chrome 웹 스토어 규칙에 따라 이 부가 기능 사본은 이 사이트의 비디오에서 작동하지 않습니다. 할 수 있는 방법은 도움말을 참조하세요.
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	Mister Download Manager에 대한 연결에 실패했습니다.
+extension	The connection to SDM - Sudan Download Manager failed	SDM - Sudan Download Manager에 대한 연결에 실패했습니다.
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -10533,18 +10533,18 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	마지막 다운로드는 브라우저에 남겨졌습니다.
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when there are more downloads than it shows; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	{total}개 중 최신 {shown}개입니다. Mister Download Manager에 모두 나열됩니다.
+extension	The newest {shown} of {total}. SDM - Sudan Download Manager lists them all.	{total}개 중 최신 {shown}개입니다. SDM - Sudan Download Manager에 모두 나열됩니다.
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	완료된 다운로드 {count}개를 목록에서 제거하시겠습니까? 파일은 그대로 유지됩니다.
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when downloads go to another SDM - Sudan Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	이것은 {server}에 있는 Mister Download Manager의 다운로드입니다. 거기에서 파일을 여세요.
+extension	These are the downloads of the SDM - Sudan Download Manager at {server}. Open their files there.	이것은 {server}에 있는 SDM - Sudan Download Manager의 다운로드입니다. 거기에서 파일을 여세요.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -10554,7 +10554,7 @@ extension	This browser isn't ticked in Options → General.	옵션 → 일반에
 #, machine
 extension	This choice expired. Choose a quality again.	이 선택 항목이 만료되었습니다. 품질을 다시 선택하세요.
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the SDM - Sudan Download Manager on this computer
 #, machine
 extension	This computer	이 컴퓨터
 #. text in the browser extension
@@ -10582,11 +10582,11 @@ extension	This page	이 페이지
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	이 페이지의 플레이어는 비디오를 조각으로 스트리밍하므로 목록에 표시할 파일이 없습니다. 비디오를 가리킨 다음 '비디오 다운로드' 버튼을 사용하세요.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	이 시스템에서는 이 작업을 수행할 수 없습니다.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	이 버전은 아직 여기에서 다운로드를 나열할 수 없습니다.
 #. text in the browser extension
@@ -10594,14 +10594,14 @@ extension	This version can't list its downloads here yet.	이 버전은 아직 �
 #, machine
 extension	Turn on	켜기
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name SDM - Sudan Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Mister Download Manager 업데이트
+extension	Update SDM - Sudan Download Manager	SDM - Sudan Download Manager 업데이트
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	이 확장에서 제공하는 모든 기능을 사용하려면 Mister Download Manager을(를) 업데이트하세요.
+extension	Update SDM - Sudan Download Manager to use everything this extension offers	이 확장에서 제공하는 모든 기능을 사용하려면 SDM - Sudan Download Manager을(를) 업데이트하세요.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -10615,13 +10615,13 @@ extension	Video	비디오
 #, machine
 extension	Wait a moment, then try again.	잠시 기다린 다음 다시 시도하세요.
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	대기 중
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app has no downloads; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	Mister Download Manager으로 다운로드한 항목이 여기에 표시됩니다.
+extension	What you download with SDM - Sudan Download Manager shows up here.	SDM - Sudan Download Manager으로 다운로드한 항목이 여기에 표시됩니다.
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -10640,20 +10640,20 @@ extension	Wrong code.	잘못된 코드입니다.
 #, machine
 extension	{count} downloading now	{count}개 다운로드 중
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{size} 중 {done}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	{file} 삭제됨
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	{file}이(가) 목록에서 제거됨
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	{file}이(가) 컴퓨터에서 삭제되고 다운로드가 목록에서 제거됩니다. 이 작업은 취소할 수 없습니다.
 #. text in the browser extension
@@ -10661,7 +10661,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	{total}개 중 {shown}개 선택됨
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	{time} 남음
@@ -10788,7 +10788,7 @@ key	Up / Down	위쪽 / 아래쪽
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	Mister Download Manager 정보(&A)
+menu	&About SDM - Sudan Download Manager	SDM - Sudan Download Manager 정보(&A)
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11220,7 +11220,7 @@ menu	Metro	메트로
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	Mister Download Manager &홈 페이지
+menu	SDM - Sudan Download Manager &Home Page	SDM - Sudan Download Manager &홈 페이지
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	이동/이름 바꾸기(Ctrl+M)
@@ -11371,7 +11371,7 @@ menu	Share...	공유...
 menu	Show &drop target	끌어 놓기 대상 표시(&D)
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Mister Download Manager 표시
+menu	Show SDM - Sudan Download Manager	SDM - Sudan Download Manager 표시
 #. menu command in the main window
 #. View → Draw with: a greyed note; Mesa's software renderer (llvmpipe, keep the name) failed on this computer, so Windows' own software renderer (WARP, keep the name) draws
 #, machine

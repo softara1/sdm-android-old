@@ -644,7 +644,7 @@ pub fn run(
     let z = crate::scale::startup(loaded.settings.interface_size);
     mdm_crash::logs::init(&data, mdm_crash::logs::APP);
     tracing::info!(
-        "Mister Download Manager {} ({}) starting on Android",
+        "SDM - Sudan Download Manager {} ({}) starting on Android",
         crate::help::VERSION,
         crate::help::COMMIT
     );
@@ -1029,7 +1029,7 @@ fn hand(cmd: mdm_ipc::Command) {
     // or pasted address, the clipboard, a video page, a download's start) ask edition.rs too.
     if let Some(why) = cmd.url.as_deref().and_then(crate::edition::refused) {
         tracing::info!("an address this edition doesn't download from, not added");
-        crate::dialogs::tell("Mister Download Manager", why);
+        crate::dialogs::tell("SDM - Sudan Download Manager", why);
         #[cfg(target_os = "android")]
         if let Some(ctx) = CONTEXT.get() {
             ctx.request_repaint();

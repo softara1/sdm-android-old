@@ -1,4 +1,4 @@
-# Mister Download Manager in Quechua (Runasimi): tools/i18n/translate.py
+# SDM - Sudan Download Manager in Quechua (Runasimi): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	Runasimi
@@ -31,7 +31,7 @@
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 #, machine
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	¿Mister Download Manager uraykachiykunapa listanmanta {n} uraykachiyta pichayta munankichu?
+@plural	Are you sure you want to delete {n} download from SDM - Sudan Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from SDM - Sudan Download Manager list of downloads?	¿SDM - Sudan Download Manager uraykachiykunapa listanmanta {n} uraykachiyta pichayta munankichu?
 #. count in the Add torrent window
 #. while a magnet link's file list is fetched; {n} = peers that answered
 #. {n} = a number (keep the braces as they are)
@@ -535,7 +535,7 @@
 	About	Imamanta
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	About Mister Download Manager	Mister Download Managermanta
+	About SDM - Sudan Download Manager	SDM - Sudan Download Managermanta
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -670,7 +670,7 @@
 #. window title in extension.rs
 #. title of the window that offers the browser extension
 #, machine
-	Add Mister Download Manager to your browser	Mister Download Managerta wamp'uqniykiman yapay
+	Add SDM - Sudan Download Manager to your browser	SDM - Sudan Download Managerta wamp'uqniykiman yapay
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 #, machine
@@ -938,7 +938,7 @@
 	Always into a folder named after it	Sutinwan huk qillqaqman sapa kuti
 #. checkbox in a dialog box
 #, machine
-	Always turn on Speed Limiter on Mister Download Manager startup	Sapa kuti Mister Download Manager qallariptin Utqaylla Limitaqta k'umuykachiy
+	Always turn on Speed Limiter on SDM - Sudan Download Manager startup	Sapa kuti SDM - Sudan Download Manager qallariptin Utqaylla Limitaqta k'umuykachiy
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 #, machine
@@ -1065,7 +1065,7 @@
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	¿Cheqachu "{name}"ta Mister Download Manager uraykuchiykuna listamanta pichayta munanki?
+	Are you sure you want to delete "{name}" from SDM - Sudan Download Manager list of downloads?	¿Cheqachu "{name}"ta SDM - Sudan Download Manager uraykuchiykuna listamanta pichayta munanki?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1303,7 +1303,7 @@
 	Browser extension	Wamp'uqpa mast'ariynin
 #. text in extension.rs
 #, machine
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	Kay antañiqiqpiqa manaraqmi wamp'uqwan t'inkiy kachkanchu, chayrayku manaraqmi mayqin wamp'uqpas Mister Download Managerta aypayta atinchu.
+	Browser integration isn't set up on this computer, so no browser can reach SDM - Sudan Download Manager yet.	Kay antañiqiqpiqa manaraqmi wamp'uqwan t'inkiy kachkanchu, chayrayku manaraqmi mayqin wamp'uqpas SDM - Sudan Download Managerta aypayta atinchu.
 #. text in phonebrowser.rs
 #. the phone's browser's settings page's title
 #, machine
@@ -1572,7 +1572,7 @@
 	Choose columns to show	Rikuchinapaq columnakunata akllay
 #. text in langpick.rs
 #, machine
-	Choose the language Mister Download Manager shows its windows in:	Akllay imayna rimay simipi Mister Download Manager qhawachinqa ventanankunata:
+	Choose the language SDM - Sudan Download Manager shows its windows in:	Akllay imayna rimay simipi SDM - Sudan Download Manager qhawachinqa ventanankunata:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 #, machine
@@ -2422,7 +2422,7 @@
 #, machine
 	Downloads complete	Uraykachiykuna tukusqa
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what SDM - Sudan Download Manager is
 #, machine
 	Downloads files, videos and torrents	Khipukunata, videokunata chaymanta torrentkunata uraykachin
 #. message or event log entry in the main window
@@ -2652,7 +2652,7 @@
 	Exit	Lluqsiy
 #. checkbox in a download's progress window; checkbox in the Scheduler window
 #, machine
-	Exit Mister Download Manager when done	Mister Download Manager lloqsiy tukusqa kaqtin
+	Exit SDM - Sudan Download Manager when done	SDM - Sudan Download Manager lloqsiy tukusqa kaqtin
 #. text in the Checksum window
 #, machine
 	Expected checksum (MD5, SHA-1, SHA-256, SHA-512 or CRC32):	Suyasqa checksum (MD5, SHA-1, SHA-256, SHA-512 utaq CRC32):
@@ -3069,7 +3069,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	Mayqin appmanta, t'inkita rakiy kaqta akllay Mister Download Manager.
+	From any app, Share a link and choose SDM - Sudan Download Manager.	Mayqin appmanta, t'inkita rakiy kaqta akllay SDM - Sudan Download Manager.
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 #, machine
@@ -3332,7 +3332,7 @@
 	History	Ñawpaq rikusqakuna
 #. text in the Options window
 #, machine
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	Altta ñit'iy t'inkita ñit'ispa, wamp'uq chayta uraykachinanpaq Mister Download Managerpa rantinpi.
+	Hold Alt while clicking a link to let the browser download it instead of SDM - Sudan Download Manager.	Altta ñit'iy t'inkita ñit'ispa, wamp'uq chayta uraykachinanpaq SDM - Sudan Download Managerpa rantinpi.
 #. text in phonebrowser.rs
 #. the phone's browser: a button, the home page
 #, machine
@@ -3400,7 +3400,7 @@
 	Hungary	Hungría
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	Mister Download Managerwanmi uraykachini: utqaylla, qullqinnaq, hinaspapas qanpa riqsisqayki uraykachiy kamachiq hinam rikch'akun. {link}
+	I download with SDM - Sudan Download Manager: fast, free, and it looks like the download manager you already know. {link}	SDM - Sudan Download Managerwanmi uraykachini: utqaylla, qullqinnaq, hinaspapas qanpa riqsisqayki uraykachiy kamachiq hinam rikch'akun. {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3416,9 +3416,9 @@
 #, machine
 	If it can't be reached, use the system's DNS	Mana aypay atiq kaptinqa, sistemapa DNS nisqanta llamk'achiy
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps SDM - Sudan Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Sichus macOS huk appkunamanta willayta chaskiyta tapusunki, saqillay. Utarí Mister Download Managerta System Settings → Privacy & Security → Full Disk Access nisqapi kicharichiy. Chaymanta «K'uchuchay» nisqata ñit'iy.
+	If macOS asks whether it may access data from other apps, allow it. Or turn on SDM - Sudan Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Sichus macOS huk appkunamanta willayta chaskiyta tapusunki, saqillay. Utarí SDM - Sudan Download Managerta System Settings → Privacy & Security → Full Disk Access nisqapi kicharichiy. Chaymanta «K'uchuchay» nisqata ñit'iy.
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -3438,7 +3438,7 @@
 #, machine
 	In a queue	Huk siq'ipi
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with SDM - Sudan Download Manager"
 #, machine
 	In Android's settings: Open by default	Androidpa akllanakunapi: Ñawpaqmanta kichariy
 #. text in phoneoptions.rs
@@ -3837,7 +3837,7 @@
 	Latvia	Letonia
 #. text in the Options window
 #, machine
-	Launch Mister Download Manager on startup	Mister Download Managerta qallariypi kicharichiy
+	Launch SDM - Sudan Download Manager on startup	SDM - Sudan Download Managerta qallariypi kicharichiy
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3909,7 +3909,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	Siqa {line}: Mister Download Managerqa {name}ta kikin churan
+	Line {line}: SDM - Sudan Download Manager sets {name} itself	Siqa {line}: SDM - Sudan Download Managerqa {name}ta kikin churan
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -4062,11 +4062,11 @@
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
 #, machine
-	macOS keeps Mister Download Manager out of a browser's folder.	macOS Mister Download Managerta huk wamp'uqpa khipu waqaychananmanta hark'an.
+	macOS keeps SDM - Sudan Download Manager out of a browser's folder.	macOS SDM - Sudan Download Managerta huk wamp'uqpa khipu waqaychananmanta hark'an.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
 #, machine
-	macOS keeps Mister Download Manager out of {browser}'s folder.	macOS Mister Download Managerta {browser}pa khipu waqaychananmanta hark'an.
+	macOS keeps SDM - Sudan Download Manager out of {browser}'s folder.	macOS SDM - Sudan Download Managerta {browser}pa khipu waqaychananmanta hark'an.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4336,67 +4336,67 @@
 	Missing	Pisi
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
-	Mister Download Manager	Mister Download Manager
+	SDM - Sudan Download Manager	SDM - Sudan Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
 #, machine
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Mister Download Manager mana ventanan kichayta atinchu: kay sistimapi {libraries} illan.
+	SDM - Sudan Download Manager can't open its window: this system lacks {libraries}.	SDM - Sudan Download Manager mana ventanan kichayta atinchu: kay sistimapi {libraries} illan.
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
 #, machine
-	Mister Download Manager closed unexpectedly	Mister Download Manager mana suyasqallamanta wichq'akuran
+	SDM - Sudan Download Manager closed unexpectedly	SDM - Sudan Download Manager mana suyasqallamanta wichq'akuran
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Mister Download Manager mana suyasqachu tukurqan ñawpaq kutipi. Willayta kachayqa allichayta yanapan: GitHubpa formulario ninta kicharin, hunt'asqa, chaymanta chayman kachanki.
+	SDM - Sudan Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	SDM - Sudan Download Manager mana suyasqachu tukurqan ñawpaq kutipi. Willayta kachayqa allichayta yanapan: GitHubpa formulario ninta kicharin, hunt'asqa, chaymanta chayman kachanki.
 #. text in the Options window
 #. window title: the Options window
 #, machine
-	Mister Download Manager Configuration	Mister Download Manager Allichay
+	SDM - Sudan Download Manager Configuration	SDM - Sudan Download Manager Allichay
 #. text in crashui.rs
 #, machine
-	Mister Download Manager crash report	Mister Download Manager sasachakuy willakuy
+	SDM - Sudan Download Manager crash report	SDM - Sudan Download Manager sasachakuy willakuy
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
 #, machine
-	Mister Download Manager hit an internal error	Mister Download Manager huk ukhu pantayta tariran
+	SDM - Sudan Download Manager hit an internal error	SDM - Sudan Download Manager huk ukhu pantayta tariran
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
 #, machine
-	Mister Download Manager is downloading	Mister Download Manager uraykachichkan
+	SDM - Sudan Download Manager is downloading	SDM - Sudan Download Manager uraykachichkan
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
-	Mister Download Manager is running the queue "{queue}"	Mister Download Manager "{queue}" siq'ita purichishan
+	SDM - Sudan Download Manager is running the queue "{queue}"	SDM - Sudan Download Manager "{queue}" siq'ita purichishan
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Mister Download Manager tukuy ventanakunata chaypi rikuchin. Qhawana → Simi qhipaman hukmanchanqa.
+	SDM - Sudan Download Manager shows every window in it. View → Language changes it later.	SDM - Sudan Download Manager tukuy ventanakunata chaypi rikuchin. Qhawana → Simi qhipaman hukmanchanqa.
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
 #, machine
-	Mister Download Manager stopped responding	Mister Download Manager manaña kutichinñachu
+	SDM - Sudan Download Manager stopped responding	SDM - Sudan Download Manager manaña kutichinñachu
 #. text in crashui.rs
 #, machine
-	Mister Download Manager stopped responding for a while	Mister Download Manager pisita manaña kutichinñachu
+	SDM - Sudan Download Manager stopped responding for a while	SDM - Sudan Download Manager pisita manaña kutichinñachu
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Mister Download Manager sapa t'inkinakuyta chiqap willañiqiman qillqan\n(huk pisi willañiqi chaypa manyanpi), chayrayku mana pisichay\nkaru willañiqiwan nitaq huñunakuywanpas pisichay kanchu.
+	SDM - Sudan Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	SDM - Sudan Download Manager sapa t'inkinakuyta chiqap willañiqiman qillqan\n(huk pisi willañiqi chaypa manyanpi), chayrayku mana pisichay\nkaru willañiqiwan nitaq huñunakuywanpas pisichay kanchu.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager {version} is available (released {date}).	Mister Download Manager {version} kachkan (lluqsisqa {date}).
+	SDM - Sudan Download Manager {version} is available (released {date}).	SDM - Sudan Download Manager {version} kachkan (lluqsisqa {date}).
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager's own copy, version {version}	Mister Download Managerpa kikin churaynin, {version} laya
+	SDM - Sudan Download Manager's own copy, version {version}	SDM - Sudan Download Managerpa kikin churaynin, {version} laya
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
 #, machine
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Mister Download Managerpa X11 ventananpaq {libraries} kachun, chaytaq kay sistimapi illan: Waylandpi kichakunqa, chaypiqa menunkuna sutinkunamanta karupi kichakuyta atinqaku.
+	SDM - Sudan Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	SDM - Sudan Download Managerpa X11 ventananpaq {libraries} kachun, chaytaq kay sistimapi illan: Waylandpi kichakunqa, chaypiqa menunkuna sutinkunamanta karupi kichakuyta atinqaku.
 #. text in the Scheduler window
 #. Monday, as short as a calendar's column head (two letters in English)
 #, machine
@@ -5303,14 +5303,14 @@
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	T'inkikunata Mister Download Managerwan kichariy
+	Open links with SDM - Sudan Download Manager	T'inkikunata SDM - Sudan Download Managerwan kichariy
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	Magnet t'inkikunata hinaspa .torrent willaykunata Mister Download Managerwan kichay
+	Open magnet links and .torrent files with SDM - Sudan Download Manager	Magnet t'inkikunata hinaspa .torrent willaykunata SDM - Sudan Download Managerwan kichay
 #. text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	Mister Download Managerta kichay
+	Open SDM - Sudan Download Manager	SDM - Sudan Download Managerta kichay
 #. text in extension.rs
 #. step 2 of turning on the Safari extension; Cmd is the Command key
 #, machine
@@ -5439,7 +5439,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Mister Download Managerwan tupay
+	Pair with SDM - Sudan Download Manager	SDM - Sudan Download Managerwan tupay
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -6233,7 +6233,7 @@
 	Select or unselect the download with the dotted outline	Chupichasqa siq'iwan uraykuchiyta akllay utaq mana akllaychu
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	Mister Download Manager ruwaykunapaq takikunata akllay
+	Select sounds for SDM - Sudan Download Manager events	SDM - Sudan Download Manager ruwaykunapaq takikunata akllay
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	Cajapi kaq uraykuchiykunata akllay
@@ -6375,7 +6375,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	Mayqin appmantapas Mister Download Managerman huk t'inkita rakiy, utaq kopyaspa T'inkita yapayta ñit'iy.
+	Share a link to SDM - Sudan Download Manager from any app, or copy it and tap Add link.	Mayqin appmantapas SDM - Sudan Download Managerman huk t'inkita rakiy, utaq kopyaspa T'inkita yapayta ñit'iy.
 #. text in phonebrowser.rs
 #. the phone's browser: a link's long-press sheet: share its address
 #, machine
@@ -6388,7 +6388,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	T'inkita (utaq p'anqata) rakiy hinaspa Mister Download Manager akllay. Utaq kopyay, appta kichay hinaspa T'inkita yapayta ñit'iy.
+	Share the link (or the page) and choose SDM - Sudan Download Manager. Or copy it, open the app and tap Add link.	T'inkita (utaq p'anqata) rakiy hinaspa SDM - Sudan Download Manager akllay. Utaq kopyay, appta kichay hinaspa T'inkita yapayta ñit'iy.
 #. text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -6852,7 +6852,7 @@
 	Start download at	Kachayta qallariy kaypi
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	Kachayta qallariy Mister Download Manager qallariptin
+	Start download on SDM - Sudan Download Manager startup	Kachayta qallariy SDM - Sudan Download Manager qallariptin
 #. checkbox in the Options window
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	Kachayta qallariy "Kachay Willañiqi Willay" dialogota rikuchispa
@@ -6905,7 +6905,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	Antaqa computadorawan qallarisqa, pisichasqa qallarin: kaypi mana willay k'iti kachkanchu chayta rikuchinapaq.
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch SDM - Sudan Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	Antaqa computadorawan qallarisqa, willay k'itipi suyachkan.
 #. message or event log entry in the main window
@@ -7273,11 +7273,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	Wamp'uqkuna Mister Download Managerta tarinku
+	The browsers can find SDM - Sudan Download Manager	Wamp'uqkuna SDM - Sudan Download Managerta tarinku
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Wamp'uqkuna allin kaqmanta ñawpaqta chayta ñawirinku, hinaspataq Mister Download Managerpa huk kaqninman utaq chinkasqa kaqman pusan. «Wakichiy» nisqaqa yupayniykipaq kikin qillqasqa ñanta qusunki, chayta wamp'uqkuna ñawpaqta ñawirinku.
+	The browsers read it before the right one, and it leads to another copy of SDM - Sudan Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Wamp'uqkuna allin kaqmanta ñawpaqta chayta ñawirinku, hinaspataq SDM - Sudan Download Managerpa huk kaqninman utaq chinkasqa kaqman pusan. «Wakichiy» nisqaqa yupayniykipaq kikin qillqasqa ñanta qusunki, chayta wamp'uqkuna ñawpaqta ñawirinku.
 #. text in the Options window
 #. Options → Remote → Status: the settings were changed; they apply on OK
 #, machine
@@ -7308,7 +7308,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	Antañiqiqqa huk minututa ñawpaqta rikch'arichisqa kanqa qallariy pacha manaraq chayamuchkaptin, chaymanta rikch'arisqa kanqa siq'i purichkaptin. Mister Download Manager purichkasqa kanan (willay patapi suyayta atin).
+	The computer is woken a minute before the start time and kept awake while the queue runs. SDM - Sudan Download Manager has to be running (it can wait in the notification area).	Antañiqiqqa huk minututa ñawpaqta rikch'arichisqa kanqa qallariy pacha manaraq chayamuchkaptin, chaymanta rikch'arisqa kanqa siq'i purichkaptin. SDM - Sudan Download Manager purichkasqa kanan (willay patapi suyayta atin).
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -7593,7 +7593,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	Akllasqa uraykachiyqa manaraq hunt'asqachu. ¿Mister Download Manager uraykachiykunapa siq'imanta chayta chinkachiyta munankichu?
+	The selected download is not complete. Are you sure you want to delete\nit from SDM - Sudan Download Manager list of downloads?	Akllasqa uraykachiyqa manaraq hunt'asqachu. ¿SDM - Sudan Download Manager uraykachiykunapa siq'imanta chayta chinkachiyta munankichu?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	Akllasqa allin kayqa manaña kanchu. Huk allin kayta akllay.
@@ -7887,7 +7887,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	Kay uraykachiyqa p'anqallanpa ruwasqanmi, hinallataq Mister Download Managerman mana qusqachu kanman.
+	This download is made by the page itself, and can't be handed to SDM - Sudan Download Manager.	Kay uraykachiyqa p'anqallanpa ruwasqanmi, hinallataq SDM - Sudan Download Managerman mana qusqachu kanman.
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -7935,7 +7935,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	Kay Google Drive khipu qillqanaman yaykunayki tiyan: Googleman yaykuy qhawayniykipi, chaymanta khipu qillqanapa t'inkinta paña ñit'iy chaypi, hinaspa Mister Download Managerwan Uraykachiyta akllay.
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with SDM - Sudan Download Manager.	Kay Google Drive khipu qillqanaman yaykunayki tiyan: Googleman yaykuy qhawayniykipi, chaymanta khipu qillqanapa t'inkinta paña ñit'iy chaypi, hinaspa SDM - Sudan Download Managerwan Uraykachiyta akllay.
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -8050,7 +8050,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Kay Mister Download Managerpa Google Playmanta kaqnin, {site}manta mana uraykachinchu.
+	This version of SDM - Sudan Download Manager, from Google Play, doesn't download from {site}.	Kay SDM - Sudan Download Managerpa Google Playmanta kaqnin, {site}manta mana uraykachinchu.
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	kay versionpa yanapaqninkuna appwan kanku chaywanpas musuqyachisqa kanku
@@ -8299,7 +8299,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	"Mister Download Manager" nisqata atiyachiy hinaspa llapa web wasikunapi saqiy.
+	Turn on "SDM - Sudan Download Manager" and allow it on all websites.	"SDM - Sudan Download Manager" nisqata atiyachiy hinaspa llapa web wasikunapi saqiy.
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -8459,7 +8459,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	Chaykama, mayqin wampunamantapas Mister Download Managerman huk tupaqta rak'iy, utaq kopyay hinaspa «Tupaqta yapay» nisqata ñit'iy.
+	Until then, share a link from any browser to SDM - Sudan Download Manager, or copy it and tap Add link.	Chaykama, mayqin wampunamantapas SDM - Sudan Download Managerman huk tupaqta rak'iy, utaq kopyay hinaspa «Tupaqta yapay» nisqata ñit'iy.
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -8889,7 +8889,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	Mister Download Managerman allin hamuy
+	Welcome to SDM - Sudan Download Manager	SDM - Sudan Download Managerman allin hamuy
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -8960,9 +8960,9 @@
 #, machine
 	Windows refused	Windows-qa mana munanchu
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with SDM - Sudan Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Windowsqa magnet khipukunata utaq .torrent khipukunata {apps}wan kichachkanraq, Windowspa «Default apps» nisqapi akllasqa, maypi qanlla hukman t'ikrayta atinki. Kunanqa «Settings» chayman kichakun: MAGNET chaymanta .torrentpaq Mister Download Managerta akllay.
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick SDM - Sudan Download Manager for MAGNET and .torrent.	Windowsqa magnet khipukunata utaq .torrent khipukunata {apps}wan kichachkanraq, Windowspa «Default apps» nisqapi akllasqa, maypi qanlla hukman t'ikrayta atinki. Kunanqa «Settings» chayman kichakun: MAGNET chaymanta .torrentpaq SDM - Sudan Download Managerta akllay.
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -9031,7 +9031,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	Mister Download Manager ({version})pa qhipa versionninta charinki.
+	You have the latest version of SDM - Sudan Download Manager ({version}).	SDM - Sudan Download Manager ({version})pa qhipa versionninta charinki.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -9547,7 +9547,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, Mister Download Managerpa kikin khipun
+	{runtime}, SDM - Sudan Download Manager's own copy	{runtime}, SDM - Sudan Download Managerpa kikin khipun
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -9776,9 +9776,9 @@ column	Transfer rate	Chimpachiy tupu
 #, machine
 column	Upload speed	Kachasqa utqay
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	Videokunapa listan: Mister Download Managerpi akllay
+extension	A list of videos: choose them in SDM - Sudan Download Manager	Videokunapa listan: SDM - Sudan Download Managerpi akllay
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -9796,7 +9796,7 @@ extension	Added to MDM	MDMman yapasqa
 #, machine
 extension	Added to the queue	Churanaman yapasqa
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	Tukuy
@@ -9806,9 +9806,9 @@ extension	All	Tukuy
 #, machine
 extension	All qualities and subtitles...	Tukuy kachiyninkuna chaymanta rimay qillqakuna...
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	Huk Mister Download Manager (huk sirwiq)
+extension	Another SDM - Sudan Download Manager (a server)	Huk SDM - Sudan Download Manager (huk sirwiq)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -9830,7 +9830,7 @@ extension	best	aswan allin
 #, machine
 extension	Browser extension	Wampunapaq k'askaq
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in SDM - Sudan Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	Butun allinchanakuna...
@@ -9839,13 +9839,13 @@ extension	Button settings...	Butun allinchanakuna...
 #, machine
 extension	can't be saved	mana waqaychay atikunchu
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	Mister Download Manager nisqaman mana chayanichu
+extension	Can't reach SDM - Sudan Download Manager	SDM - Sudan Download Manager nisqaman mana chayanichu
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the other SDM - Sudan Download Manager (a server) doesn't answer; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	Mister Download Manager nisqaman {server} nisqapi mana chayanichu
+extension	Can't reach the SDM - Sudan Download Manager at {server}	SDM - Sudan Download Manager nisqaman {server} nisqapi mana chayanichu
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -9855,19 +9855,19 @@ extension	Can't tell which video this is: open its own page and try there	Mayqin
 #, machine
 extension	Cancel	Sayachiy
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the other SDM - Sudan Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	Qhawariy purichkasqanta, chaymanta kay wamp'uq kachayninta chaskisqanta (Kamachikuna → Uraykachiykunata kachay → Kichariy).
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	Pichay
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	Tukusqa uraykachiykunata pichay
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	¿Tukusqa uraykachiykunata pichayta munankichu?
 #. text in the browser extension
@@ -9879,29 +9879,29 @@ extension	Codec	Codec
 #, machine
 extension	Connected	Tupusqa
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	Mister Download Managerwan t'inkisqa
+extension	Connected to SDM - Sudan Download Manager	SDM - Sudan Download Managerwan t'inkisqa
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name SDM - Sudan Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	Mister Download Manager {version}wan t'inkisqa
+extension	Connected to SDM - Sudan Download Manager {version}	SDM - Sudan Download Manager {version}wan t'inkisqa
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	Tupusqa · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	{file} khipu k’askachisqa. Huk khipu waqaychanaman, rimanakuykunaman utaq willakuykunaman k’askachiy.
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	Khiputa k’askachiy
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	Tupayta k’askachiy
 #. text in the browser extension
@@ -9909,21 +9909,21 @@ extension	Copy link	Tupayta k’askachiy
 #, machine
 extension	Could not look it up	Mana maskhayta atirqanchu
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	Pichay
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	Khiputa pichay...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	¿Khiputa pichayta munankichu?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	Tukusqa
 #. text in the browser extension
@@ -9936,13 +9936,13 @@ extension	Download	Urhuy
 #, machine
 extension	Download a part from here...	Huk rakita kaymanta uraykachiy...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	Huk kutita uraykachiy
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	Tukuy t'inkikunata Mister Download Managerwan uraykachiy
+extension	Download all links with SDM - Sudan Download Manager	Tukuy t'inkikunata SDM - Sudan Download Managerwan uraykachiy
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -9952,9 +9952,9 @@ extension	Download best	Allin kaqta uraykachiy
 #, machine
 extension	Download button over videos	Videokunapa hawanpi uraykachiy ñit'ina
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	Akllasqa t'inkikunata Mister Download Managerwan uraykachiy
+extension	Download selected links with SDM - Sudan Download Manager	Akllasqa t'inkikunata SDM - Sudan Download Managerwan uraykachiy
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -9964,15 +9964,15 @@ extension	Download the best quality	Aswan allin k'apakchayta uraykachiy
 #, machine
 extension	Download video	Wiqawta uqhariy
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	Mister Download Managerwan uraykachay
+extension	Download with SDM - Sudan Download Manager	SDM - Sudan Download Managerwan uraykachay
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	{what} uraykachiy
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	{file} khiputa huk kutita uraykachichkan
 #. text in the browser extension
@@ -9981,7 +9981,7 @@ extension	Downloading {file} again	{file} khiputa huk kutita uraykachichkan
 #, machine
 extension	Downloading: {count}	Uraykachichkan: {count}
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of SDM - Sudan Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	Uraykachiykuna
 #. text in the browser extension
@@ -10002,16 +10002,16 @@ extension	Drag the dots to move it to another corner, or outside the video	Chunk
 #, machine
 extension	Enter its https:// address.	Chaypa https:// tiyananta qillqay.
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	Pantay
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	Pantay: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	Khipu pichasqa utaq maymanpas astasqa
 #. text in the browser extension
@@ -10027,7 +10027,7 @@ extension	Find images	Imágenkunata maskay
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	Kay paginapa imágenkunata aswan hatun sayayninpi maskay, chaymanta munayniykikunata Link grabber nisqaman kachay.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	Tukusqa uraykachiykuna pichasqa
 #. text in the browser extension
@@ -10039,9 +10039,9 @@ extension	Forget	Qunqay
 #, machine
 extension	Get MDM	MDMta tariy
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	Mister Download Managerman uraykachaykunata qun.
+extension	Hands downloads from the browser to SDM - Sudan Download Manager.	SDM - Sudan Download Managerman uraykachaykunata qun.
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -10079,9 +10079,9 @@ extension	It didn't work. Try again.	Mana llamk'arqanchu. Kutiyta yalliy.
 #, machine
 extension	It shows no code now: click Pair a device there first.	Kunanqa mana mayt'u kachkanchu: ñawpaqta chaypi "Pair a device" nisqata ñit'iy.
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with SDM - Sudan Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	Huk torrent kachkan, chaymanta «Open magnet links and .torrent files with Mister Download Manager» nisqa Torrent akllanakunapi wañuchisqa kachkan.
+extension	It's a torrent, and Open magnet links and .torrent files with SDM - Sudan Download Manager is off in Torrent settings.	Huk torrent kachkan, chaymanta «Open magnet links and .torrent files with SDM - Sudan Download Manager» nisqa Torrent akllanakunapi wañuchisqa kachkan.
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -10091,7 +10091,7 @@ extension	It's smaller than the minimum size in Options → File types.	Aswanan 
 #, machine
 extension	Its address is in Options → File types, addresses left to the browser.	Chiqanchayninqa Akllanakuna → Archivo rikch'aqkuna, chiqanchaykuna wamp'unapaq saqesqa nisqapi kachkan.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	Khipunqa manaña chay waqaychasqa kasqanpi kanchu (astasqa utaq pichasqa).
 #. text in the browser extension
@@ -10103,11 +10103,11 @@ extension	Its site is in Options → File types, sites left to the browser.	K'it
 #, machine
 extension	Its type isn't in Options → File types.	Rikch'ayninqa manam Akllanakuna → Archivo rikch'aqkuna nisqapi kachkanchu.
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	kunanllaraq
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in SDM - Sudan Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	Akllanakunapi huk kamachiywan wamp’uqman saqisqa
 #. text in the browser extension
@@ -10116,7 +10116,7 @@ extension	Left to the browser by a rule in Options	Akllanakunapi huk kamachiywan
 #, machine
 extension	Left to the browser: {name}	Wamp'unapaq saqesqa: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	Tupay k’askachisqa
 #. text in the browser extension
@@ -10146,7 +10146,7 @@ extension	Links sent: {sent}, {left} left out	Kachasqa t'inkikuna: {sent}, {left
 #, machine
 extension	Live	Kawsay
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	Uraykachinakunata maskachkan...
@@ -10167,64 +10167,64 @@ extension	MDM didn't answer	MDM mana kutichirqanchu
 #, machine
 extension	Media on this page	Kay p'anqapi willakuykuna
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	SDM - Sudan Download Manager	SDM - Sudan Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Mister Download Manager manam pachapi kutichirqanchu. Huk kutita ruway.
+extension	SDM - Sudan Download Manager didn't answer in time. Try again.	SDM - Sudan Download Manager manam pachapi kutichirqanchu. Huk kutita ruway.
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Mister Download Manager manam pachapi qallarirqanchu
+extension	SDM - Sudan Download Manager didn't start in time	SDM - Sudan Download Manager manam pachapi qallarirqanchu
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Mister Download Manager manam kay k'askachisqata chaskinchu
+extension	SDM - Sudan Download Manager doesn't accept this copy of the extension	SDM - Sudan Download Manager manam kay k'askachisqata chaskinchu
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Mister Download Managerqa huk videokunawan llamk'achkan
+extension	SDM - Sudan Download Manager is busy with other videos	SDM - Sudan Download Managerqa huk videokunawan llamk'achkan
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Mister Download Manager llamk'achkan. Kutichiyta munachkan...
+extension	SDM - Sudan Download Manager is busy. Trying again...	SDM - Sudan Download Manager llamk'achkan. Kutichiyta munachkan...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Mister Download Manager manam churasqachu kachkan icha manam qallarirqanchu
+extension	SDM - Sudan Download Manager isn't installed or didn't start	SDM - Sudan Download Manager manam churasqachu kachkan icha manam qallarirqanchu
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Mister Download Manager manam churasqachu kachkan, icha wamp'uqwan t'inkisqan manam ruwasqachu kachkan
+extension	SDM - Sudan Download Manager isn't installed, or its browser integration isn't set up	SDM - Sudan Download Manager manam churasqachu kachkan, icha wamp'uqwan t'inkisqan manam ruwasqachu kachkan
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Mister Download Manager manam purichkanchu
+extension	SDM - Sudan Download Manager isn't running	SDM - Sudan Download Manager manam purichkanchu
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Mister Download Manager manam purichkanchu.
+extension	SDM - Sudan Download Manager isn't running.	SDM - Sudan Download Manager manam purichkanchu.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	Mister Download Manager kay videopaq yt-dlp nisqata necesitan
+extension	SDM - Sudan Download Manager needs yt-dlp for this video	SDM - Sudan Download Manager kay videopaq yt-dlp nisqata necesitan
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Mister Download Manager chaymanta kay wamp'uqpa kikin proxywanmi uraykachin. Wamp'uq huk kutillatam saqiyta mañakun; kayta wañuchispaqa chayta kutichinmi.
+extension	SDM - Sudan Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	SDM - Sudan Download Manager chaymanta kay wamp'uqpa kikin proxywanmi uraykachin. Wamp'uq huk kutillatam saqiyta mañakun; kayta wañuchispaqa chayta kutichinmi.
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Mister Download Manager chaymanta kay wamp'uqpa kaqlla proxywan uraykachin. Kay mana kachkaspaqa, extensión mana wamp'uqpa proxyninta ñawinchanchu.
+extension	SDM - Sudan Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	SDM - Sudan Download Manager chaymanta kay wamp'uqpa kaqlla proxywan uraykachin. Kay mana kachkaspaqa, extensión mana wamp'uqpa proxyninta ñawinchanchu.
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	Aswan ruwaykuna
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	{file} khipupaq aswan ruwaykuna
 #. text in the browser extension
@@ -10250,11 +10250,11 @@ extension	Never take downloads from {site}	Manam {site}manta uraykachiykunata ha
 #, machine
 extension	No capturable links ({left} left out)	Mana hap'ina t'inkikuna ({left} saqisqa)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	Manam kanchu uraykachiypa sutinpi utaq tupunpi «{words}» nisqa.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	Manaraq kanchu uraykachiykuna
 #. text in the browser extension
@@ -10278,7 +10278,7 @@ extension	Not connected	Mana tupusqa
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	Mana chayasqa. Kay wampunapi huk kutita chay tiyananta kichay hinaspa chaypa chawpinchayninata chaskiy, chaymanta kutiyta yalliy.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	Manam imapas tupan
 #. text in the browser extension
@@ -10286,7 +10286,7 @@ extension	Nothing matches	Manam imapas tupan
 #, machine
 extension	Off on this site	Kay tiyaypi wañuchisqa
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	Kichariy
 #. text in the browser extension
@@ -10298,13 +10298,13 @@ extension	Open it	Kichay
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	Huk kutita chaypa tiyananta kichay hinaspa chaypa chawpinchayninata chaskiy, chaymanta huk mayt'uta chaypa Options, Remote, Pair a device nisqamanta qillqay (utaq misterdownloadmanager-cli pair).
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another SDM - Sudan Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	Pachanpa qillqanta kichariy
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Mister Download Managerta kichay
+extension	Open SDM - Sudan Download Manager	SDM - Sudan Download Managerta kichay
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -10314,13 +10314,13 @@ extension	Open post	Kichariy qillqata
 #, machine
 extension	Open the post to download it	Qillqata kichariy uraykachinapaq
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	{file} khiputa kichariy
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens SDM - Sudan Download Manager's Options window; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	Mister Download Managerpa akllanakuna
+extension	Options in SDM - Sudan Download Manager	SDM - Sudan Download Managerpa akllanakuna
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -10343,20 +10343,20 @@ extension	Pair	Chawpinchay
 #, machine
 extension	Pairing code	Chawpinchay mayt'u
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	Samachiy
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	Ñawpaqta samachiy.
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	{file} samachiy
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	Samachisqa
 #. text in the browser extension
@@ -10384,7 +10384,7 @@ extension	Protected video	Amachasqa video
 #, machine
 extension	Put the button back in its corner	Ñit'inata k'uchunman kutichiy
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	Listamanta qichuy
 #. text in the browser extension
@@ -10392,11 +10392,11 @@ extension	Remove from list	Listamanta qichuy
 #, machine
 extension	Reset	Kutichiy
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	Qatiy
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	{file} qatiy
 #. text in the browser extension
@@ -10404,11 +10404,11 @@ extension	Resume {file}	{file} qatiy
 #, machine
 extension	Retry	Huk kutita maskay
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	Kallpachkan
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	Uraykachisqakunata maskay
 #. text in the browser extension
@@ -10424,12 +10424,12 @@ extension	Send downloads to	Ura-ch'aqaykunata kachay
 #, machine
 extension	Send to Link grabber	Link grabber nisqaman kachay
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	MDMman kachachkan...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	{server}man kachachkan
 #. text in the browser extension
@@ -10437,9 +10437,9 @@ extension	Sending to {server}	{server}man kachachkan
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	Link grabber nisqaman kachasqa: chaypi uraykachinapaq akllay.
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	Mister Download Manager nisqaman kachasqa
+extension	Sent to SDM - Sudan Download Manager	SDM - Sudan Download Manager nisqaman kachasqa
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -10449,26 +10449,26 @@ extension	Server not reached	Servidor mana chayasqa
 #, machine
 extension	Settings	Akllanakuna
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	Rakiy...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	Rikuchiy
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	Tukuy uraykachisqakunata rikuchiy
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	Khipuñiqipi rikuchiy
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	{file} khipuñiqipi rikuchiy
 #. text in the browser extension
@@ -10489,15 +10489,15 @@ extension	Smallest size, in pixels	Pikselkunapi aswan uchuy sayay
 #, machine
 extension	Smallest width, in pixels	Aswan aslla anchon, pixelkunapi
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	Kaypi uraykachinakunaykita rikunaykipaq qallariy.
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Mister Download Manager qallariy
+extension	Start SDM - Sudan Download Manager	SDM - Sudan Download Manager qallariy
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	Qallarin...
@@ -10510,15 +10510,15 @@ extension	Support MDM	MDM-ta yanapay
 #, machine
 extension	Take downloads from this browser	Kay wampunamanta urquykunata hap’iy
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	Kay uraykachinawan kunanqa manam imatapas ruwayta atinchu.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	Manam llamkarqanchu. Watiqmanta ruray.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	Chay uraykachina manañam listapichu.
 #. text in the browser extension
@@ -10530,9 +10530,9 @@ extension	The browser doesn't let add-ons read this page.	Navegador mana saqinch
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Chrome Web Storepa kamachikuyninkuna kay yapakuqta kay web wasipa videonkunamanta karunchan. Yanapana nin ima ruwayta atinki.
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	Mister Download Managerwan tinkiy mana llamk’arqanchu
+extension	The connection to SDM - Sudan Download Manager failed	SDM - Sudan Download Managerwan tinkiy mana llamk’arqanchu
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -10542,18 +10542,18 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	Qhipa uraykuchiyqa wamp'unapaq saqesqa karqa.
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when there are more downloads than it shows; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	{total}manta {shown} musuqkuna. Mister Download Manager tukuyta listachan.
+extension	The newest {shown} of {total}. SDM - Sudan Download Manager lists them all.	{total}manta {shown} musuqkuna. SDM - Sudan Download Manager tukuyta listachan.
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	{count} tukusqa uraykachinakuna listamanta lluqsinku. Khipunkuna kachkankupuni.
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when downloads go to another SDM - Sudan Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	Kaykunaqa {server}pi Mister Download Managerpa uraykachisqankunam. Chaypi khipunkunata kichay.
+extension	These are the downloads of the SDM - Sudan Download Manager at {server}. Open their files there.	Kaykunaqa {server}pi SDM - Sudan Download Managerpa uraykachisqankunam. Chaypi khipunkunata kichay.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -10563,7 +10563,7 @@ extension	This browser isn't ticked in Options → General.	Kay wamp'unaqa manam
 #, machine
 extension	This choice expired. Choose a quality again.	Kay akllaypa pachan tukurqan. Huk allin kayta akllay.
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the SDM - Sudan Download Manager on this computer
 #, machine
 extension	This computer	Kay antañiqiq
 #. text in the browser extension
@@ -10591,11 +10591,11 @@ extension	This page	Kay p'anqa
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	Kay p'anqapa video qhawachikuqnin videota pitikuna hina apamun, chayrayku willana ruway mana kanchu. Videota rikuchispa Videota uraykachiy butunta ñit'iy.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	Kay sistema manam chayta ruwayta atinchu.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	Kay versión manam kaypi uraykachisqankunata listachayta atinchu.
 #. text in the browser extension
@@ -10603,14 +10603,14 @@ extension	This version can't list its downloads here yet.	Kay versión manam kay
 #, machine
 extension	Turn on	Kichariy
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name SDM - Sudan Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Mister Download Manager musuqyachiy
+extension	Update SDM - Sudan Download Manager	SDM - Sudan Download Manager musuqyachiy
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	Mister Download Managerta musuqyachiy kay mast’ariy tukuy imata qunanta llamk’achinapaq
+extension	Update SDM - Sudan Download Manager to use everything this extension offers	SDM - Sudan Download Managerta musuqyachiy kay mast’ariy tukuy imata qunanta llamk’achinapaq
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -10624,13 +10624,13 @@ extension	Video	Video
 #, machine
 extension	Wait a moment, then try again.	Huk ratuta suyay, chaymanta kutiyta yalliy.
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	Suyachkan
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app has no downloads; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	Mister Download Managerwan uraykachisqayki kaypi rikhurin.
+extension	What you download with SDM - Sudan Download Manager shows up here.	SDM - Sudan Download Managerwan uraykachisqayki kaypi rikhurin.
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -10649,20 +10649,20 @@ extension	Wrong code.	Pantay mayt'u.
 #, machine
 extension	{count} downloading now	{count} kunan uraykachichkan
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{size}manta {done}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	{file} pichasqa
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	{file} listamanta qichusqa
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	{file} antañiqiqniykimanta pichasqa kanqa, chay uraykachinataq listamanta qichusqa kanqa. Kaytaqa manam kutichiyta atinchu.
 #. text in the browser extension
@@ -10670,7 +10670,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	{total} akllasqamanta {shown} kachkan
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	{time} qhipan
@@ -10797,7 +10797,7 @@ key	Up / Down	Up / Down
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	Mister Download Manager &manta
+menu	&About SDM - Sudan Download Manager	SDM - Sudan Download Manager &manta
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11239,7 +11239,7 @@ menu	Metro	Metro
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	Mister Download Manager &Qallariy P'anqa
+menu	SDM - Sudan Download Manager &Home Page	SDM - Sudan Download Manager &Qallariy P'anqa
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	Kuyuchiy/Sutinchay (Ctrl-M)
@@ -11390,7 +11390,7 @@ menu	Share...	Rakiy...
 menu	Show &drop target	&Chinkachina chimpapurana rikuchiy
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Mister Download Manager rikuchiy
+menu	Show SDM - Sudan Download Manager	SDM - Sudan Download Manager rikuchiy
 #. menu command in the main window
 #. View → Draw with: a greyed note; Mesa's software renderer (llvmpipe, keep the name) failed on this computer, so Windows' own software renderer (WARP, keep the name) draws
 #, machine

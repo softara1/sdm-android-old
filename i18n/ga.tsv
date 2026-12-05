@@ -1,4 +1,4 @@
-# Mister Download Manager in Irish (Gaeilge): tools/i18n/translate.py
+# SDM - Sudan Download Manager in Irish (Gaeilge): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	Gaeilge
@@ -31,7 +31,7 @@
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 #, machine
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	An bhfuil tú cinnte gur mian leat {n} íoslódáil a scriosadh ó liosta íoslódálacha Mister Download Manager?|An bhfuil tú cinnte gur mian leat na {n} íoslódálacha seo a scriosadh ó liosta íoslódálacha Mister Download Manager?|An bhfuil tú cinnte gur mian leat na {n} n-íoslódálacha seo a scriosadh ó liosta íoslódálacha Mister Download Manager?|An bhfuil tú cinnte gur mian leat na {n} n-íoslódálacha seo a scriosadh ó liosta íoslódálacha Mister Download Manager?|An bhfuil tú cinnte gur mian leat na {n} n-íoslódálacha seo a scriosadh ó liosta íoslódálacha Mister Download Manager?
+@plural	Are you sure you want to delete {n} download from SDM - Sudan Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from SDM - Sudan Download Manager list of downloads?	An bhfuil tú cinnte gur mian leat {n} íoslódáil a scriosadh ó liosta íoslódálacha SDM - Sudan Download Manager?|An bhfuil tú cinnte gur mian leat na {n} íoslódálacha seo a scriosadh ó liosta íoslódálacha SDM - Sudan Download Manager?|An bhfuil tú cinnte gur mian leat na {n} n-íoslódálacha seo a scriosadh ó liosta íoslódálacha SDM - Sudan Download Manager?|An bhfuil tú cinnte gur mian leat na {n} n-íoslódálacha seo a scriosadh ó liosta íoslódálacha SDM - Sudan Download Manager?|An bhfuil tú cinnte gur mian leat na {n} n-íoslódálacha seo a scriosadh ó liosta íoslódálacha SDM - Sudan Download Manager?
 #. count in the Add torrent window
 #. while a magnet link's file list is fetched; {n} = peers that answered
 #. {n} = a number (keep the braces as they are)
@@ -535,7 +535,7 @@
 	About	Maidir le
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	About Mister Download Manager	Maidir le Mister Download Manager
+	About SDM - Sudan Download Manager	Maidir le SDM - Sudan Download Manager
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -670,7 +670,7 @@
 #. window title in extension.rs
 #. title of the window that offers the browser extension
 #, machine
-	Add Mister Download Manager to your browser	Cuir Mister Download Manager le do bhrabhsálaí
+	Add SDM - Sudan Download Manager to your browser	Cuir SDM - Sudan Download Manager le do bhrabhsálaí
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 #, machine
@@ -938,7 +938,7 @@
 	Always into a folder named after it	I bhfillteán ainmnithe ina dhiaidh i gcónaí
 #. checkbox in a dialog box
 #, machine
-	Always turn on Speed Limiter on Mister Download Manager startup	Cuir Teorainn Luais ar siúl i gcónaí nuair a thosaíonn Mister Download Manager
+	Always turn on Speed Limiter on SDM - Sudan Download Manager startup	Cuir Teorainn Luais ar siúl i gcónaí nuair a thosaíonn SDM - Sudan Download Manager
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 #, machine
@@ -1065,7 +1065,7 @@
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	An bhfuil tú cinnte gur mian leat "{name}" a scriosadh ó liosta íoslódálacha Mister Download Manager?
+	Are you sure you want to delete "{name}" from SDM - Sudan Download Manager list of downloads?	An bhfuil tú cinnte gur mian leat "{name}" a scriosadh ó liosta íoslódálacha SDM - Sudan Download Manager?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1303,7 +1303,7 @@
 	Browser extension	Síneadh brabhsálaí
 #. text in extension.rs
 #, machine
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	Níl comhtháthú an bhrabhsálaí socraithe ar an ríomhaire seo, mar sin ní féidir le brabhsálaí ar bith Mister Download Manager a shroicheadh fós.
+	Browser integration isn't set up on this computer, so no browser can reach SDM - Sudan Download Manager yet.	Níl comhtháthú an bhrabhsálaí socraithe ar an ríomhaire seo, mar sin ní féidir le brabhsálaí ar bith SDM - Sudan Download Manager a shroicheadh fós.
 #. text in phonebrowser.rs
 #. the phone's browser's settings page's title
 #, machine
@@ -1572,7 +1572,7 @@
 	Choose columns to show	Roghnaigh colúin le taispeáint
 #. text in langpick.rs
 #, machine
-	Choose the language Mister Download Manager shows its windows in:	Roghnaigh an teanga ina dtaispeánann Mister Download Manager a fhuinneoga:
+	Choose the language SDM - Sudan Download Manager shows its windows in:	Roghnaigh an teanga ina dtaispeánann SDM - Sudan Download Manager a fhuinneoga:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 #, machine
@@ -2422,7 +2422,7 @@
 #, machine
 	Downloads complete	Íoslódálacha críochnaithe
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what SDM - Sudan Download Manager is
 #, machine
 	Downloads files, videos and torrents	Íoslódálann sé comhaid, físeáin agus torrents
 #. message or event log entry in the main window
@@ -2652,7 +2652,7 @@
 	Exit	Scoir
 #. checkbox in a download's progress window; checkbox in the Scheduler window
 #, machine
-	Exit Mister Download Manager when done	Scoir Mister Download Manager nuair a bheidh sé déanta
+	Exit SDM - Sudan Download Manager when done	Scoir SDM - Sudan Download Manager nuair a bheidh sé déanta
 #. text in the Checksum window
 #, machine
 	Expected checksum (MD5, SHA-1, SHA-256, SHA-512 or CRC32):	Seiceáilsuim ionchais (MD5, SHA-1, SHA-256, SHA-512 nó CRC32):
@@ -3069,7 +3069,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	Ó aip ar bith, Roinn nasc agus roghnaigh Mister Download Manager.
+	From any app, Share a link and choose SDM - Sudan Download Manager.	Ó aip ar bith, Roinn nasc agus roghnaigh SDM - Sudan Download Manager.
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 #, machine
@@ -3332,7 +3332,7 @@
 	History	Stair
 #. text in the Options window
 #, machine
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	Coinnigh Alt agus tú ag cliceáil ar nasc chun ligean don bhrabhsálaí é a íoslódáil in ionad Mister Download Manager.
+	Hold Alt while clicking a link to let the browser download it instead of SDM - Sudan Download Manager.	Coinnigh Alt agus tú ag cliceáil ar nasc chun ligean don bhrabhsálaí é a íoslódáil in ionad SDM - Sudan Download Manager.
 #. text in phonebrowser.rs
 #. the phone's browser: a button, the home page
 #, machine
@@ -3400,7 +3400,7 @@
 	Hungary	An Ungáir
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	Íoslódálaim le Mister Download Manager: tapa, saor in aisce, agus tá cuma air mar an bainisteoir íoslódála atá ar eolas agat cheana féin. {link}
+	I download with SDM - Sudan Download Manager: fast, free, and it looks like the download manager you already know. {link}	Íoslódálaim le SDM - Sudan Download Manager: tapa, saor in aisce, agus tá cuma air mar an bainisteoir íoslódála atá ar eolas agat cheana féin. {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3416,9 +3416,9 @@
 #, machine
 	If it can't be reached, use the system's DNS	Mura féidir é a bhaint amach, bain úsáid as DNS an chórais
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps SDM - Sudan Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Má iarrann macOS an féidir leis rochtain a fháil ar shonraí ó aipeanna eile, ceadaigh é. Nó cas ar Mister Download Manager i Socruithe an Chórais → Príobháideachas & Slándáil → Rochtain Iomlán Diosca. Ansin brúigh Socraigh é.
+	If macOS asks whether it may access data from other apps, allow it. Or turn on SDM - Sudan Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Má iarrann macOS an féidir leis rochtain a fháil ar shonraí ó aipeanna eile, ceadaigh é. Nó cas ar SDM - Sudan Download Manager i Socruithe an Chórais → Príobháideachas & Slándáil → Rochtain Iomlán Diosca. Ansin brúigh Socraigh é.
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -3438,7 +3438,7 @@
 #, machine
 	In a queue	I scuaine
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with SDM - Sudan Download Manager"
 #, machine
 	In Android's settings: Open by default	I socruithe Android: Oscail de réir réamhshocraithe
 #. text in phoneoptions.rs
@@ -3837,7 +3837,7 @@
 	Latvia	An Laitvia
 #. text in the Options window
 #, machine
-	Launch Mister Download Manager on startup	Seol Mister Download Manager ar thosú
+	Launch SDM - Sudan Download Manager on startup	Seol SDM - Sudan Download Manager ar thosú
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -3909,7 +3909,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	Líne {line}: socraíonn Mister Download Manager {name} féin
+	Line {line}: SDM - Sudan Download Manager sets {name} itself	Líne {line}: socraíonn SDM - Sudan Download Manager {name} féin
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -4062,11 +4062,11 @@
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
 #, machine
-	macOS keeps Mister Download Manager out of a browser's folder.	Coinníonn macOS Mister Download Manager amach as fillteán brabhsálaí.
+	macOS keeps SDM - Sudan Download Manager out of a browser's folder.	Coinníonn macOS SDM - Sudan Download Manager amach as fillteán brabhsálaí.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
 #, machine
-	macOS keeps Mister Download Manager out of {browser}'s folder.	Coinníonn macOS Mister Download Manager amach as fillteán {browser}.
+	macOS keeps SDM - Sudan Download Manager out of {browser}'s folder.	Coinníonn macOS SDM - Sudan Download Manager amach as fillteán {browser}.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4336,67 +4336,67 @@
 	Missing	In easnamh
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
-	Mister Download Manager	Mister Download Manager
+	SDM - Sudan Download Manager	SDM - Sudan Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
 #, machine
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Ní féidir le Mister Download Manager a fhuinneog a oscailt: tá {libraries} in easnamh ar an gcóras seo.
+	SDM - Sudan Download Manager can't open its window: this system lacks {libraries}.	Ní féidir le SDM - Sudan Download Manager a fhuinneog a oscailt: tá {libraries} in easnamh ar an gcóras seo.
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
 #, machine
-	Mister Download Manager closed unexpectedly	Dhún Mister Download Manager gan choinne
+	SDM - Sudan Download Manager closed unexpectedly	Dhún SDM - Sudan Download Manager gan choinne
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Dhún Mister Download Manager gan choinne an uair dheireanach. Cuidíonn an tuarascáil a sheoladh le é a shocrú: osclaíonn sé foirm GitHub, líonta isteach, agus seolann tú ann é.
+	SDM - Sudan Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Dhún SDM - Sudan Download Manager gan choinne an uair dheireanach. Cuidíonn an tuarascáil a sheoladh le é a shocrú: osclaíonn sé foirm GitHub, líonta isteach, agus seolann tú ann é.
 #. text in the Options window
 #. window title: the Options window
 #, machine
-	Mister Download Manager Configuration	Cumraíocht Mister Download Manager
+	SDM - Sudan Download Manager Configuration	Cumraíocht SDM - Sudan Download Manager
 #. text in crashui.rs
 #, machine
-	Mister Download Manager crash report	Tuarascáil tuairteála Mister Download Manager
+	SDM - Sudan Download Manager crash report	Tuarascáil tuairteála SDM - Sudan Download Manager
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
 #, machine
-	Mister Download Manager hit an internal error	Bhuail Mister Download Manager earráid inmheánach
+	SDM - Sudan Download Manager hit an internal error	Bhuail SDM - Sudan Download Manager earráid inmheánach
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
 #, machine
-	Mister Download Manager is downloading	Tá Mister Download Manager ag íoslódáil
+	SDM - Sudan Download Manager is downloading	Tá SDM - Sudan Download Manager ag íoslódáil
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
-	Mister Download Manager is running the queue "{queue}"	Tá Mister Download Manager ag rith an scuaine "{queue}"
+	SDM - Sudan Download Manager is running the queue "{queue}"	Tá SDM - Sudan Download Manager ag rith an scuaine "{queue}"
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Taispeánann Mister Download Manager gach fuinneog ann. Is féidir an teanga a athrú ar ball trí Amharc → Teanga.
+	SDM - Sudan Download Manager shows every window in it. View → Language changes it later.	Taispeánann SDM - Sudan Download Manager gach fuinneog ann. Is féidir an teanga a athrú ar ball trí Amharc → Teanga.
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
 #, machine
-	Mister Download Manager stopped responding	Stop Mister Download Manager ag freagairt
+	SDM - Sudan Download Manager stopped responding	Stop SDM - Sudan Download Manager ag freagairt
 #. text in crashui.rs
 #, machine
-	Mister Download Manager stopped responding for a while	Stop Mister Download Manager ag freagairt ar feadh tamaill
+	SDM - Sudan Download Manager stopped responding for a while	Stop SDM - Sudan Download Manager ag freagairt ar feadh tamaill
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Scríobhann Mister Download Manager gach nasc díreach isteach san\ngcomhad deiridh (comhad páirteach tanaí in aice leis), mar sin níl gá le\neolaire sealadach ná le céim cóimeála.
+	SDM - Sudan Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Scríobhann SDM - Sudan Download Manager gach nasc díreach isteach san\ngcomhad deiridh (comhad páirteach tanaí in aice leis), mar sin níl gá le\neolaire sealadach ná le céim cóimeála.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager {version} is available (released {date}).	Tá Mister Download Manager {version} ar fáil (eisithe {date}).
+	SDM - Sudan Download Manager {version} is available (released {date}).	Tá SDM - Sudan Download Manager {version} ar fáil (eisithe {date}).
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager's own copy, version {version}	Cóip Mister Download Manager féin, leagan {version}
+	SDM - Sudan Download Manager's own copy, version {version}	Cóip SDM - Sudan Download Manager féin, leagan {version}
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
 #, machine
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Teastaíonn {libraries} ó fhuinneog X11 Mister Download Manager, atá in easnamh ar an gcóras seo: osclaíonn sí ar Wayland ina ionad, áit a bhféadfadh a roghchláir oscailt ar shiúl óna dteidil.
+	SDM - Sudan Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Teastaíonn {libraries} ó fhuinneog X11 SDM - Sudan Download Manager, atá in easnamh ar an gcóras seo: osclaíonn sí ar Wayland ina ionad, áit a bhféadfadh a roghchláir oscailt ar shiúl óna dteidil.
 #. text in the Scheduler window
 #. Monday, as short as a calendar's column head (two letters in English)
 #, machine
@@ -5303,14 +5303,14 @@
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	Oscail naisc le Mister Download Manager
+	Open links with SDM - Sudan Download Manager	Oscail naisc le SDM - Sudan Download Manager
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	Oscail naisc mhaighnéadacha agus comhaid .torrent le Mister Download Manager
+	Open magnet links and .torrent files with SDM - Sudan Download Manager	Oscail naisc mhaighnéadacha agus comhaid .torrent le SDM - Sudan Download Manager
 #. text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	Oscail Mister Download Manager
+	Open SDM - Sudan Download Manager	Oscail SDM - Sudan Download Manager
 #. text in extension.rs
 #. step 2 of turning on the Safari extension; Cmd is the Command key
 #, machine
@@ -5439,7 +5439,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Péireáil le Mister Download Manager
+	Pair with SDM - Sudan Download Manager	Péireáil le SDM - Sudan Download Manager
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -6233,7 +6233,7 @@
 	Select or unselect the download with the dotted outline	Roghnaigh nó díroghnaigh an íoslódáil leis an imlíne poncaithe
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	Roghnaigh fuaimeanna d’imeachtaí Mister Download Manager
+	Select sounds for SDM - Sudan Download Manager events	Roghnaigh fuaimeanna d’imeachtaí SDM - Sudan Download Manager
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	Roghnaigh na híoslódálacha sa bhosca
@@ -6375,7 +6375,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	Roinn nasc chuig Mister Download Manager ó aip ar bith, nó cóipeáil é agus tapáil Cuir nasc leis.
+	Share a link to SDM - Sudan Download Manager from any app, or copy it and tap Add link.	Roinn nasc chuig SDM - Sudan Download Manager ó aip ar bith, nó cóipeáil é agus tapáil Cuir nasc leis.
 #. text in phonebrowser.rs
 #. the phone's browser: a link's long-press sheet: share its address
 #, machine
@@ -6388,7 +6388,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	Roinn an nasc (nó an leathanach) agus roghnaigh Mister Download Manager. Nó cóipeáil é, oscail an aip agus tapáil Cuir nasc leis.
+	Share the link (or the page) and choose SDM - Sudan Download Manager. Or copy it, open the app and tap Add link.	Roinn an nasc (nó an leathanach) agus roghnaigh SDM - Sudan Download Manager. Nó cóipeáil é, oscail an aip agus tapáil Cuir nasc leis.
 #. text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -6852,7 +6852,7 @@
 	Start download at	Tosaigh an íoslódáil ag
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	Tosaigh an íoslódáil nuair a thosaíonn Mister Download Manager
+	Start download on SDM - Sudan Download Manager startup	Tosaigh an íoslódáil nuair a thosaíonn SDM - Sudan Download Manager
 #. checkbox in the Options window
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	Tosaigh ag íoslódáil láithreach agus an dialóg “Eolas Comhaid Íoslódála” á thaispeáint
@@ -6905,7 +6905,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	Nuair a thosaítear leis an ríomhaire é, tosaíonn sé íoslaghdaithe: ní thaispeánann aon limistéar fógraí a dheilbhín anseo
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch SDM - Sudan Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	Nuair a thosaítear leis an ríomhaire é, fanann sé sa limistéar fógraí
 #. message or event log entry in the main window
@@ -7273,11 +7273,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	Is féidir leis na brabhsálaithe Mister Download Manager a aimsiú
+	The browsers can find SDM - Sudan Download Manager	Is féidir leis na brabhsálaithe SDM - Sudan Download Manager a aimsiú
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Léann na brabhsálaithe é roimh an gceann ceart, agus treoraíonn sé chuig cóip eile de Mister Download Manager nó chuig ceann atá imithe. Tugann Socraigh é iontráil dá chuid féin do do chuntas, a léann na brabhsálaithe ar dtús.
+	The browsers read it before the right one, and it leads to another copy of SDM - Sudan Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Léann na brabhsálaithe é roimh an gceann ceart, agus treoraíonn sé chuig cóip eile de SDM - Sudan Download Manager nó chuig ceann atá imithe. Tugann Socraigh é iontráil dá chuid féin do do chuntas, a léann na brabhsálaithe ar dtús.
 #. text in the Options window
 #. Options → Remote → Status: the settings were changed; they apply on OK
 #, machine
@@ -7308,7 +7308,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	Múisctear an ríomhaire nóiméad roimh an am tosaithe agus coinnítear ina dhúiseacht é fad a bhíonn an scuaine ag rith. Caithfidh Mister Download Manager a bheith ag rith (féadfaidh sé fanacht sa limistéar fógraí).
+	The computer is woken a minute before the start time and kept awake while the queue runs. SDM - Sudan Download Manager has to be running (it can wait in the notification area).	Múisctear an ríomhaire nóiméad roimh an am tosaithe agus coinnítear ina dhúiseacht é fad a bhíonn an scuaine ag rith. Caithfidh SDM - Sudan Download Manager a bheith ag rith (féadfaidh sé fanacht sa limistéar fógraí).
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -7593,7 +7593,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	Níl an íoslódáil roghnaithe críochnaithe. An bhfuil tú cinnte gur mian leat é a scriosadh\nó liosta íoslódálacha Mister Download Manager?
+	The selected download is not complete. Are you sure you want to delete\nit from SDM - Sudan Download Manager list of downloads?	Níl an íoslódáil roghnaithe críochnaithe. An bhfuil tú cinnte gur mian leat é a scriosadh\nó liosta íoslódálacha SDM - Sudan Download Manager?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	Níl an cháilíocht roghnaithe ar fáil a thuilleadh. Roghnaigh cáilíocht eile.
@@ -7887,7 +7887,7 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	Is é an leathanach féin a dhéanann an íoslódáil seo, agus ní féidir é a thabhairt do Mister Download Manager.
+	This download is made by the page itself, and can't be handed to SDM - Sudan Download Manager.	Is é an leathanach féin a dhéanann an íoslódáil seo, agus ní féidir é a thabhairt do SDM - Sudan Download Manager.
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -7935,7 +7935,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	Teastaíonn síniú isteach uait don fhillteán Google Drive seo: sínigh isteach chuig Google i do bhrabhsálaí, ansin deaschliceáil ar nasc an fhillteáin ansin agus roghnaigh Íoslódáil le Mister Download Manager.
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with SDM - Sudan Download Manager.	Teastaíonn síniú isteach uait don fhillteán Google Drive seo: sínigh isteach chuig Google i do bhrabhsálaí, ansin deaschliceáil ar nasc an fhillteáin ansin agus roghnaigh Íoslódáil le SDM - Sudan Download Manager.
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -8050,7 +8050,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Ní íoslódálann an leagan seo de Mister Download Manager, ó Google Play, ó {site}.
+	This version of SDM - Sudan Download Manager, from Google Play, doesn't download from {site}.	Ní íoslódálann an leagan seo de SDM - Sudan Download Manager, ó Google Play, ó {site}.
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	tagann cúntóirí an leagain seo leis an aip agus déantar iad a nuashonrú leis
@@ -8299,7 +8299,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	Cuir “Mister Download Manager” ar siúl agus ceadaigh ar gach suíomh gréasáin é.
+	Turn on "SDM - Sudan Download Manager" and allow it on all websites.	Cuir “SDM - Sudan Download Manager” ar siúl agus ceadaigh ar gach suíomh gréasáin é.
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -8459,7 +8459,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	Go dtí sin, roinn nasc ó aon bhrabhsálaí chuig Mister Download Manager, nó cóipeáil é agus tapáil Cuir nasc leis.
+	Until then, share a link from any browser to SDM - Sudan Download Manager, or copy it and tap Add link.	Go dtí sin, roinn nasc ó aon bhrabhsálaí chuig SDM - Sudan Download Manager, nó cóipeáil é agus tapáil Cuir nasc leis.
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -8889,7 +8889,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	Fáilte chuig Mister Download Manager
+	Welcome to SDM - Sudan Download Manager	Fáilte chuig SDM - Sudan Download Manager
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -8960,9 +8960,9 @@
 #, machine
 	Windows refused	Dhiúltaigh Windows
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with SDM - Sudan Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Osclaíonn Windows na naisc mhaighnéadacha nó na comhaid .torrent fós le {apps}, a roghnaíodh in Aipeanna Réamhshocraithe Windows, áit nach féidir ach leat é a athrú. Osclaíonn Socruithe ansin anois: roghnaigh Mister Download Manager le haghaidh MAGNET agus .torrent.
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick SDM - Sudan Download Manager for MAGNET and .torrent.	Osclaíonn Windows na naisc mhaighnéadacha nó na comhaid .torrent fós le {apps}, a roghnaíodh in Aipeanna Réamhshocraithe Windows, áit nach féidir ach leat é a athrú. Osclaíonn Socruithe ansin anois: roghnaigh SDM - Sudan Download Manager le haghaidh MAGNET agus .torrent.
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -9031,7 +9031,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	Tá an leagan is déanaí de Mister Download Manager ({version}) agat.
+	You have the latest version of SDM - Sudan Download Manager ({version}).	Tá an leagan is déanaí de SDM - Sudan Download Manager ({version}) agat.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -9547,7 +9547,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, cóip féin Mister Download Manager
+	{runtime}, SDM - Sudan Download Manager's own copy	{runtime}, cóip féin SDM - Sudan Download Manager
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -9776,9 +9776,9 @@ column	Transfer rate	Ráta aistrithe
 #, machine
 column	Upload speed	Luas uaslódála
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	Liosta físeán: roghnaigh iad in Mister Download Manager
+extension	A list of videos: choose them in SDM - Sudan Download Manager	Liosta físeán: roghnaigh iad in SDM - Sudan Download Manager
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -9796,7 +9796,7 @@ extension	Added to MDM	Curtha le MDM
 #, machine
 extension	Added to the queue	Curtha leis an scuaine
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	Gach
@@ -9806,9 +9806,9 @@ extension	All	Gach
 #, machine
 extension	All qualities and subtitles...	Gach cáilíocht agus fotheideal...
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	Mister Download Manager eile (freastalaí)
+extension	Another SDM - Sudan Download Manager (a server)	SDM - Sudan Download Manager eile (freastalaí)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -9830,7 +9830,7 @@ extension	best	is fearr
 #, machine
 extension	Browser extension	Breiseán brabhsálaí
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in SDM - Sudan Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	Socruithe cnaipe...
@@ -9839,13 +9839,13 @@ extension	Button settings...	Socruithe cnaipe...
 #, machine
 extension	can't be saved	ní féidir é a shábháil
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	Ní féidir teacht ar Mister Download Manager
+extension	Can't reach SDM - Sudan Download Manager	Ní féidir teacht ar SDM - Sudan Download Manager
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the other SDM - Sudan Download Manager (a server) doesn't answer; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	Ní féidir teacht ar an Mister Download Manager ag {server}
+extension	Can't reach the SDM - Sudan Download Manager at {server}	Ní féidir teacht ar an SDM - Sudan Download Manager ag {server}
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -9855,19 +9855,19 @@ extension	Can't tell which video this is: open its own page and try there	Níl a
 #, machine
 extension	Cancel	Cealaigh
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the other SDM - Sudan Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	Seiceáil go bhfuil sé ag rith, agus go nglacann an brabhsálaí seo lena theastas (Socruithe → Seol íoslódálacha chuig → Oscail é).
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	Glan
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	Bain na cinn chríochnaithe
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	An bhfuil tú cinnte gur mian leat na híoslódálacha críochnaithe a ghlanadh?
 #. text in the browser extension
@@ -9879,29 +9879,29 @@ extension	Codec	Codec
 #, machine
 extension	Connected	Ceangailte
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	Ceangailte le Mister Download Manager
+extension	Connected to SDM - Sudan Download Manager	Ceangailte le SDM - Sudan Download Manager
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name SDM - Sudan Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	Ceangailte le Mister Download Manager {version}
+extension	Connected to SDM - Sudan Download Manager {version}	Ceangailte le SDM - Sudan Download Manager {version}
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	Ceangailte · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	Cóipeáladh {file}. Greamaigh é i bhfillteán, i gcomhrá nó i dteachtaireacht.
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	Cóipeáil comhad
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	Cóipeáil nasc
 #. text in the browser extension
@@ -9909,21 +9909,21 @@ extension	Copy link	Cóipeáil nasc
 #, machine
 extension	Could not look it up	Níorbh fhéidir é a chuardach
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	Scrios
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	Scrios an comhad...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	An bhfuil tú cinnte gur mian leat an comhad a scriosadh?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	Críochnaithe
 #. text in the browser extension
@@ -9936,13 +9936,13 @@ extension	Download	Íoslódáil
 #, machine
 extension	Download a part from here...	Íoslódáil cuid as seo...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	Íoslódáil arís
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	Íoslódáil na naisc go léir le Mister Download Manager
+extension	Download all links with SDM - Sudan Download Manager	Íoslódáil na naisc go léir le SDM - Sudan Download Manager
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -9952,9 +9952,9 @@ extension	Download best	Íoslódáil an caighdeán is fearr
 #, machine
 extension	Download button over videos	Cnaipe íoslódála os cionn físeáin
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	Íoslódáil na naisc roghnaithe le Mister Download Manager
+extension	Download selected links with SDM - Sudan Download Manager	Íoslódáil na naisc roghnaithe le SDM - Sudan Download Manager
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -9964,15 +9964,15 @@ extension	Download the best quality	Íoslódáil an cháilíocht is fearr
 #, machine
 extension	Download video	Íoslódáil físeán
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	Íoslódáil le Mister Download Manager
+extension	Download with SDM - Sudan Download Manager	Íoslódáil le SDM - Sudan Download Manager
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	Íoslódáil {what}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	Ag íoslódáil {file} arís
 #. text in the browser extension
@@ -9981,7 +9981,7 @@ extension	Downloading {file} again	Ag íoslódáil {file} arís
 #, machine
 extension	Downloading: {count}	Ag íoslódáil: {count}
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of SDM - Sudan Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	Íoslódálacha
 #. text in the browser extension
@@ -10002,16 +10002,16 @@ extension	Drag the dots to move it to another corner, or outside the video	Tarra
 #, machine
 extension	Enter its https:// address.	Iontráil a sheoladh https://.
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	Theip
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	Theip: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	Scriosadh nó bogadh an comhad
 #. text in the browser extension
@@ -10027,7 +10027,7 @@ extension	Find images	Aimsigh íomhánna
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	Aimsigh pictiúir an leathanaigh seo ag an méid is mó atá liostaithe aige, ansin seol na cinn atá uait chuig Link grabber.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	Glanadh na híoslódálacha críochnaithe
 #. text in the browser extension
@@ -10039,9 +10039,9 @@ extension	Forget	Déan dearmad
 #, machine
 extension	Get MDM	Faigh MDM
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	Seachadann sé íoslódálacha ón mbrabhsálaí chuig Mister Download Manager.
+extension	Hands downloads from the browser to SDM - Sudan Download Manager.	Seachadann sé íoslódálacha ón mbrabhsálaí chuig SDM - Sudan Download Manager.
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -10079,9 +10079,9 @@ extension	It didn't work. Try again.	Níor oibrigh sé. Bain triail as arís.
 #, machine
 extension	It shows no code now: click Pair a device there first.	Níl aon chód á thaispeáint aige anois: cliceáil Péireáil gléas ansin ar dtús.
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with SDM - Sudan Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	Is torrent é, agus tá Oscail naisc mhaighnéadacha agus comhaid .torrent le Mister Download Manager múchta sna socruithe Torrent.
+extension	It's a torrent, and Open magnet links and .torrent files with SDM - Sudan Download Manager is off in Torrent settings.	Is torrent é, agus tá Oscail naisc mhaighnéadacha agus comhaid .torrent le SDM - Sudan Download Manager múchta sna socruithe Torrent.
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -10091,7 +10091,7 @@ extension	It's smaller than the minimum size in Options → File types.	Tá sé 
 #, machine
 extension	Its address is in Options → File types, addresses left to the browser.	Tá a sheoladh in Roghanna → Cineálacha comhaid, seoltaí a fhágtar don bhrabhsálaí.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	Níl an comhad san áit ar sábháladh é a thuilleadh (bogadh nó scriosadh é).
 #. text in the browser extension
@@ -10103,11 +10103,11 @@ extension	Its site is in Options → File types, sites left to the browser.	Tá 
 #, machine
 extension	Its type isn't in Options → File types.	Níl a chineál in Roghanna → Cineálacha comhaid.
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	díreach anois
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in SDM - Sudan Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	Fágtha ag an mbrabhsálaí de réir riail sna Roghanna
 #. text in the browser extension
@@ -10116,7 +10116,7 @@ extension	Left to the browser by a rule in Options	Fágtha ag an mbrabhsálaí d
 #, machine
 extension	Left to the browser: {name}	Fágtha don bhrabhsálaí: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	Nasc cóipeáilte
 #. text in the browser extension
@@ -10146,7 +10146,7 @@ extension	Links sent: {sent}, {left} left out	Naisc seolta: {sent}, {left} fágt
 #, machine
 extension	Live	Beo
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	Ag lorg íoslódálacha...
@@ -10167,64 +10167,64 @@ extension	MDM didn't answer	Níor fhreagair MDM
 #, machine
 extension	Media on this page	Meáin ar an leathanach seo
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	SDM - Sudan Download Manager	SDM - Sudan Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Níor fhreagair Mister Download Manager in am. Bain triail eile as.
+extension	SDM - Sudan Download Manager didn't answer in time. Try again.	Níor fhreagair SDM - Sudan Download Manager in am. Bain triail eile as.
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Níor thosaigh Mister Download Manager in am
+extension	SDM - Sudan Download Manager didn't start in time	Níor thosaigh SDM - Sudan Download Manager in am
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Ní ghlacann Mister Download Manager leis an gcóip seo den síneadh
+extension	SDM - Sudan Download Manager doesn't accept this copy of the extension	Ní ghlacann SDM - Sudan Download Manager leis an gcóip seo den síneadh
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Tá Mister Download Manager gnóthach le físeáin eile
+extension	SDM - Sudan Download Manager is busy with other videos	Tá SDM - Sudan Download Manager gnóthach le físeáin eile
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app didn't answer in time; keep the name SDM - Sudan Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Tá Mister Download Manager gnóthach. Ag iarraidh arís...
+extension	SDM - Sudan Download Manager is busy. Trying again...	Tá SDM - Sudan Download Manager gnóthach. Ag iarraidh arís...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Níl Mister Download Manager suiteáilte nó níor thosaigh sé
+extension	SDM - Sudan Download Manager isn't installed or didn't start	Níl SDM - Sudan Download Manager suiteáilte nó níor thosaigh sé
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Níl Mister Download Manager suiteáilte, nó níl a chomhtháthú brabhsálaí socraithe
+extension	SDM - Sudan Download Manager isn't installed, or its browser integration isn't set up	Níl SDM - Sudan Download Manager suiteáilte, nó níl a chomhtháthú brabhsálaí socraithe
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Níl Mister Download Manager ag rith
+extension	SDM - Sudan Download Manager isn't running	Níl SDM - Sudan Download Manager ag rith
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Níl Mister Download Manager ag rith.
+extension	SDM - Sudan Download Manager isn't running.	Níl SDM - Sudan Download Manager ag rith.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	Teastaíonn yt-dlp ó Mister Download Manager don fhíseán seo
+extension	SDM - Sudan Download Manager needs yt-dlp for this video	Teastaíonn yt-dlp ó SDM - Sudan Download Manager don fhíseán seo
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Íoslódálann Mister Download Manager ansin tríd an seachfhreastalaí céanna leis an mbrabhsálaí seo. Iarrann an brabhsálaí ort uair amháin é a cheadú; má mhúchtar é seo, tarraingítear siar é sin.
+extension	SDM - Sudan Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Íoslódálann SDM - Sudan Download Manager ansin tríd an seachfhreastalaí céanna leis an mbrabhsálaí seo. Iarrann an brabhsálaí ort uair amháin é a cheadú; má mhúchtar é seo, tarraingítear siar é sin.
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Íoslódálann Mister Download Manager ansin tríd an seachfhreastalaí céanna a úsáideann an brabhsálaí seo. Nuair atá an rogha seo múchta, ní léann an síneadh socruithe seachfhreastalaí an bhrabhsálaí.
+extension	SDM - Sudan Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Íoslódálann SDM - Sudan Download Manager ansin tríd an seachfhreastalaí céanna a úsáideann an brabhsálaí seo. Nuair atá an rogha seo múchta, ní léann an síneadh socruithe seachfhreastalaí an bhrabhsálaí.
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	Tuilleadh gníomhartha
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	Tuilleadh gníomhartha do {file}
 #. text in the browser extension
@@ -10250,11 +10250,11 @@ extension	Never take downloads from {site}	Ná tóg íoslódálacha ó {site} ch
 #, machine
 extension	No capturable links ({left} left out)	Gan naisc inchuardaithe ({left} fágtha ar lár)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	Níl “{words}” in ainm nó i seoladh aon íoslódála.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	Gan íoslódálacha fós
 #. text in the browser extension
@@ -10278,7 +10278,7 @@ extension	Not connected	Gan nasc
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	Níor sroicheadh. Oscail a sheoladh uair amháin sa bhrabhsálaí seo agus glac lena theastas, ansin bain triail as arís.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	Níl aon rud ag teacht leis
 #. text in the browser extension
@@ -10286,7 +10286,7 @@ extension	Nothing matches	Níl aon rud ag teacht leis
 #, machine
 extension	Off on this site	Múchta ar an suíomh seo
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	Oscail
 #. text in the browser extension
@@ -10298,13 +10298,13 @@ extension	Open it	Oscail é
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	Oscail a sheoladh uair amháin agus glac lena theastas, ansin iontráil cód óna Roghanna, Cianda, Péireáil gléas (nó misterdownloadmanager-cli pair).
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another SDM - Sudan Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	Oscail a leathanach
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Oscail Mister Download Manager
+extension	Open SDM - Sudan Download Manager	Oscail SDM - Sudan Download Manager
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -10314,13 +10314,13 @@ extension	Open post	Oscail an post
 #, machine
 extension	Open the post to download it	Oscail an post chun é a íoslódáil
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	Oscail {file}
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens SDM - Sudan Download Manager's Options window; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	Roghanna in Mister Download Manager
+extension	Options in SDM - Sudan Download Manager	Roghanna in SDM - Sudan Download Manager
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -10343,20 +10343,20 @@ extension	Pair	Péireáil
 #, machine
 extension	Pairing code	Cód péireála
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	Cuir ar sos
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	Cuir ar sos ar dtús é.
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	Cuir {file} ar sos
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	Ar sos
 #. text in the browser extension
@@ -10384,7 +10384,7 @@ extension	Protected video	Físeán cosanta
 #, machine
 extension	Put the button back in its corner	Cuir an cnaipe ar ais ina choirnéal
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	Bain den liosta
 #. text in the browser extension
@@ -10392,11 +10392,11 @@ extension	Remove from list	Bain den liosta
 #, machine
 extension	Reset	Athshocraigh
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	Atosaigh
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	Atosaigh {file}
 #. text in the browser extension
@@ -10404,11 +10404,11 @@ extension	Resume {file}	Atosaigh {file}
 #, machine
 extension	Retry	Déan iarracht arís
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	Ag rith
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	Cuardaigh íoslódálacha
 #. text in the browser extension
@@ -10424,12 +10424,12 @@ extension	Send downloads to	Seol íoslódálacha chuig
 #, machine
 extension	Send to Link grabber	Seol chuig an ngabhálaí nasc
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is SDM - Sudan Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	Ag seoladh chuig MDM...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another SDM - Sudan Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	Ag seoladh chuig {server}
 #. text in the browser extension
@@ -10437,9 +10437,9 @@ extension	Sending to {server}	Ag seoladh chuig {server}
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	Seoladh chuig Link grabber: cuir tic leis na cinn atá le híoslódáil ansin.
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	Seolta chuig Mister Download Manager
+extension	Sent to SDM - Sudan Download Manager	Seolta chuig SDM - Sudan Download Manager
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -10449,26 +10449,26 @@ extension	Server not reached	Níor sroicheadh an freastalaí
 #, machine
 extension	Settings	Socruithe
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	Comhroinn...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	Taispeáin
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	Taispeáin gach íoslódáil
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	Taispeáin san fhillteán
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	Taispeáin {file} san fhillteán
 #. text in the browser extension
@@ -10489,15 +10489,15 @@ extension	Smallest size, in pixels	An méid is lú, i bpicteilíní
 #, machine
 extension	Smallest width, in pixels	Leithead is lú, i bpicteilíní
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	Tosaigh é chun d’íoslódálacha a fheiceáil anseo.
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app isn't running; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Tosaigh Mister Download Manager
+extension	Start SDM - Sudan Download Manager	Tosaigh SDM - Sudan Download Manager
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	Ag tosú...
@@ -10510,15 +10510,15 @@ extension	Support MDM	Tacaigh le MDM
 #, machine
 extension	Take downloads from this browser	Glac íoslódálacha ón mbrabhsálaí seo
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	Ní féidir é sin a dhéanamh leis an íoslódáil seo anois.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	Níor oibrigh sé sin. Bain triail eile as.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	Níl an íoslódáil sin ar an liosta a thuilleadh.
 #. text in the browser extension
@@ -10530,9 +10530,9 @@ extension	The browser doesn't let add-ons read this page.	Ní ligeann an brabhs�
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Cuireann rialacha Siopa Gréasáin Chrome cosc ar an leagan seo den bhreiseán oibriú ar fhíseáin an tsuímh seo. Insíonn Cabhair duit cad is féidir leat a dhéanamh.
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	Theip ar an nasc le Mister Download Manager
+extension	The connection to SDM - Sudan Download Manager failed	Theip ar an nasc le SDM - Sudan Download Manager
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -10542,18 +10542,18 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	Fágadh an íoslódáil dheireanach don bhrabhsálaí.
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when there are more downloads than it shows; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	Na {shown} cinn is nuaí as {total}. Liostaíonn Mister Download Manager iad go léir.
+extension	The newest {shown} of {total}. SDM - Sudan Download Manager lists them all.	Na {shown} cinn is nuaí as {total}. Liostaíonn SDM - Sudan Download Manager iad go léir.
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	An bhfuil tú cinnte gur mian leat na {count} íoslódáil chríochnaithe a bhaint den liosta? Fanfaidh a gcuid comhad san áit a bhfuil siad.
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when downloads go to another SDM - Sudan Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	Is íoslódálacha de chuid Mister Download Manager ag {server} iad seo. Oscail a gcuid comhad ansin.
+extension	These are the downloads of the SDM - Sudan Download Manager at {server}. Open their files there.	Is íoslódálacha de chuid SDM - Sudan Download Manager ag {server} iad seo. Oscail a gcuid comhad ansin.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -10563,7 +10563,7 @@ extension	This browser isn't ticked in Options → General.	Níl an brabhsálaí
 #, machine
 extension	This choice expired. Choose a quality again.	Tá an rogha seo imithe in éag. Roghnaigh cáilíocht arís.
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the SDM - Sudan Download Manager on this computer
 #, machine
 extension	This computer	An ríomhaire seo
 #. text in the browser extension
@@ -10591,11 +10591,11 @@ extension	This page	An leathanach seo
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	Sruthaíonn seinnteoir an leathanaigh seo a fhíseán ina phíosaí, mar sin níl aon chomhad le liostú. Cuir an pointeoir ar an bhfíseán agus úsáid a chnaipe “Íoslódáil físeán”.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	Ní féidir leis an gcóras seo é sin a dhéanamh.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	Ní féidir leis an leagan seo a chuid íoslódálacha a liostú anseo fós.
 #. text in the browser extension
@@ -10603,14 +10603,14 @@ extension	This version can't list its downloads here yet.	Ní féidir leis an le
 #, machine
 extension	Turn on	Cas air
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name SDM - Sudan Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Nuashonraigh Mister Download Manager
+extension	Update SDM - Sudan Download Manager	Nuashonraigh SDM - Sudan Download Manager
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	Nuashonraigh Mister Download Manager chun gach rud a thairgeann an síneadh seo a úsáid
+extension	Update SDM - Sudan Download Manager to use everything this extension offers	Nuashonraigh SDM - Sudan Download Manager chun gach rud a thairgeann an síneadh seo a úsáid
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -10624,13 +10624,13 @@ extension	Video	Físeán
 #, machine
 extension	Wait a moment, then try again.	Fan nóiméad, ansin bain triail as arís.
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	Ag fanacht
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) when the app has no downloads; keep the name SDM - Sudan Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	Taispeántar anseo an méid a íoslódálann tú le Mister Download Manager.
+extension	What you download with SDM - Sudan Download Manager shows up here.	Taispeántar anseo an méid a íoslódálann tú le SDM - Sudan Download Manager.
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -10649,20 +10649,20 @@ extension	Wrong code.	Cód mícheart.
 #, machine
 extension	{count} downloading now	{count} á n-íoslódáil anois
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{done} as {size}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	Scriosadh {file}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	Baineadh {file} den liosta
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	Scriosfar {file} ó do ríomhaire, agus baintear an íoslódáil den liosta. Ní féidir é seo a chealú.
 #. text in the browser extension
@@ -10670,7 +10670,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	{shown} de {total} roghnaithe
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of SDM - Sudan Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	{time} fágtha
@@ -10797,7 +10797,7 @@ key	Up / Down	Suas / Síos
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	&Maidir le Mister Download Manager
+menu	&About SDM - Sudan Download Manager	&Maidir le SDM - Sudan Download Manager
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -11239,7 +11239,7 @@ menu	Metro	Metro
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	&Príomhleathanach Mister Download Manager
+menu	SDM - Sudan Download Manager &Home Page	&Príomhleathanach SDM - Sudan Download Manager
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	Bog/Athainmnigh (Ctrl-M)
@@ -11390,7 +11390,7 @@ menu	Share...	Comhroinn...
 menu	Show &drop target	Taispeáin sprioc &scaoilte
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Taispeáin Mister Download Manager
+menu	Show SDM - Sudan Download Manager	Taispeáin SDM - Sudan Download Manager
 #. menu command in the main window
 #. View → Draw with: a greyed note; Mesa's software renderer (llvmpipe, keep the name) failed on this computer, so Windows' own software renderer (WARP, keep the name) draws
 #, machine

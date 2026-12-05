@@ -754,7 +754,7 @@ fn startup_entry(exe: &Path, macos: bool) -> String {
             })
             .collect();
         format!(
-            "[Desktop Entry]\nType=Application\nName=Mister Download Manager\n\
+            "[Desktop Entry]\nType=Application\nName=SDM - Sudan Download Manager\n\
              Exec=\"{quoted}\" {arg}\nIcon=misterdownloadmanager\nTerminal=false\n\
              X-GNOME-Autostart-enabled=true\n"
         )
@@ -1316,7 +1316,7 @@ pub fn show_in_folder(path: &Path) {
     });
 }
 
-/// Torrent settings → open magnet links and .torrent files with Mister Download Manager: Linux
+/// Torrent settings → open magnet links and .torrent files with SDM - Sudan Download Manager: Linux
 /// records it with xdg-mime for the desktop entry the packages install, macOS with Launch
 /// Services for the app (`open_events::make_default`, #698). Turning it off leaves the choice to
 /// the desktop's settings (macOS: Finder's Get Info → Open with).
@@ -2809,11 +2809,11 @@ pub fn missing_text(libs: &[&WindowLib], opening: bool) -> String {
     let names = ltr(&names.join(", "));
     let what = if opening {
         // i18n: Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
-        t("Mister Download Manager can't open its window: this system lacks {libraries}.")
+        t("SDM - Sudan Download Manager can't open its window: this system lacks {libraries}.")
     } else {
         // i18n: Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
         t(
-            "Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.",
+            "SDM - Sudan Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.",
         )
     };
     let what = fmt(what, &[("libraries", &names)]);
@@ -2836,7 +2836,7 @@ pub fn missing_text(libs: &[&WindowLib], opening: bool) -> String {
 pub fn tell_window_failed(text: &str) {
     eprintln!("{text}");
     tracing::error!("{text}");
-    let title = "Mister Download Manager";
+    let title = "SDM - Sudan Download Manager";
     // A program of the desktop's draws it: without isolates (#919).
     let text = &crate::i18n::os_text(text);
     let boxes: [(&str, Vec<&str>); 2] = [
@@ -4526,7 +4526,7 @@ pub fn mark_downloaded(path: &Path, url: &str, referrer: Option<&str>) {
         set_xattr(
             path,
             "com.apple.quarantine",
-            &format!("0081;{now:x};Mister Download Manager;"),
+            &format!("0081;{now:x};SDM - Sudan Download Manager;"),
         );
         let _ = url;
     }
@@ -6550,9 +6550,9 @@ mod startup_tests {
     #[test]
     fn the_startup_entries_start_mdm_in_the_tray() {
         for exe in [
-            "/home/ana/Apps/Mister Download Manager.AppImage",
+            "/home/ana/Apps/SDM - Sudan Download Manager.AppImage",
             "/opt/mdm/misterdownloadmanager",
-            "/Applications/Mister Download Manager.app/Contents/MacOS/misterdownloadmanager",
+            "/Applications/SDM - Sudan Download Manager.app/Contents/MacOS/misterdownloadmanager",
             "/home/a\"b$c/m&d<m>",
         ] {
             for macos in [false, true] {
@@ -6575,7 +6575,7 @@ mod startup_tests {
     fn switching_login_on_and_off_installs_and_removes_the_agent() {
         let dir = tempfile::tempdir().unwrap();
         let file = dir.path().join("LaunchAgents/mdm.plist");
-        let exe = "/Applications/Mister Download Manager.app/Contents/MacOS/misterdownloadmanager";
+        let exe = "/Applications/SDM - Sudan Download Manager.app/Contents/MacOS/misterdownloadmanager";
         super::write_startup_entry(&file, Path::new(exe), true);
         let plist = std::fs::read_to_string(&file).unwrap();
         assert_eq!(state(&plist, exe, true), StartupState::Ours);
@@ -6587,7 +6587,7 @@ mod startup_tests {
     /// An entry of a version before 0.5.0 for this program is written again; another copy's is not.
     #[test]
     fn old_startup_entries_are_rewritten() {
-        let exe = "/home/ana/Apps/Mister Download Manager.AppImage";
+        let exe = "/home/ana/Apps/SDM - Sudan Download Manager.AppImage";
         for macos in [false, true] {
             assert_eq!(
                 state(&old_entry(exe, macos), exe, macos),
@@ -7167,7 +7167,7 @@ pub fn keep_awake(reason: Option<&str>) -> bool {
         )?;
         logind.call(
             "Inhibit",
-            &("sleep", "Mister Download Manager", reason, "block"),
+            &("sleep", "SDM - Sudan Download Manager", reason, "block"),
         )
     };
     match take() {

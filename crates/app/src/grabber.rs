@@ -1999,7 +1999,7 @@ pub fn hub_state(e: &mdm_engine::hub::HubError) -> LinkState {
             short: crate::i18n::t("Needs a sign-in").to_owned(),
             // i18n: Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
             full: crate::i18n::t(
-                "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.",
+                "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with SDM - Sudan Download Manager.",
             )
             .to_owned(),
         },
@@ -2709,7 +2709,7 @@ mod tests {
             LinkState::Failed { short, full } => {
                 assert_eq!(short, "Needs a sign-in");
                 assert!(
-                    full.contains("Download with Mister Download Manager"),
+                    full.contains("Download with SDM - Sudan Download Manager"),
                     "{full}"
                 );
             }
