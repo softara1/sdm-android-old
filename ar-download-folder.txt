@@ -1,0 +1,13 @@
+/sdcard/Download/SDM:
+total 16
+drwxrws--- 2 u0_a188 media_rw 4096 2026-12-05 16:42 Music
+drwxrws--- 2 u0_a188 media_rw 4096 2026-12-05 16:43 Video
+
+/sdcard/Download/SDM/Music:
+total 9072
+-rw-rw---- 1 u0_a188 media_rw 9284360 2026-12-05 16:42 Pegboard Nerds - Hero (feat. Elizaveta).m4a
+
+/sdcard/Download/SDM/Video:
+total 1944
+-rw-rw---- 1 u0_a188 media_rw 991017 2026-12-05 16:43 Big_Buck_Bunny_360_10s_1MB (1).mp4
+-rw-rw---- 1 u0_a188 media_rw 991017 2026-12-05 16:39 Big_Buck_Bunny_360_10s_1MB.mp4

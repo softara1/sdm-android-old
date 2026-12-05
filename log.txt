@@ -1,0 +1,7 @@
+APK apks/full/debug/app-full-debug.apk
+Performing Streamed Install
+Success
+Physical size: 1080x2400
+/sdcard/rec-en.mp4: 1 file pulled, 0 skipped. 17.9 MB/s (896433 bytes in 0.048s)
+/sdcard/rec-sc.mp4: 1 file pulled, 0 skipped. 243.1 MB/s (2614535 bytes in 0.010s)
+/sdcard/rec-ar.mp4: 1 file pulled, 0 skipped. 146.5 MB/s (650444 bytes in 0.004s)

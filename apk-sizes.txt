@@ -1,0 +1,2 @@
+-rw-r--r-- 1 runner runner 61295513 Dec  5 16:36 apks/play/debug/app-play-debug.apk
+-rw-r--r-- 1 runner runner 58331653 Dec  5 16:36 apks/full/debug/app-full-debug.apk

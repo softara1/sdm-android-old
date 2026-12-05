@@ -1,0 +1,1 @@
+cat: files/mdm/log.txt: No such file or directory

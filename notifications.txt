@@ -1,0 +1,7 @@
+                android.title=String (اكتمل التنزيل)
+                android.text=String (Big_Buck_Bunny_360_10s_1MB (1).mp4)
+                android.progress=Integer (0)
+                android.title=String (Serial console enabled)
+                android.text=String (Performance is impacted. To disable, check bootloader.)
+                android.title=String (Configure AT Translated Set 2 keyboard)
+                android.text=String (Tap to select language and layout)
