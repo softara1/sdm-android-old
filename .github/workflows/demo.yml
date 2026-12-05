@@ -119,7 +119,7 @@ jobs:
           mp4_pass en
           about_pass en
           adb pull /sdcard/rec-en.mp4 $OUT/rec-en.mp4 >> $OUT/log.txt 2>&1
-          adb shell ls -lR /sdcard/Download/MisterDownloadManager > $OUT/en-download-folder.txt 2>&1
+          adb shell ls -lR /sdcard/Download/SDM > $OUT/en-download-folder.txt 2>&1
           adb shell am force-stop $PKG
           adb shell am start -W -n $PKG/$ACT > /dev/null
           sleep 8
@@ -139,7 +139,7 @@ jobs:
           shot sc-05-list
           sleep 4
           adb pull /sdcard/rec-sc.mp4 $OUT/rec-sc.mp4 >> $OUT/log.txt 2>&1
-          adb shell ls -lR /sdcard/Download/MisterDownloadManager > $OUT/sc-download-folder.txt 2>&1
+          adb shell ls -lR /sdcard/Download/SDM > $OUT/sc-download-folder.txt 2>&1
           adb shell setprop persist.sys.locale ar
           adb shell stop
           adb shell start
@@ -152,7 +152,7 @@ jobs:
           mp4_pass ar
           about_pass ar
           adb pull /sdcard/rec-ar.mp4 $OUT/rec-ar.mp4 >> $OUT/log.txt 2>&1
-          adb shell ls -lR /sdcard/Download/MisterDownloadManager > $OUT/ar-download-folder.txt 2>&1
+          adb shell ls -lR /sdcard/Download/SDM > $OUT/ar-download-folder.txt 2>&1
           adb shell run-as $PKG cat files/mdm/log.txt > $OUT/app-log.txt 2>&1
           adb shell dumpsys notification --noredact | grep -E 'android\.(title|text|progress)=' > $OUT/notifications.txt
           adb logcat -d | tail -3000 > $OUT/logcat-tail.txt
@@ -184,5 +184,5 @@ jobs:
           git clean -fdxq
           cp -r /tmp/demo-out/. .
           git add -A
-          git commit -q -m "demo run 8 (sdm-rebrand)"
+          git commit -q -m "demo run 9 (sdm-rebrand)"
           git push -f origin ci-demo
