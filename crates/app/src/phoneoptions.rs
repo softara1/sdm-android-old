@@ -1723,10 +1723,10 @@ impl App {
         if kit::row(ui, id("help"), &r).clicked() {
             self.run(Cmd::HelpPage("README.md"), None, &ui.ctx().clone());
         }
-        // SDM: support is the Softara forum.
-        let r = Row::new(crate::i18n::t("Support")).icon(Ico::Globe);
+        // SDM: support the Softara team on Ko-fi.
+        let r = Row::new(crate::i18n::t("Support us")).icon(Ico::Globe);
         if kit::row(ui, id("support"), &r).clicked() {
-            crate::launch::open("https://softara.yoo7.com");
+            crate::launch::open("https://ko-fi.com/almoatn");
         }
         // Tell a friend: Android's share sheet with the message.
         let friend = crate::i18n::t("Tell a &friend").replace('&', "");
