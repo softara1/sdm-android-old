@@ -30,7 +30,7 @@ jobs:
           adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS
           adb shell settings put system accelerometer_rotation 0
           adb shell wm size >> $OUT/log.txt
-          URL='https://www.youtube.com/watch?v=aqz-KE-bpKQ'
+          URL='https://archive.org/details/BigBuckBunny_124'
           for lang in en ar; do
             adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME > /dev/null
             sleep 3
@@ -44,24 +44,24 @@ jobs:
             adb shell run-as $PKG cp /data/local/tmp/mdm-seed.json files/mdm/downloads.json
             adb shell am start -W -n $PKG/$ACT > /dev/null
             sleep 12
-            (adb shell screenrecord --time-limit 175 --bit-rate 3000000 /sdcard/rec-$lang.mp4 &) 
+            (adb shell screenrecord --time-limit 178 --bit-rate 3000000 /sdcard/rec-$lang.mp4 &) 
             sleep 3
             adb exec-out screencap -p > $OUT/$lang-01-start.png
             adb shell am start -n $PKG/$ACT -a android.intent.action.SEND -t text/plain --es android.intent.extra.TEXT "'Look at this $URL'" > /dev/null
             sleep 6
             adb exec-out screencap -p > $OUT/$lang-02-share.png
             adb shell input tap 540 830
-            for i in 1 2 3 4 5 6 7 8; do
+            for i in 1 2 3 4 5; do
               sleep 8
               adb exec-out screencap -p > $OUT/$lang-03-install-$i.png
             done
             adb shell input tap 540 578
-            for i in 1 2 3 4 5 6; do
+            for i in 1 2 3 4 5; do
               sleep 8
               adb exec-out screencap -p > $OUT/$lang-04-lookup-$i.png
             done
             adb shell input tap 1875 2238
-            for i in 1 2 3 4 5 6; do
+            for i in 1 2 3 4 5 6 7 8 9; do
               sleep 8
               adb exec-out screencap -p > $OUT/$lang-05-download-$i.png
             done
