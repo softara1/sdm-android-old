@@ -10,32 +10,78 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: sdm-rebrand
-      - name: Apply the SDM 1.0.0 version patch
+      - name: Apply the de-MDM patch
         run: |
           python3 - <<'PYEOF'
-          import sys
-          p = 'Cargo.toml'
+          def sub(path, pairs):
+              s = open(path, encoding='utf-8').read()
+              for old, new in pairs:
+                  c = s.count(old)
+                  assert c == 1, (path, old[:60], c)
+                  s = s.replace(old, new)
+              open(path, 'w', encoding='utf-8').write(s)
+              print('OK', path, len(pairs))
+          sub('crates/android/src/lib.rs', [
+              ('set_downloads_dir(public.join("MisterDownloadManager"))',
+               'set_downloads_dir(public.join("SDM"))'),
+          ])
+          sub('crates/app/src/phoneoptions.rs', [
+              ('        // Who makes it: "{author} and {contributors}", both links.\n        let template = crate::i18n::t("{author} and {contributors}");\n        let contributors = crate::i18n::t(crate::i18n::mark("contributors"));\n        let parts: Vec<(&str, bool)> =\n            crate::help::template_parts(template, &["author", "contributors"])\n                .into_iter()\n                .map(|(s, tag)| match (tag, s) {\n                    (true, "author") => (crate::help::AUTHOR.0, true),\n                    (true, _) => (contributors, true),\n                    (false, s) => (s, false),\n                })\n                .collect();\n        if let Some(k) = linked_line(ui, egui::Id::unique("phone-about-credit"), &parts) {\n            if parts[k].0 == crate::help::AUTHOR.0 {\n                crate::launch::open(crate::help::AUTHOR.1);\n            } else {\n                crate::launch::open(crate::help::contributors_page(crate::i18n::code()));\n            }\n        }\n',
+               ''),
+              ('        let r = Row::new(crate::i18n::t("Home page")).icon(Ico::Globe);\n        if kit::row(ui, id("home"), &r).clicked() {\n            crate::help::open_page("");\n        }\n',
+               '        let r = Row::new(crate::i18n::t("Home page")).icon(Ico::Globe);\n        if kit::row(ui, id("home"), &r).clicked() {\n            crate::launch::open("https://softara.yoo7.com");\n        }\n'),
+              ('        let r = Row::new(crate::i18n::t("Privacy policy")).icon(Ico::Shield);\n        if kit::row(ui, id("privacy"), &r).clicked() {\n            crate::help::open_privacy();\n        }\n',
+               ''),
+          ])
+          sub('crates/app/src/help.rs', [
+              ('pub const REPO: &str = "https://github.com/anefzaoui/misterdownloadmanager";',
+               'pub const REPO: &str = "https://github.com/softara1/sdm-android";'),
+              ('const LATEST: &str = "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases/latest";',
+               'const LATEST: &str = "https://api.github.com/repos/softara1/sdm-android/releases/latest";'),
+              ('const REPO_PATH: &str = "anefzaoui/misterdownloadmanager";',
+               'const REPO_PATH: &str = "softara1/sdm-android";'),
+              ('&[("link", SITE)],',
+               '&[("link", "https://softara.yoo7.com")],'),
+          ])
+          sub('crates/tools/src/lib.rs', [
+              ('pub const USER_AGENT: &str = concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION"));',
+               'pub const USER_AGENT: &str = concat!("SDM/", env!("CARGO_PKG_VERSION"));'),
+          ])
+          sub('crates/tools/src/gallery.rs', [
+              ('pub const USER_AGENT: &str = concat!(\n    "MisterDownloadManager/",\n    env!("CARGO_PKG_VERSION"),\n    " (+https://misterdownloadmanager.com) gallery-dl"\n);',
+               'pub const USER_AGENT: &str = concat!(\n    "SDM/",\n    env!("CARGO_PKG_VERSION"),\n    " (+https://softara.yoo7.com) gallery-dl"\n);'),
+          ])
+          sub('crates/debrid/src/torbox.rs', [
+              ('.append_pair("app", "MisterDownloadManager");',
+               '.append_pair("app", "SDM");'),
+          ])
+          p = 'crates/tools/src/update.rs'
           s = open(p, encoding='utf-8').read()
-          old = 'version = "0.6.0-pre.1"'
-          assert s.count(old) == 1, s.count(old)
-          open(p, 'w', encoding='utf-8').write(s.replace(old, 'version = "1.0.0"'))
-          p = 'Cargo.lock'
-          s = open(p, encoding='utf-8').read()
-          n = s.count(old)
-          assert n == 20, n
-          open(p, 'w', encoding='utf-8').write(s.replace(old, 'version = "1.0.0"'))
-          p = 'tools/android/build-android.mjs'
-          s = open(p, encoding='utf-8').read()
-          old = 'const versionCode = gitVersionCode();'
-          assert s.count(old) == 1
-          new = '// SDM 1.0.0 is the first version: its versionCode is 1 (not git minutes).\n  const versionCode = 1;'
-          open(p, 'w', encoding='utf-8').write(s.replace(old, new))
+          n = s.count('MisterDownloadManager')
+          assert n == 29, n
+          open(p, 'w', encoding='utf-8').write(s.replace('MisterDownloadManager', 'SDM'))
+          print('OK update.rs', n)
+          import glob
+          for p in sorted(glob.glob('i18n/*.tsv')):
+              out = []
+              n = 0
+              for line in open(p, encoding='utf-8'):
+                  if line.startswith('#'):
+                      out.append(line)
+                      continue
+                  parts = line.rstrip('\n').split('\t')
+                  for i in range(2, len(parts)):
+                      if 'MDM' in parts[i]:
+                          parts[i] = parts[i].replace('MDM', 'SDM')
+                          n += 1
+                  out.append('\t'.join(parts) + '\n')
+              open(p, 'w', encoding='utf-8').write(''.join(out))
+              print('OK', p, n)
           print('PATCH OK')
-          PYEOF
       - name: Commit and push
         run: |
           git config user.name ci
           git config user.email ci@users.noreply.github.com
           git add -A
-          git commit -q -m "SDM 1.0.0 (versionCode 1): first version, shown in About"
+          git commit -q -m "SDM identity sweep: SDM download folder, About without the old author line, SDM user agents, SDM repo links, MDM->SDM in every language's texts"
           git push origin sdm-rebrand
