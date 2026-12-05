@@ -17,7 +17,7 @@ APK=$1
 OUT=$2
 mkdir -p "$OUT"
 
-PKG=com.misterdownloadmanager.android.debug
+PKG=org.softara.sdm.debug
 ACTIVITY=com.misterdownloadmanager.android.MainActivity
 TEST=com.misterdownloadmanager.android.TEST_DOWNLOAD
 LAB=http://10.0.2.2:8090
