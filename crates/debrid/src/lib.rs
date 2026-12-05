@@ -1153,7 +1153,7 @@ pub mod signin {
             assert!(
                 own_page(
                     tb,
-                    "https://torbox.app/oauth/device?app=MisterDownloadManager"
+                    "https://torbox.app/oauth/device?app=SDM"
                 )
                 .is_ok()
             );

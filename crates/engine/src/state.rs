@@ -500,7 +500,7 @@ mod place_tests {
             real
         );
         assert_eq!(
-            at("/storage/emulated/0/Download/./MisterDownloadManager//a.zip"),
+            at("/storage/emulated/0/Download/./SDM//a.zip"),
             real
         );
         assert_ne!(at("/sdcardx/Download/SDM/a.zip"), real);
