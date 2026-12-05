@@ -55,7 +55,8 @@ val mdmVersionCode: Int = run {
     }.getOrNull()
     when {
         fromProperty != null -> fromProperty
-        committed != null -> ((committed - epoch) / 60).toInt()
+        // SDM 1.0.0: the first version’s code is 1 (MDM’s git-minutes scheme resumes on SDM’s next version).
+        committed != null -> 1
         releasing -> throw GradleException(
             "versionCode: git's history isn't there (git log failed), and a release build won't " +
                 "guess one. Build from a git checkout, or pass -Pmdm.versionCode=<n>.",
