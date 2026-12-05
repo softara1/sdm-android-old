@@ -1,0 +1,427 @@
+name: SDM rebrand
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rebrand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Write the SDM icon
+        run: |
+          base64 -d > /tmp/icon.png <<'B64'
+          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
+          B64
+      - name: Write the rebrand script
+        run: |
+          cat > rebrand.py <<'PYEOF'
+          import glob
+          import os
+          import sys
+          from PIL import Image
+          OLD = "Mister Download Manager"
+          NEW_EN = "SDM - Sudan Download Manager"
+          NEW_AR = "منزّل سودان"
+          FORUM = "https://softara.yoo7.com"
+          def fail(msg):
+              print("REBRAND FAILED:", msg)
+              sys.exit(1)
+          # 1. Launcher name: android strings.xml first (so the global rename below skips it).
+          p = "android/app/src/main/res/values/strings.xml"
+          s = open(p, encoding="utf-8").read()
+          anchor = '<string name="app_name" translatable="false">Mister Download Manager</string>'
+          if anchor not in s:
+              fail("app_name anchor missing")
+          s = s.replace(anchor, '<string name="app_name" translatable="false">SDM</string>')
+          open(p, "w", encoding="utf-8").write(s)
+          os.makedirs("android/app/src/main/res/values-ar", exist_ok=True)
+          open("android/app/src/main/res/values-ar/strings.xml", "w", encoding="utf-8").write(
+              '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n'
+              '    <string name="app_name">منزّل سودان</string>\n</resources>\n')
+          print("app_name set (SDM / منزّل سودان)")
+          # 2. Global rename in text files under crates/ and android/ (not the strings.xml done above).
+          skip = os.path.abspath(p)
+          count = 0
+          for base in ("crates", "android"):
+              for dp, _dn, fn in os.walk(base):
+                  for f in fn:
+                      fp = os.path.join(dp, f)
+                      if os.path.abspath(fp) == skip:
+                          continue
+                      try:
+                          s = open(fp, encoding="utf-8").read()
+                      except (UnicodeDecodeError, ValueError):
+                          continue
+                      if OLD in s:
+                          open(fp, "w", encoding="utf-8").write(s.replace(OLD, NEW_EN))
+                          count += 1
+          print("renamed in", count, "files under crates/ and android/")
+          # 3. i18n catalogs: source column -> NEW_EN everywhere; translation column -> NEW_EN,
+          #    except Arabic whose translation column -> NEW_AR.
+          for tp in glob.glob("i18n/*.tsv"):
+              is_ar = tp.endswith("/ar.tsv") or tp.endswith("\\ar.tsv")
+              out = []
+              for line in open(tp, encoding="utf-8").read().split("\n"):
+                  if OLD not in line:
+                      out.append(line)
+                      continue
+                  if line.startswith("#"):
+                      out.append(line.replace(OLD, NEW_EN))
+                      continue
+                  cols = line.split("\t")
+                  for i in (1, 2):
+                      if i < len(cols):
+                          cols[i] = cols[i].replace(OLD, NEW_AR if (is_ar and i == 2) else NEW_EN)
+                  out.append("\t".join(cols))
+              open(tp, "w", encoding="utf-8").write("\n".join(out))
+          print("catalogs renamed")
+          def append_rows(path, rows):
+              s = open(path, encoding="utf-8").read()
+              if "Softara team" in s:
+                  return
+              if not s.endswith("\n"):
+                  s += "\n"
+              for src, dst in rows:
+                  s += "\t%s\t%s\n" % (src, dst)
+              open(path, "w", encoding="utf-8").write(s)
+          append_rows("i18n/en.tsv", [("Softara team", "Softara team"), ("Support", "Support")])
+          append_rows("i18n/ar.tsv", [("Softara team", "فريق سوفتارا"), ("Support", "الدعم")])
+          print("Softara rows added to en.tsv and ar.tsv")
+          # 4. Icons from /tmp/icon.png (RGBA logo, transparent corners).
+          im = Image.open("/tmp/icon.png").convert("RGBA")
+          legacy = {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}
+          for d, sz in legacy.items():
+              im.resize((sz, sz), Image.LANCZOS).save(
+                  "android/app/src/main/res/mipmap-%s/ic_launcher.png" % d)
+          fg = {"mdpi": 108, "hdpi": 162, "xhdpi": 216, "xxhdpi": 324, "xxxhdpi": 432}
+          for d, sz in fg.items():
+              canvas = Image.new("RGBA", (sz, sz), (0, 0, 0, 0))
+              inner = int(sz * 2 / 3)
+              logo = im.resize((inner, inner), Image.LANCZOS)
+              off = (sz - inner) // 2
+              canvas.alpha_composite(logo, (off, off))
+              canvas.save("android/app/src/main/res/mipmap-%s/ic_launcher_foreground.png" % d)
+          os.makedirs("android/app/src/main/res/mipmap-anydpi-v26", exist_ok=True)
+          open("android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml", "w", encoding="utf-8").write(
+              '<?xml version="1.0" encoding="utf-8"?>\n'
+              '<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n'
+              '    <background android:drawable="@color/ic_launcher_background"/>\n'
+              '    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n'
+              '</adaptive-icon>\n')
+          open("android/app/src/main/res/values/ic_launcher_background.xml", "w", encoding="utf-8").write(
+              '<?xml version="1.0" encoding="utf-8"?>\n'
+              '<resources>\n'
+              '    <color name="ic_launcher_background">#FFFFFF</color>\n'
+              '</resources>\n')
+          for sz in (16, 20, 24, 32, 48, 64, 128, 256):
+              im.resize((sz, sz), Image.LANCZOS).save(
+                  "crates/app/assets/icons/app/mdm-%d.png" % sz)
+          print("icons written (launcher, adaptive, in-app)")
+          # 5. About screen: Softara credit line after the author/contributors line, and a
+          #    Support row after the Help row, both linking to the Softara forum.
+          p = "crates/app/src/phoneoptions.rs"
+          s = open(p, encoding="utf-8").read()
+          anchor_a = "        kit::divider(ui, 0.0);\n        let id = |k: &str| egui::Id::unique((\"phone-about-row\", k));"
+          credit = (
+              "        // SDM: the Softara team's credit, one linked line to the Softara forum.\n"
+              "        let sdm_credit: Vec<(&str, bool)> =\n"
+              "            vec![(crate::i18n::t(crate::i18n::mark(\"Softara team\")), true)];\n"
+              "        if linked_line(ui, egui::Id::unique(\"phone-about-sdm\"), &sdm_credit).is_some() {\n"
+              "            crate::launch::open(\"https://softara.yoo7.com\");\n"
+              "        }\n"
+          )
+          if s.count(anchor_a) != 1:
+              fail("credit anchor not unique/found")
+          s = s.replace(anchor_a, credit + anchor_a)
+          anchor_b = (
+              "        let r = Row::new(crate::i18n::t(\"Help\")).icon(Ico::Info);\n"
+              "        if kit::row(ui, id(\"help\"), &r).clicked() {\n"
+              "            self.run(Cmd::HelpPage(\"README.md\"), None, &ui.ctx().clone());\n"
+              "        }\n"
+          )
+          support = (
+              "        // SDM: support is the Softara forum.\n"
+              "        let r = Row::new(crate::i18n::t(\"Support\")).icon(Ico::Globe);\n"
+              "        if kit::row(ui, id(\"support\"), &r).clicked() {\n"
+              "            crate::launch::open(\"https://softara.yoo7.com\");\n"
+              "        }\n"
+          )
+          if s.count(anchor_b) != 1:
+              fail("help-row anchor not unique/found")
+          s = s.replace(anchor_b, anchor_b + support)
+          open(p, "w", encoding="utf-8").write(s)
+          print("About screen: credit line + Support row inserted")
+          # 6. applicationId -> org.softara.sdm (namespace unchanged).
+          p = "android/app/build.gradle.kts"
+          s = open(p, encoding="utf-8").read()
+          old = 'applicationId = "com.misterdownloadmanager.android"'
+          if s.count(old) != 1:
+              fail("applicationId anchor not unique/found")
+          s = s.replace(old, 'applicationId = "org.softara.sdm"')
+          open(p, "w", encoding="utf-8").write(s)
+          print("applicationId set to org.softara.sdm")
+          print("REBRAND OK")
+
+          PYEOF
+      - run: python3 rebrand.py
+      - name: Commit and push branch sdm-rebrand
+        run: |
+          git config user.name ci
+          git config user.email ci@users.noreply.github.com
+          git checkout -B sdm-rebrand
+          git add -A
+          git commit -q -m "SDM rebrand: name, icon C, Softara credits, support link, applicationId"
+          git push -f origin sdm-rebrand
