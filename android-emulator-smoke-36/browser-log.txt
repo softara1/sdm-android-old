@@ -1,0 +1,4 @@
+12-05 09:25:17.525  3953  5736 I mdm     : mdm::browser: the ad blocker: no block lists yet
+12-05 09:25:20.656  3953  3953 I mdm-browser: shield www.google.com: down, 12 requests
+12-05 09:25:20.907  3953  3953 I mdm-browser: shield www.google.com: down, 26 requests
+12-05 09:25:21.623  3953  5736 I mdm     : mdm::browser: the ad blocker: loaded in 167 ms (137631 rules compiled)

@@ -1,0 +1,97 @@
+    <0>com.misterdownloadmanager.android.debug::timeout-uij:
+      expirationTime=86501568, windowSizeMs=86400000, countLimit=2, countInWindow=0, inQuotaTime=0
+    <0>com.misterdownloadmanager.android.debug::.schedulePersisted():
+      expirationTime=86501568, windowSizeMs=60000, countLimit=250, countInWindow=0, inQuotaTime=0
+    <0>com.misterdownloadmanager.android.debug::anr:
+      expirationTime=86501568, windowSizeMs=21600000, countLimit=3, countInWindow=0, inQuotaTime=0
+    <0>com.misterdownloadmanager.android.debug::timeout-total:
+      expirationTime=86501568, windowSizeMs=86400000, countLimit=10, countInWindow=0, inQuotaTime=0
+    <0>com.google.android.gms::timeout-reg:
+      expirationTime=86475836, windowSizeMs=86400000, countLimit=3, countInWindow=0, inQuotaTime=0
+    <0>com.google.android.gms::.schedulePersisted():
+--
+  JOB #u0a216/1: cd254a2 com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+    u0a216 tag=*job*u/com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+    Source: uid=u0a216 user=0 pkg=com.misterdownloadmanager.android.debug
+    JobInfo:
+      Service: com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+      Priority: 500 [MAX]
+      Flags: 20
+      Internal flags: 1 HAS_FOREGROUND_EXEMPTION
+      Requires: charging=false batteryNotLow=false deviceIdle=false
+--
+    10216:com.misterdownloadmanager.android.debug=false
+    10215:com.google.android.providers.media.module=false
+    10209:com.google.android.permissioncontroller=false
+    10197:com.google.android.ext.services=false
+    10196:com.google.android.rkpdapp=false
+--
+    ##u0a216/1 from u0a216 active: com.misterdownloadmanager.android.debug [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+    ##u0a215/-200 from u0a215 active: com.google.android.providers.media.module [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+    #androidx.work.systemjobscheduler:u0a215/2 from u0a215 active: com.google.android.providers.media.module [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+    #androidx.work.systemjobscheduler:u0a215/1 from u0a215 active: com.google.android.providers.media.module [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+    ##u0a215/-500 from u0a215 active: com.google.android.providers.media.module [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+--
+    ##u0a216/1 from u0a216: com.misterdownloadmanager.android.debug RUNNABLE
+    ##u0a215/-200 from u0a215: com.google.android.providers.media.module RUNNABLE
+    #androidx.work.systemjobscheduler:u0a215/2 from u0a215: com.google.android.providers.media.module RUNNABLE
+    #androidx.work.systemjobscheduler:u0a215/1 from u0a215: com.google.android.providers.media.module RUNNABLE
+    ##u0a215/-500 from u0a215: com.google.android.providers.media.module RUNNABLE
+--
+    TopAppTimer{<0>com.misterdownloadmanager.android.debug} NOT active
+    
+    Cached execution stats:
+      <0>com.google.android.ext.services
+        ACTIVE: expirationTime=86493301, allowedTimePerPeriodMs=1200000, windowSizeMs=3600000, jobCountLimit=75, sessionCountLimit=75, executionTimeInWindow=0, bgJobCountInWindow=0, executionTimeInMaxPeriod=0, bgJobCountInMaxPeriod=0, sessionCountInWindow=0, inQuotaTime=0, rateLimitJobCountExpirationTime=0, rateLimitJobCountWindow=0, rateLimitSessionCountExpirationTime=0, rateLimitSessionCountWindow=0
+--
+      <0>com.misterdownloadmanager.android.debug
+        ACTIVE: expirationTime=86509902, allowedTimePerPeriodMs=1200000, windowSizeMs=3600000, jobCountLimit=75, sessionCountLimit=75, executionTimeInWindow=0, bgJobCountInWindow=0, executionTimeInMaxPeriod=0, bgJobCountInMaxPeriod=0, sessionCountInWindow=0, inQuotaTime=0, rateLimitJobCountExpirationTime=0, rateLimitJobCountWindow=0, rateLimitSessionCountExpirationTime=0, rateLimitSessionCountWindow=0
+      <0>com.google.android.gms
+        EXEMPTED: expirationTime=86480236, allowedTimePerPeriodMs=1200000, windowSizeMs=2400000, jobCountLimit=75, sessionCountLimit=75, executionTimeInWindow=0, bgJobCountInWindow=0, executionTimeInMaxPeriod=0, bgJobCountInMaxPeriod=0, sessionCountInWindow=0, inQuotaTime=0, rateLimitJobCountExpirationTime=0, rateLimitJobCountWindow=0, rateLimitSessionCountExpirationTime=0, rateLimitSessionCountWindow=0
+      <0>com.google.android.tts
+--
+      <0>com.misterdownloadmanager.android.debug: ShrinkableDebits { debit tally: 0, bucket: 0 }
+      <0>com.google.android.gms: ShrinkableDebits { debit tally: 0, bucket: 6 }
+      <0>com.google.android.tts: ShrinkableDebits { debit tally: 0, bucket: 0 }
+      <0>com.google.android.googlesdksetup: ShrinkableDebits { debit tally: 0, bucket: 0 }
+      <0>com.google.android.partnersetup: ShrinkableDebits { debit tally: 0, bucket: 0 }
+--
+  0-ComponentInfo{com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob}: com.misterdownloadmanager.android.debug
+  0-ComponentInfo{android/com.android.server.companion.association.InactiveAssociationsRemovalService}: system
+  0-ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.safetycenter.service.SafetyCenterBackgroundRefreshJobService}: com.google.android.permissioncontroller
+  0-ComponentInfo{com.google.android.dialer/com.android.voicemail.impl.StatusCheckJobService}: com.google.android.dialer
+  0-ComponentInfo{com.google.android.partnersetup/com.google.android.partnersetup.RlzPingJobService}: com.google.android.partnersetup
+--
+  10216: {com.misterdownloadmanager.android.debug}
+
+Current stats at 2026-12-05-09-20-54 (-1m32s314ms) over +1m32s314ms:
+  Max concurrency: 12 total, 1 foreground
+  
+--
+  u0a216 / com.misterdownloadmanager.android.debug:
+    1x pending 25% 1x active-top (active-top)
+
+  Job history:
+          -35s586ms    STOP: #u0a145/1006 @androidx.work.systemjobscheduler@com.google.android.apps.messaging/androidx.work.impl.background.systemjob.SystemJobService app called jobFinished
+--
+          -22s874ms   START: #u0a216/1 com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+          -22s086ms    STOP: #u0a139/8192 com.google.android.partnersetup/.ClientIdJobService app called jobFinished
+          -21s772ms    STOP: #u0a147/-151 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService app called jobFinished
+          -21s287ms   START: #u0a147/-43 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+          -21s277ms    STOP: #u0a147/-43 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService canceled
+--
+  Slot #1(ID=222155447): cd254a2 #u0a216/1 com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+    Running for: +22s280ms, timeout at: +4m38s17ms
+    Remaining execution limits: [+5h59m37s720ms, +11h59m37s720ms]
+      u0a216 tag=*job*u/com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+      Source: uid=u0a216 user=0 pkg=com.misterdownloadmanager.android.debug
+      Required constraints: CONNECTIVITY [0x10000000]
+      Dynamic constraints:
+      Tracking: CONNECTIVITY QUOTA
+      Implicit constraints:
+--
+    PackageStats{0-com.misterdownloadmanager.android.debug#runEJ=0 #runReg=1 #stagedEJ=0 #stagedReg=0 }
+    PackageStats{0-com.google.android.as#runEJ=0 #runReg=1 #stagedEJ=0 #stagedReg=0 }
+    PackageStats{0-com.google.android.googlequicksearchbox#runEJ=0 #runReg=1 #stagedEJ=0 #stagedReg=0 }
+  
+  User Grace Period: {}

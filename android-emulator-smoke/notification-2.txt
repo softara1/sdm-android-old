@@ -1,0 +1,8 @@
+                android.title=String (Mister Download Manager)
+                android.subText=null
+                android.text=String (1 downloading, 321 KB/s)
+                android.progress=Integer (0)
+                android.title=String (smoke.bin)
+                android.subText=null
+                android.text=String (9% · 125 KB/s · 6 min)
+                android.progress=Integer (8)

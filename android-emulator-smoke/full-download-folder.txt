@@ -1,0 +1,6 @@
+/sdcard/Download/MisterDownloadManager/queue5.bin
+/sdcard/Download/MisterDownloadManager/queue4.bin
+/sdcard/Download/MisterDownloadManager/queue1.bin
+/sdcard/Download/MisterDownloadManager/queue2.bin
+/sdcard/Download/MisterDownloadManager/smoke.bin
+/sdcard/Download/MisterDownloadManager/queue3.bin

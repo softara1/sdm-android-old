@@ -1,0 +1,79 @@
+  JOB #u0a192/1: ae8c40e com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+    u0a192 tag=*job*/com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob#1
+    Source: uid=u0a192 user=0 pkg=com.misterdownloadmanager.android.debug
+    JobInfo:
+      Service: com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+      Priority: 500 [MAX]
+      Flags: 20
+      Internal flags: 1 HAS_FOREGROUND_EXEMPTION
+      Requires: charging=false batteryNotLow=false deviceIdle=false
+--
+  ##u0a192/1 from u0a192 active: com.misterdownloadmanager.android.debug [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+  ##u0a189/1 from u0a189 active: com.google.android.devicelockcontroller [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+  ##u0a186/2 from u0a186 active: com.google.android.rkpdapp [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+  ##u0a182/-200 from u0a182 active: com.google.android.providers.media.module [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+  ##u0a182/-500 from u0a182 active: com.google.android.providers.media.module [RUN_ANY_IN_BACKGROUND allowed] RUNNABLE
+--
+  ##u0a192/1 from u0a192: com.misterdownloadmanager.android.debug RUNNABLE
+  ##u0a189/1 from u0a189: com.google.android.devicelockcontroller RUNNABLE
+  ##u0a186/2 from u0a186: com.google.android.rkpdapp RUNNABLE
+  ##u0a182/-200 from u0a182: com.google.android.providers.media.module RUNNABLE
+  ##u0a182/-500 from u0a182: com.google.android.providers.media.module RUNNABLE
+--
+  TopAppTimer{<0>com.misterdownloadmanager.android.debug} NOT active
+  
+  Cached execution stats:
+    <0>com.google.android.youtube
+      ACTIVE: expirationTime=86454554, allowedTimePerPeriodMs=600000, windowSizeMs=600000, jobCountLimit=75, sessionCountLimit=75, executionTimeInWindow=0, bgJobCountInWindow=0, executionTimeInMaxPeriod=0, bgJobCountInMaxPeriod=0, sessionCountInWindow=0, inQuotaTime=0, rateLimitJobCountExpirationTime=0, rateLimitJobCountWindow=0, rateLimitSessionCountExpirationTime=0, rateLimitSessionCountWindow=0
+--
+    <0>com.misterdownloadmanager.android.debug
+      ACTIVE: expirationTime=86496120, allowedTimePerPeriodMs=600000, windowSizeMs=600000, jobCountLimit=75, sessionCountLimit=75, executionTimeInWindow=0, bgJobCountInWindow=0, executionTimeInMaxPeriod=0, bgJobCountInMaxPeriod=0, sessionCountInWindow=0, inQuotaTime=0, rateLimitJobCountExpirationTime=0, rateLimitJobCountWindow=0, rateLimitSessionCountExpirationTime=0, rateLimitSessionCountWindow=0
+    <0>com.google.android.gms
+      EXEMPTED: expirationTime=86468085, allowedTimePerPeriodMs=600000, windowSizeMs=600000, jobCountLimit=75, sessionCountLimit=75, executionTimeInWindow=0, bgJobCountInWindow=0, executionTimeInMaxPeriod=0, bgJobCountInMaxPeriod=0, sessionCountInWindow=0, inQuotaTime=0, rateLimitJobCountExpirationTime=0, rateLimitJobCountWindow=0, rateLimitSessionCountExpirationTime=0, rateLimitSessionCountWindow=0
+    <0>com.google.android.tts
+--
+    <0>com.misterdownloadmanager.android.debug: ShrinkableDebits { debit tally: 0, bucket: 0 }
+    <0>com.google.android.gms: ShrinkableDebits { debit tally: 0, bucket: 6 }
+    <0>com.google.android.googlesdksetup: ShrinkableDebits { debit tally: 0, bucket: 0 }
+    <0>com.google.android.partnersetup: ShrinkableDebits { debit tally: 0, bucket: 0 }
+    <0>com.google.android.apps.nexuslauncher: ShrinkableDebits { debit tally: 0, bucket: 0 }
+--
+  0-ComponentInfo{com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob}: com.misterdownloadmanager.android.debug
+  0-ComponentInfo{com.google.android.contacts/com.google.android.apps.contacts.shortcut.ShortcutJobService}: com.google.android.contacts
+  0-ComponentInfo{com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksBackgroundJobService}: com.google.android.inputmethod.latin
+  0-ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.safetycenter.service.SafetyCenterBackgroundRefreshJobService}: com.google.android.permissioncontroller
+  0-ComponentInfo{com.google.android.dialer/com.android.voicemail.impl.StatusCheckJobService}: com.google.android.dialer
+--
+  10192: {com.misterdownloadmanager.android.debug}
+
+Current stats at 2026-12-05-08-58-02 (-1m22s304ms) over +1m22s304ms:
+  Max concurrency: 12 total, 1 foreground
+  
+--
+  u0a192 / com.misterdownloadmanager.android.debug:
+    1x pending 28% 1x active-top (active-top)
+
+  Job history:
+          -28s644ms   START: #u0a155/7 com.google.android.contacts/com.google.android.apps.contacts.shortcut.ShortcutJobService
+--
+          -23s120ms   START: #u0a192/1 com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+          -22s693ms   START: #u0a118/1728 com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService
+          -22s343ms START-P: #u0a118/1976 com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService
+          -22s233ms START-P: #u0a118/1981 com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService
+          -21s083ms    STOP: #u0a118/1728 com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService unexpectedly disconnected
+--
+  Slot #1(ID=13886233): ae8c40e #u0a192/1 com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob
+    Running for: +22s855ms, timeout at: +4m37s334ms
+    Remaining execution limits: [+5h59m37s145ms, +11h59m37s145ms]
+      u0a192 tag=*job*/com.misterdownloadmanager.android.debug/com.misterdownloadmanager.android.TransferJob#1
+      Source: uid=u0a192 user=0 pkg=com.misterdownloadmanager.android.debug
+      Required constraints: CONNECTIVITY [0x10000000]
+      Preferred constraints:
+      Dynamic constraints:
+      Tracking: CONNECTIVITY QUOTA
+--
+    PackageStats{0-com.misterdownloadmanager.android.debug#runEJ=0 #runReg=1 #stagedEJ=0 #stagedReg=0 }
+    PackageStats{0-com.google.android.dialer#runEJ=0 #runReg=1 #stagedEJ=0 #stagedReg=0 }
+  
+  User Grace Period: {}
+  

@@ -1,0 +1,56 @@
+2026-12-05T08:58:30.491915Z  INFO ThreadId(02) mdm_app::android: Mister Download Manager 0.6.0-pre.1 (720a1b4) starting on Android
+2026-12-05T08:58:30.501667Z  INFO ThreadId(11) mdm_app::android: the activity is in front
+2026-12-05T08:58:30.502029Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T08:58:30.802130Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:58:31.146706Z  INFO ThreadId(02) mdm_app::theme: medium font: /system/fonts/Roboto-Regular.ttf [("ital", 0.0), ("wdth", 100.0), ("wght", 500.0)]
+2026-12-05T08:58:31.193654Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T08:58:31.364750Z  INFO ThreadId(02) mdm_app::app: first start's setup: Need { language: true, helpers: false, extension: false }
+2026-12-05T08:58:31.364896Z  INFO ThreadId(02) mdm_app::app: first start: the phone's Welcome page
+2026-12-05T08:58:31.454366Z  INFO ThreadId(02) mdm_app::app: torrents: Open magnet links and .torrent files with MDM settled off
+2026-12-05T08:58:31.454521Z  INFO ThreadId(02) mdm_app::crash: window opened: main
+2026-12-05T08:58:32.208439Z  INFO ThreadId(02) mdm_app::renderer: first frame drawn, 0 ms after start
+2026-12-05T08:58:32.217765Z  INFO ThreadId(02) mdm_app::android: first frame drawn
+2026-12-05T08:58:32.445353Z  INFO sign-ins mdm_app::secrets: sign-ins: kept in the system's keychain
+2026-12-05T08:58:33.080180Z  INFO helpers-unpack mdm_tools::android: helpers ready in /data/user/0/com.misterdownloadmanager.android.debug/files/mdm/helpers
+2026-12-05T08:58:49.054240Z  INFO ThreadId(11) mdm_app::android: the activity is in the background
+2026-12-05T08:58:49.056590Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStop notification to application
+2026-12-05T08:58:49.056763Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward saveState notification to application
+2026-12-05T08:58:49.059844Z  INFO   activity-end mdm_app::app: the session is ending: stopping the downloads and saving the list
+2026-12-05T08:58:49.101276Z  INFO   activity-end mdm_app::app: the list is saved (41 ms)
+2026-12-05T08:58:50.302244Z  INFO ThreadId(02) mdm_app::android: Mister Download Manager 0.6.0-pre.1 (720a1b4) starting on Android
+2026-12-05T08:58:50.317134Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T08:58:50.317176Z  INFO ThreadId(11) mdm_app::android: the activity is in front
+2026-12-05T08:58:50.451499Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:58:50.613496Z  INFO ThreadId(02) mdm_app::theme: medium font: /system/fonts/Roboto-Regular.ttf [("ital", 0.0), ("wdth", 100.0), ("wght", 500.0)]
+2026-12-05T08:58:50.624329Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T08:58:50.658010Z  INFO ThreadId(02) mdm_app::crash: window opened: main
+2026-12-05T08:58:50.993568Z  INFO ThreadId(02) mdm_app::renderer: first frame drawn, 0 ms after start
+2026-12-05T08:58:50.993823Z  INFO ThreadId(02) mdm_app::android: first frame drawn
+2026-12-05T08:59:01.713612Z  INFO sign-ins mdm_app::secrets: sign-ins: kept in the system's keychain
+2026-12-05T08:59:01.830710Z  INFO ThreadId(02) mdm_app::wake: wake: keeping the computer awake: Mister Download Manager is downloading
+2026-12-05T08:59:11.089873Z  INFO ThreadId(11) mdm_app::android: the activity is in the background
+2026-12-05T08:59:11.091333Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStop notification to application
+2026-12-05T08:59:11.092128Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward saveState notification to application
+2026-12-05T08:59:25.170737Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T08:59:25.170859Z  INFO ThreadId(11) mdm_app::android: the activity is in front
+2026-12-05T08:59:32.942788Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:59:40.236702Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:59:40.397551Z  INFO ThreadId(02) mdm_app::android: display: density 2, font scale 1, winit's scale 2.625: zoom x0.7619048
+2026-12-05T08:59:40.587668Z  INFO ThreadId(02) mdm_app::app: interface size 100%
+2026-12-05T08:59:41.267994Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:59:50.022493Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:59:56.795669Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T08:59:57.040390Z  INFO ThreadId(02) mdm_app::android: display: density 2.625, font scale 1, winit's scale 2.625: zoom x1
+2026-12-05T08:59:57.261167Z  INFO ThreadId(02) mdm_app::app: interface size 100%
+2026-12-05T08:59:57.370200Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T09:00:07.855701Z  INFO ThreadId(11) mdm_app::android: the activity is in the background
+2026-12-05T09:00:07.858398Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStop notification to application
+2026-12-05T09:00:07.860264Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward saveState notification to application
+2026-12-05T09:02:13.973397Z  INFO background mdm_app::wake: wake: no longer keeping the computer awake
+2026-12-05T09:02:17.730347Z  INFO ThreadId(11) mdm_app::android: the activity is in front
+2026-12-05T09:02:17.730348Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T09:02:19.879554Z  INFO ThreadId(11) mdm_app::android: the activity is in the background
+2026-12-05T09:02:19.899086Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStop notification to application
+2026-12-05T09:02:19.905294Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward saveState notification to application
+2026-12-05T09:02:26.584396Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T09:02:26.584529Z  INFO ThreadId(11) mdm_app::android: the activity is in front

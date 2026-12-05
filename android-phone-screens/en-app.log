@@ -1,0 +1,75 @@
+2026-12-05T09:03:27.550754Z  INFO ThreadId(02) mdm_app::android: Mister Download Manager 0.6.0-pre.1 (720a1b4) starting on Android
+2026-12-05T09:03:27.566698Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T09:03:27.566792Z  INFO ThreadId(11) mdm_app::android: the activity is in front
+2026-12-05T09:03:27.652714Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T09:03:27.755698Z  INFO ThreadId(02) mdm_app::theme: medium font: /system/fonts/Roboto-Regular.ttf [("ital", 0.0), ("wdth", 100.0), ("wght", 500.0)]
+2026-12-05T09:03:27.774852Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T09:03:27.834738Z  INFO ThreadId(02) mdm_app::app: torrents: Open magnet links and .torrent files with MDM settled off
+2026-12-05T09:03:27.834816Z  INFO ThreadId(02) mdm_app::crash: window opened: main
+2026-12-05T09:03:27.997044Z  INFO helpers-unpack mdm_tools::android: helpers ready in /data/user/0/com.misterdownloadmanager.android.debug/files/mdm/helpers
+2026-12-05T09:03:28.111485Z  INFO ThreadId(02) mdm_app::renderer: first frame drawn, 0 ms after start
+2026-12-05T09:03:28.111691Z  INFO ThreadId(02) mdm_app::android: first frame drawn
+2026-12-05T09:03:30.765226Z  INFO       sign-ins mdm_app::secrets: sign-ins: kept in the system's keychain
+2026-12-05T09:03:40.592239Z  INFO ThreadId(02) mdm_app::wake: wake: keeping the computer awake: Mister Download Manager is downloading
+2026-12-05T09:03:49.019548Z  INFO ThreadId(02) mdm_app::wake: wake: no longer keeping the computer awake
+2026-12-05T09:03:50.715059Z  INFO ThreadId(02) mdm_app::wake: wake: keeping the computer awake: Mister Download Manager is downloading
+2026-12-05T09:04:21.779144Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:04:28.165655Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:04:30.240318Z  INFO ThreadId(02) mdm_app::crash: window opened: progress
+2026-12-05T09:04:37.468982Z  INFO ThreadId(02) mdm_app::crash: window closed: progress
+2026-12-05T09:04:39.556416Z  INFO ThreadId(02) mdm_app::app: command VideoPage
+2026-12-05T09:04:39.602642Z  INFO ThreadId(02) mdm_app::crash: window opened: video-page
+2026-12-05T09:04:46.505086Z  INFO ThreadId(02) mdm_app::crash: window closed: video-page
+2026-12-05T09:04:59.701441Z  INFO ThreadId(02) mdm_app::theme: dark mode: true (the phone's: true)
+2026-12-05T09:05:09.862763Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:05:16.303501Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:05:18.317307Z  INFO ThreadId(02) mdm_app::crash: window opened: progress
+2026-12-05T09:05:25.559121Z  INFO ThreadId(02) mdm_app::crash: window closed: progress
+2026-12-05T09:05:27.655103Z  INFO ThreadId(02) mdm_app::app: command VideoPage
+2026-12-05T09:05:27.688386Z  INFO ThreadId(02) mdm_app::crash: window opened: video-page
+2026-12-05T09:05:34.654209Z  INFO ThreadId(02) mdm_app::crash: window closed: video-page
+2026-12-05T09:05:50.839629Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T09:06:01.533611Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:06:07.931445Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:06:09.938226Z  INFO ThreadId(02) mdm_app::crash: window opened: progress
+2026-12-05T09:06:17.236279Z  INFO ThreadId(02) mdm_app::crash: window closed: progress
+2026-12-05T09:06:19.288862Z  INFO ThreadId(02) mdm_app::app: command VideoPage
+2026-12-05T09:06:19.324356Z  INFO ThreadId(02) mdm_app::crash: window opened: video-page
+2026-12-05T09:06:26.188545Z  INFO ThreadId(02) mdm_app::crash: window closed: video-page
+2026-12-05T09:06:39.439102Z  INFO ThreadId(02) mdm_app::theme: dark mode: true (the phone's: true)
+2026-12-05T09:06:50.115005Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:06:56.719566Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:06:58.741596Z  INFO ThreadId(02) mdm_app::crash: window opened: progress
+2026-12-05T09:07:06.481048Z  INFO ThreadId(02) mdm_app::crash: window closed: progress
+2026-12-05T09:07:08.640886Z  INFO ThreadId(02) mdm_app::app: command VideoPage
+2026-12-05T09:07:08.683315Z  INFO ThreadId(02) mdm_app::crash: window opened: video-page
+2026-12-05T09:07:15.818315Z  INFO ThreadId(02) mdm_app::crash: window closed: video-page
+2026-12-05T09:07:32.065123Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T09:07:43.330641Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:07:49.242528Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:07:51.235477Z  INFO ThreadId(02) mdm_app::crash: window opened: progress
+2026-12-05T09:07:58.920397Z  INFO ThreadId(02) mdm_app::crash: window closed: progress
+2026-12-05T09:08:00.813540Z  INFO ThreadId(02) mdm_app::app: command VideoPage
+2026-12-05T09:08:00.859542Z  INFO ThreadId(02) mdm_app::crash: window opened: video-page
+2026-12-05T09:08:08.164812Z  INFO ThreadId(02) mdm_app::crash: window closed: video-page
+2026-12-05T09:08:21.273883Z  INFO ThreadId(02) mdm_app::theme: dark mode: true (the phone's: true)
+2026-12-05T09:08:31.977353Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:08:37.983228Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:08:40.075879Z  INFO ThreadId(02) mdm_app::crash: window opened: progress
+2026-12-05T09:08:47.383059Z  INFO ThreadId(02) mdm_app::crash: window closed: progress
+2026-12-05T09:08:49.484879Z  INFO ThreadId(02) mdm_app::app: command VideoPage
+2026-12-05T09:08:49.550317Z  INFO ThreadId(02) mdm_app::crash: window opened: video-page
+2026-12-05T09:08:56.624900Z  INFO ThreadId(02) mdm_app::crash: window closed: video-page
+2026-12-05T09:09:12.852511Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T09:09:17.432618Z  INFO ThreadId(02) mdm_app::android: display: density 2, font scale 1, winit's scale 2.625: zoom x0.7619048
+2026-12-05T09:09:17.639287Z  INFO ThreadId(02) mdm_app::app: interface size 100%
+2026-12-05T09:09:17.900291Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T09:09:32.882319Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:09:39.704330Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:09:41.904443Z  INFO ThreadId(02) mdm_app::theme: dark mode: true (the phone's: true)
+2026-12-05T09:09:51.134336Z  INFO ThreadId(02) mdm_app::crash: window opened: file-info
+2026-12-05T09:09:57.680446Z  INFO ThreadId(02) mdm_app::crash: window closed: file-info
+2026-12-05T09:09:59.686742Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T09:10:04.311706Z  INFO ThreadId(02) mdm_app::android: display: density 2.625, font scale 1, winit's scale 2.625: zoom x1
+2026-12-05T09:10:04.417633Z  INFO ThreadId(02) mdm_app::app: interface size 100%
+2026-12-05T09:10:04.789531Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change

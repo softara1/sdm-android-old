@@ -1,0 +1,29 @@
+2026-12-05T09:25:29.169045Z  INFO ThreadId(02) mdm_app::android: Mister Download Manager 0.6.0-pre.1 (720a1b4) starting on Android
+2026-12-05T09:25:29.206488Z  WARN ThreadId(02) winit::platform_impl::android: TODO: forward onStart notification to application
+2026-12-05T09:25:29.206780Z  INFO ThreadId(11) mdm_app::android: the activity is in front
+2026-12-05T09:25:29.271419Z  WARN ThreadId(02) winit::platform_impl::android: TODO: find a way to notify application of content rect change
+2026-12-05T09:25:29.353026Z  INFO ThreadId(02) mdm_app::theme: medium font: /system/fonts/Roboto-Regular.ttf [("ital", 0.0), ("wdth", 100.0), ("wght", 500.0)]
+2026-12-05T09:25:29.362062Z  INFO ThreadId(02) mdm_app::theme: dark mode: false (the phone's: false)
+2026-12-05T09:25:29.421112Z  INFO ThreadId(02) mdm_app::app: first start's setup: Need { language: true, helpers: false, extension: false }
+2026-12-05T09:25:29.421381Z  INFO ThreadId(02) mdm_app::app: first start: the phone's Welcome page
+2026-12-05T09:25:29.437479Z  INFO ThreadId(02) mdm_app::app: torrents: Open magnet links and .torrent files with MDM settled off
+2026-12-05T09:25:29.437534Z  INFO ThreadId(02) mdm_app::crash: window opened: main
+2026-12-05T09:25:29.804053Z  INFO ThreadId(02) mdm_app::renderer: first frame drawn, 0 ms after start
+2026-12-05T09:25:29.804258Z  INFO ThreadId(02) mdm_app::android: first frame drawn
+2026-12-05T09:25:30.143140Z  INFO helpers-unpack mdm_tools::android: helpers ready in /data/user/0/com.misterdownloadmanager.android.debug/files/mdm/helpers
+2026-12-05T09:25:30.539462Z  INFO       sign-ins mdm_app::secrets: sign-ins: kept in the system's keychain
+2026-12-05T09:25:33.856890Z  INFO        warm-up mdm_app::android: yt-dlp warmed up in 1484 ms
+2026-12-05T09:25:45.259060Z  INFO ThreadId(11) mdm_app::android: an address this edition doesn't download from, not added
+2026-12-05T09:25:45.342090Z  INFO ThreadId(11) mdm_app::android: an address this edition doesn't download from, not added
+2026-12-05T09:25:45.467538Z  INFO ThreadId(11) mdm_app::android: an address this edition doesn't download from, not added
+2026-12-05T09:25:48.952446Z  INFO ThreadId(02) mdm_app::wake: wake: keeping the computer awake: Mister Download Manager is downloading
+2026-12-05T09:25:50.854370Z  INFO ThreadId(02) mdm_app::wake: wake: no longer keeping the computer awake
+2026-12-05T09:25:53.665653Z  INFO mdm-video-lookup mdm_tools::resolve: video look-up's User-Agent, yt-dlp's own
+2026-12-05T09:25:54.727423Z  INFO ThreadId(02) mdm_app::wake: wake: keeping the computer awake: Mister Download Manager is downloading
+2026-12-05T09:25:56.396759Z  INFO mdm-video-lookup mdm_tools::proc: yt-dlp's JavaScript runtime: --js-runtimes quickjs:/data/user/0/com.misterdownloadmanager.android.debug/files/mdm/helpers/bin/qjs
+2026-12-05T09:25:57.308314Z  INFO      user-agents mdm_tools::agents: user-agent list asked for: New
+2026-12-05T09:26:02.556810Z  INFO ThreadId(43) mdm_tools::video: a video download starts from the look-up it was chosen from
+2026-12-05T09:26:07.104416Z  INFO ThreadId(02) mdm_app::wake: wake: no longer keeping the computer awake
+2026-12-05T09:26:08.475727Z  INFO ThreadId(58) mdm_tools::video: a video download starts from the look-up it was chosen from
+2026-12-05T09:26:08.520199Z  INFO ThreadId(02) mdm_app::wake: wake: keeping the computer awake: Mister Download Manager is downloading
+2026-12-05T09:26:15.854459Z  INFO ThreadId(02) mdm_app::wake: wake: no longer keeping the computer awake

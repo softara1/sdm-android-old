@@ -1,0 +1,4 @@
+2026-12-05T09:25:29.421112Z  INFO ThreadId(02) mdm_app::app: first start's setup: Need { language: true, helpers: false, extension: false }
+2026-12-05T09:25:29.421381Z  INFO ThreadId(02) mdm_app::app: first start: the phone's Welcome page
+2026-12-05T09:25:29.804053Z  INFO ThreadId(02) mdm_app::renderer: first frame drawn, 0 ms after start
+2026-12-05T09:25:29.804258Z  INFO ThreadId(02) mdm_app::android: first frame drawn
