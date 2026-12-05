@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: sdm-rebrand
-      - name: Apply the help-links patch
+      - name: Apply the smoke/filenames patch
         run: |
           python3 - <<'PYEOF'
           def sub(path, pairs):
@@ -20,32 +20,34 @@ jobs:
                   assert c == 1, (path, old[:60], c)
                   s = s.replace(old, new)
               open(path, 'w', encoding='utf-8').write(s)
-              print('OK', path, len(pairs))
-          sub('crates/app/src/help.rs', [
-              ('pub const SITE: &str = "https://misterdownloadmanager.com";',
-               'pub const SITE: &str = "https://softara.yoo7.com";'),
-              ('/// The website\'s address of a user guide page in the language `lang` (an interface language\n/// code): `doc` is the page\'s file in docs/ with an optional section (`"video.md"`,\n/// `"README.md#tutorials"`; the guide\'s contents are README.md), `""` the home page. The mapping\n/// is build.py\'s: docs/README.md is /help/, docs/<page>.md /help/<page>.html.\npub fn page_url(doc: &str, lang: &str) -> String {\n    let (file, anchor) = match doc.split_once(\'#\') {\n        Some((file, anchor)) => (file, format!("#{anchor}")),\n        None => (doc, String::new()),\n    };\n    let path = match file {\n        "" => "/".to_owned(),\n        "README.md" => "/help/".to_owned(),\n        page => format!("/help/{}.html", page.strip_suffix(".md").unwrap_or(page)),\n    };\n    let folder = site_lang(lang).map(|l| format!("/{l}")).unwrap_or_default();\n    format!("{SITE}{folder}{path}{anchor}")\n}\n',
-               '/// SDM: the guide has no pages of its own yet, so every help link goes to the Softara forum\n/// (the same fallback the Windows app uses) until they are approved.\npub fn page_url(_doc: &str, _lang: &str) -> String {\n    SITE.to_string()\n}\n'),
-              ('/// The website\'s page that thanks everyone who sent a pull request, opened an issue or joined a\n/// conversation (About\'s **Contributors**), in the language `lang` when the site has it. Not a\n/// guide page: [`page_url`] would map it under `/help/`.\npub(crate) fn contributors_page(lang: &str) -> String {\n    let folder = site_lang(lang).map(|l| format!("/{l}")).unwrap_or_default();\n    format!("{SITE}{folder}/contributors.html")\n}\n',
-               '/// The people who made the download manager are thanked in ATTRIBUTION.md, shipped with the\n/// source (GPL): About\'s **Contributors**.\npub(crate) fn contributors_page(_lang: &str) -> String {\n    format!("{REPO}/blob/main/ATTRIBUTION.md")\n}\n'),
-              ('/// The website\'s privacy policy (what MDM sends and keeps), in the language `lang` when the site\n/// has it: About\'s **Privacy policy** and the phone\'s Settings → Help. Google Play asks for it\n/// inside the app, not only on the store\'s listing.\npub fn privacy_page(lang: &str) -> String {\n    let folder = site_lang(lang).map(|l| format!("/{l}")).unwrap_or_default();\n    format!("{SITE}{folder}/privacy.html")\n}\n',
-               '/// SDM: no privacy page of its own yet; the forum stands in (see [`page_url`]).\npub fn privacy_page(_lang: &str) -> String {\n    SITE.to_string()\n}\n'),
-              ('    fn help_pages_are_the_websites_in_the_interface_language() {\n        let at = |doc, lang| page_url(doc, lang);\n        assert_eq!(\n            at("README.md", "en"),\n            "https://misterdownloadmanager.com/help/"\n        );\n        assert_eq!(\n            at("README.md#tutorials", "en"),\n            "https://misterdownloadmanager.com/help/#tutorials"\n        );\n        assert_eq!(\n            at("video.md", "de"),\n            "https://misterdownloadmanager.com/de/help/video.html"\n        );\n        assert_eq!(\n            at("queues-and-scheduler.md#the-scheduler-window", "ar"),\n            "https://misterdownloadmanager.com/ar/help/queues-and-scheduler.html#the-scheduler-window"\n        );\n        assert_eq!(at("", "fr"), "https://misterdownloadmanager.com/fr/");\n        assert_eq!(at("", "en"), "https://misterdownloadmanager.com/");\n        // The site\'s folders: its own codes, a region read as its language, else English.\n        for (lang, folder) in [\n            ("pt-br", "/pt-br"),\n            ("pt", "/pt"),\n            ("zh-hans", "/zh-hans"),\n            ("es-mx", "/es"),\n            ("fr-ca", "/fr"),\n            ("zh-hant", ""),\n            ("sv", ""),\n            ("ca-es-valencia", ""),\n            ("he", ""),\n            ("", ""),\n        ] {\n            assert_eq!(\n                at("options.md", lang),\n                format!("https://misterdownloadmanager.com{folder}/help/options.html"),\n                "{lang}"\n            );\n        }\n    }\n',
-               '    fn help_pages_are_the_websites_in_the_interface_language() {\n        // SDM: every help link is the Softara forum until the guide\'s pages are up.\n        for (doc, lang) in [\n            ("README.md", "en"),\n            ("README.md#tutorials", "en"),\n            ("video.md", "de"),\n            ("", "fr"),\n            ("", ""),\n        ] {\n            assert_eq!(page_url(doc, lang), SITE, "{doc} {lang}");\n        }\n    }\n'),
-              ('    fn the_contributors_page_is_the_websites_in_every_language() {\n        // English is at the root (SITE_LANGS leaves it out); the others get their folder, as\n        // page_url\'s pages do.\n        assert_eq!(\n            contributors_page("en"),\n            "https://misterdownloadmanager.com/contributors.html"\n        );\n        assert_eq!(\n            contributors_page("de"),\n            "https://misterdownloadmanager.com/de/contributors.html"\n        );\n        // A regional code reads its base language.\n        assert_eq!(\n            contributors_page("es-mx"),\n            "https://misterdownloadmanager.com/es/contributors.html"\n        );\n        // The site has Simplified Chinese only.\n        assert_eq!(\n            contributors_page("zh-hant"),\n            "https://misterdownloadmanager.com/contributors.html"\n        );\n    }\n',
-               '    fn the_contributors_page_is_the_websites_in_every_language() {\n        // SDM: ATTRIBUTION.md in the repo thanks everyone (GPL).\n        assert_eq!(\n            contributors_page("en"),\n            "https://github.com/softara1/sdm-android/blob/main/ATTRIBUTION.md"\n        );\n    }\n'),
+              print('OK', path)
+          sub('tools/android/smoke.sh', [
+              ('DL=/sdcard/Download/MisterDownloadManager',
+               'DL=/sdcard/Download/SDM'),
           ])
-          sub('crates/app/src/videolookup.rs', [
-              ('        assert!(\n            notice.url.starts_with("https://misterdownloadmanager.com/")\n                && notice.url.ends_with("/help/video.html#javascript-runtime"),\n            "{}",\n            notice.url\n        );',
-               '        assert_eq!(notice.url, "https://softara.yoo7.com");'),
+          sub('tools/android/release-files.mjs', [
+              ('const prefix = `MisterDownloadManager-${versionName}-android`;',
+               'const prefix = `SDM-${versionName}-android`;'),
           ])
-          s = open('crates/app/src/help.rs', encoding='utf-8').read()
-          assert 'misterdownloadmanager.com' not in s
+          sub('tools/android/build-android.mjs', [
+              ('`MisterDownloadManager-${versionName}-android-${edition}-${abi}-dev.apk`',
+               '`SDM-${versionName}-android-${edition}-${abi}-dev.apk`'),
+          ])
+          files = ['crates/tools/src/video.rs', 'crates/tools/src/pieces.rs', 'crates/engine/tests/rapidgator.rs', 'crates/engine/tests/mediafire.rs', 'crates/engine/tests/e2e.rs', 'crates/engine/src/state.rs', 'crates/engine/src/naming.rs', 'crates/engine/src/download.rs', 'crates/app/tests/move_many.rs', 'crates/app/tests/cli_json.rs', 'crates/app/src/relocate.rs', 'crates/app/src/resumeread.rs', 'crates/app/src/app.rs', 'crates/app/src/deleter.rs', 'crates/app/src/deferred_rename.rs', 'crates/app/src/dialogs.rs', 'crates/cli/src/lib.rs', 'tools/bench/bench.py', 'tools/android/smoke.sh', 'tools/lab/macos/verify.sh', 'tools/lab/macos/dmg-check.sh'] + ['crates/app/src/win32.rs']
+          tot = 0
+          for p in files:
+              raw = open(p, 'rb').read()
+              n = raw.count(b'mdm.part') + raw.count(b'mdm.json')
+              tot += n
+              raw = raw.replace(b'.mdm.part', b'.sdm.part').replace(b'.mdm.json', b'.sdm.json')
+              open(p, 'wb').write(raw)
+          print('ext refs replaced:', tot)
+          assert tot == 86, tot
           print('PATCH OK')
       - name: Commit and push
         run: |
           git config user.name ci
           git config user.email ci@users.noreply.github.com
           git add -A
-          git commit -q -m "SDM help links: every guide/privacy link goes to the Softara forum until the guide is up; contributors link is the repo's ATTRIBUTION.md"
+          git commit -q -m "SDM names: smoke test reads Download/SDM; APK files are SDM-<version>-android-*; download temp files are .sdm.part/.sdm.json"
           git push origin sdm-rebrand
