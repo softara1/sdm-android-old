@@ -1,0 +1,31 @@
+name: CI evidence export
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download artifacts of run 47499370577
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/ev
+          for n in android-phone-screens android-emulator-smoke android-emulator-smoke-36; do
+            gh run download 47499370577 --repo "$GITHUB_REPOSITORY" -n "$n" -D "/tmp/ev/$n"
+          done
+          find /tmp/ev -type f -size +40M -print -delete
+          find /tmp/ev -type f | head -300
+          du -sh /tmp/ev
+      - name: Push to branch ci-evidence
+        run: |
+          git config user.name ci
+          git config user.email ci@users.noreply.github.com
+          git checkout --orphan ci-evidence
+          git rm -rf -q .
+          cp -r /tmp/ev/. .
+          git add -A
+          git commit -q -m "CI evidence from run 47499370577"
+          git push -f origin ci-evidence
