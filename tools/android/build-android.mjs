@@ -223,7 +223,7 @@ async function dev(argv) {
   const built = path.join(ANDROID, "app", "build", "outputs", "apk", edition, "debug", `app-${edition}-debug.apk`);
   if (!fs.existsSync(built)) throw new Error(`the build left no ${built}`);
   fs.mkdirSync(out, { recursive: true });
-  const apk = path.join(out, `MisterDownloadManager-${versionName}-android-${edition}-${abi}-dev.apk`);
+  const apk = path.join(out, `SDM-${versionName}-android-${edition}-${abi}-dev.apk`);
   fs.copyFileSync(built, apk);
   const secs = Math.round((Date.now() - started) / 1000);
   console.log(`\n${apk}`);

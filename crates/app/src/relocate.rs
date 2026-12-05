@@ -12,7 +12,7 @@
 //! A resume state at the new place therefore means a whole part file is there with it. A move
 //! that fails undoes what it did, so the download stays where it was, whole; one that MDM's end
 //! cut short is finished or undone by [`settle`] at the next start, by that same rule. Only the
-//! download's own `.mdm.part` and `.mdm.json` are ever touched, never a finished file.
+//! download's own `.sdm.part` and `.sdm.json` are ever touched, never a finished file.
 
 use std::io;
 use std::path::{Path, PathBuf};
@@ -123,7 +123,7 @@ impl Gate {
 }
 
 /// Move a finished file to `to` (its name too): a rename on the same drive, else a copy (when it
-/// fits) under a temporary name beside `to` (`<name>.mdm.part`, held with `to`), which takes `to`'s
+/// fits) under a temporary name beside `to` (`<name>.sdm.part`, held with `to`), which takes `to`'s
 /// name only once it is whole, then the original deleted. A copy cut short (MDM closed, a drive
 /// unplugged) never leaves a short file under the final name. A copy whose original can't go
 /// (open in another program) is taken back: the file stays in one place. The folder is made if it

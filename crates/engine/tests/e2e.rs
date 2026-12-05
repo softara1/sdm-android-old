@@ -348,7 +348,7 @@ async fn a_servers_wrong_checksum_completes_with_a_warning() {
     assert_eq!(snap.checksum_warning, Some(mdm_engine::verify::Algo::Md5));
     assert_eq!(content_len(&out.path, 31), Some(1 << 20), "the file whole");
     assert_eq!(out.path, dir.path().join("served.bin"));
-    assert!(!dir.path().join("served.bin.mdm.part").exists());
+    assert!(!dir.path().join("served.bin.sdm.part").exists());
     assert!(
         said(&snap, "the server's MD5 checksum didn't match"),
         "{:?}",
@@ -387,7 +387,7 @@ async fn a_users_checksum_still_must_match() {
         matches!(err, mdm_engine::Error::ChecksumMismatch("SHA-256")),
         "{err}"
     );
-    assert!(dir.path().join("typed.bin.mdm.part").exists(), "kept");
+    assert!(dir.path().join("typed.bin.sdm.part").exists(), "kept");
     assert!(!dir.path().join("typed.bin").exists());
     // A published one (a hub's digest) binds as the user's does.
     let published = Options {
@@ -457,7 +457,7 @@ async fn a_wrong_checksum_fails_and_keeps_the_data() {
         "{err}"
     );
     assert!(
-        dir.path().join("bad.bin.mdm.part").exists(),
+        dir.path().join("bad.bin.sdm.part").exists(),
         "the data is kept"
     );
     assert!(!dir.path().join("bad.bin").exists());
@@ -2532,7 +2532,7 @@ async fn a_server_that_sometimes_ignores_ranges_still_completes() {
 async fn a_missing_folder_is_reported_and_nothing_restarts() {
     let dir = tempfile::tempdir().unwrap();
     let gone = dir.path().join("unplugged");
-    let err = Download::resume(gone.join("a.bin.mdm.json"), Default::default(), fast_opts())
+    let err = Download::resume(gone.join("a.bin.sdm.json"), Default::default(), fast_opts())
         .err()
         .expect("refused");
     assert!(

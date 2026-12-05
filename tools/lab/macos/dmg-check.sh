@@ -95,7 +95,7 @@ if [ -n "$MAIN" ]; then
   rs=$!; sleep 1
   t0=$(date +%s)
   prog=$(opened mdm /d "http://127.0.0.1:8197/sample-128M.bin" /p "$DL" /n) && { sleep 2; shoot "$prog" "$OUT/progress.png"; }
-  for _ in $(seq 180); do [ -f "$DL/sample-128M.bin" ] && [ ! -e "$DL/sample-128M.bin.mdm.part" ] && break; sleep 1; done
+  for _ in $(seq 180); do [ -f "$DL/sample-128M.bin" ] && [ ! -e "$DL/sample-128M.bin.sdm.part" ] && break; sleep 1; done
   if [ -f "$DL/sample-128M.bin" ] && [ "$(sha "$DL/sample-128M.bin")" = "$(sha "$srv/sample-128M.bin")" ]; then
     check PASS "a 128 MB download from a local server, in $(( $(date +%s) - t0 )) s, matches by SHA-256"
   else
@@ -106,7 +106,7 @@ if [ -n "$MAIN" ]; then
   if [ -n "$HTTPS_URL" ]; then
     f=$(basename "$HTTPS_URL")
     mdm /d "$HTTPS_URL" /p "$DL" /n
-    for _ in $(seq 120); do [ -f "$DL/$f" ] && [ ! -e "$DL/$f.mdm.part" ] && break; sleep 1; done
+    for _ in $(seq 120); do [ -f "$DL/$f" ] && [ ! -e "$DL/$f.sdm.part" ] && break; sleep 1; done
     if [ -f "$DL/$f" ] && [ "$(sha "$DL/$f")" = "$HTTPS_SHA" ]; then
       check PASS "an HTTPS download from GitHub ($f) matches by SHA-256"
     else

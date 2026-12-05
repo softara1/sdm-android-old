@@ -1848,7 +1848,7 @@ pub(crate) struct SaveAsPlace {
     look: Look,
     repaint: Option<egui::Context>,
     /// The early download's own place (#597), if the dialog started one: Save As keeps that
-    /// name even though its `.mdm.part` and `.mdm.json` sit beside it.
+    /// name even though its `.sdm.part` and `.sdm.json` sit beside it.
     own: Option<PathBuf>,
     /// The last question, Save As's text it is for (as the answer set it, once taken), and its
     /// answer to come. A new question asks on a thread of its own: one that hangs on a dead
@@ -6499,7 +6499,7 @@ pub fn preview_link_of(file: &Path) -> Option<PathBuf> {
 /// Remove `file`, a preview's leftover (its link, or a part file a player kept from being
 /// renamed), and the preview folder once it is empty (only an empty one goes). True while it
 /// is still there: a program holds it open (Windows), and it is tried again later. Only a name
-/// Preview makes is ever removed (a file in a `.mdm-preview` folder, or a `.mdm.part`), whatever
+/// Preview makes is ever removed (a file in a `.mdm-preview` folder, or a `.sdm.part`), whatever
 /// the list says.
 pub fn clear_preview_leftover(file: &Path) -> bool {
     let preview_dir = file
@@ -6508,7 +6508,7 @@ pub fn clear_preview_leftover(file: &Path) -> bool {
     let part = file
         .file_name()
         .and_then(|n| n.to_str())
-        .is_some_and(|n| n.ends_with(".mdm.part"));
+        .is_some_and(|n| n.ends_with(".sdm.part"));
     if preview_dir.is_none() && !part {
         return false;
     }
@@ -8893,7 +8893,7 @@ mod tests {
         assert_eq!(save_as, display_path(&gone.join("a.zip")));
     }
 
-    /// #597: with Start immediately on, the early download's own `.mdm.part` and `.mdm.json`
+    /// #597: with Start immediately on, the early download's own `.sdm.part` and `.sdm.json`
     /// sit beside its name. Picking the same folder in Save As keeps that name, so `adopt_early`
     /// sees no move and the download is not restarted.
     #[test]

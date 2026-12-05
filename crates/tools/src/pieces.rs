@@ -1171,7 +1171,7 @@ async fn fetch_piece(
     let file = run.file(i);
     let part = {
         let mut s = file.as_os_str().to_owned();
-        s.push(".mdm.part");
+        s.push(".sdm.part");
         PathBuf::from(s)
     };
     let size = data.len() as u64;

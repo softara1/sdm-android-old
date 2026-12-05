@@ -8377,7 +8377,7 @@ mod tests {
     fn a_part_a_player_holds_open_still_finishes() {
         use std::os::windows::fs::OpenOptionsExt;
         let dir = tempfile::tempdir().unwrap();
-        let part = dir.path().join("v.mkv.mdm.part");
+        let part = dir.path().join("v.mkv.sdm.part");
         let to = dir.path().join("v.mkv");
         std::fs::write(&part, b"video").unwrap();
         // A player's open: reading, sharing reading and writing but not deleting (the C

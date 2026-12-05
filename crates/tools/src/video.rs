@@ -1170,9 +1170,9 @@ const SUBTITLES: [&str; 10] = [
 /// saved as `<stem>.%(ext)s`: an unfinished run's (`<ext>.part`, `<ext>.ytdl`,
 /// `<ext>.part-Frag<N>[.part]`, each also for one stream of a merged choice as `f<id>.<ext>…`,
 /// that stream once whole, `f<id>.<ext>`, and a merge's `temp.<ext>`; MDM's engine's part file
-/// and resume state for such a stream, `f<id>.<ext>.mdm.part` and `.mdm.json`, #769); with
+/// and resume state for such a stream, `f<id>.<ext>.sdm.part` and `.sdm.json`, #769); with
 /// `outputs`, also the finished file (`<ext>`) and its subtitles (`<language>.<srt|vtt…>`).
-/// Nothing else: another download's files (MDM's own `.mdm.part`), a file merely named alike.
+/// Nothing else: another download's files (MDM's own `.sdm.part`), a file merely named alike.
 fn yt_dlp_leftover(rest: &str, outputs: bool) -> bool {
     let media = |s: &str| MEDIA.contains(&s);
     let word = |s: &str| {
@@ -1335,7 +1335,7 @@ fn recordings(dir: &Path, stem: &str) -> Vec<PathBuf> {
                 .file_name()
                 .map(|n| n.to_string_lossy().to_lowercase())
                 .unwrap_or_default();
-            name.ends_with(".part") && !name.ends_with(".mdm.part") && !name.contains(".part-frag")
+            name.ends_with(".part") && !name.ends_with(".sdm.part") && !name.contains(".part-frag")
         })
         .collect();
     parts.sort();
@@ -4770,9 +4770,9 @@ mod tests {
             "Clip.fdash-1.m4a.part",
             "Clip.fhttp-480p.mp4",
             "clip.temp.mp4",
-            "Clip.f137.mp4.mdm.part",
-            "Clip.f137.mp4.mdm.json",
-            "Clip.f251.webm.mdm.part",
+            "Clip.f137.mp4.sdm.part",
+            "Clip.f137.mp4.sdm.json",
+            "Clip.f251.webm.sdm.part",
         ];
         let finished = [
             "Clip.mp4",
@@ -4788,11 +4788,11 @@ mod tests {
             "Clip.f1.jpg",
             "Clip.fhls-video.mp4",
             "Clip.v2.mp4.part",
-            "Clip.pdf.mdm.part",
-            "Clip.v2.zip.mdm.part",
-            "Clip.mp4.mdm.part",
+            "Clip.pdf.sdm.part",
+            "Clip.v2.zip.sdm.part",
+            "Clip.mp4.sdm.part",
             "Clip.f137.mp4.mdm.zip",
-            "Clip.f1.jpg.mdm.part",
+            "Clip.f1.jpg.sdm.part",
             "Clip.zip",
             "Clip.notes.txt",
             "Clip.final cut.mp4",
@@ -6226,7 +6226,7 @@ mod tests {
 
     /// A live stream's earlier run left empty files (stopped before the recorder's first block):
     /// removed before it records again, none that holds anything, none with yt-dlp's resume state
-    /// beside it, none of MDM's own (`.mdm.part`) nor of another download's name.
+    /// beside it, none of MDM's own (`.sdm.part`) nor of another download's name.
     #[test]
     fn an_earlier_runs_empty_recording_is_removed_and_nothing_else() {
         let progress = Mutex::new(Progress::default());
@@ -6240,7 +6240,7 @@ mod tests {
         write("Talk.f2.m4a.part", b"");
         write("Talk.f2.m4a.part-Frag0", b"x");
         write("Talk.f3.m4a.part", &ts(500));
-        write("Talk.mp4.mdm.part", b"");
+        write("Talk.mp4.sdm.part", b"");
         write("Other.mp4.part", b"");
         assert_eq!(set_aside_recordings(&ours, &progress), Ok(()));
         // Only the empty `Talk.mp4.part` went; the one holding something was kept aside (the
@@ -6254,7 +6254,7 @@ mod tests {
                 "Talk.f1.mp4.ytdl",
                 "Talk.f2.m4a.part",
                 "Talk.f2.m4a.part-Frag0",
-                "Talk.mp4.mdm.part"
+                "Talk.mp4.sdm.part"
             ]
         );
         assert_eq!(
@@ -6297,7 +6297,7 @@ mod tests {
         std::fs::write(d.join("Talk.f137.mp4.part"), vec![1u8; 1000]).unwrap();
         std::fs::write(d.join("Talk.f1.mp4.part"), ts(1000)).unwrap();
         std::fs::write(d.join("Talk.f1.mp4.ytdl"), b"{}").unwrap();
-        std::fs::write(d.join("Talk.f140.m4a.mdm.part"), ts(1000)).unwrap();
+        std::fs::write(d.join("Talk.f140.m4a.sdm.part"), ts(1000)).unwrap();
         std::fs::write(d.join("Talk.mkv.part"), vec![1u8; 1000]).unwrap();
         std::fs::write(d.join("Talk.webm.part"), b"").unwrap();
         let before = listed(d);

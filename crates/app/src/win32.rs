@@ -10268,7 +10268,7 @@ pub fn open_file_shell(path: &std::path::Path) -> Result<(), std::io::Error> {
 }
 
 /// [`open_file_shell`] with the program registered for the file type `ext` (".mkv") instead of
-/// `path`'s own: Preview opens a download's `.mdm.part` with the user's video player.
+/// `path`'s own: Preview opens a download's `.sdm.part` with the user's video player.
 pub fn open_file_as(path: &std::path::Path, ext: &str) -> Result<(), std::io::Error> {
     use std::os::windows::ffi::OsStrExt;
     use windows_sys::Win32::UI::Shell::{
@@ -10305,7 +10305,7 @@ pub fn open_file_as(path: &std::path::Path, ext: &str) -> Result<(), std::io::Er
 #[cfg(test)]
 mod open_file_as_tests {
     /// Preview: a part file opens in the program for the video's type. Opens a player, so run
-    /// by hand on a partial video: `MDM_PREVIEW_FILE=<x.mkv.mdm.part> cargo test -p mdm-app
+    /// by hand on a partial video: `MDM_PREVIEW_FILE=<x.mkv.sdm.part> cargo test -p mdm-app
     /// a_part_file_opens_as_a_video -- --ignored`.
     #[test]
     #[ignore = "opens the video player"]

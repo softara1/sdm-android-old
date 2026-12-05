@@ -474,9 +474,9 @@ enum Cmd {
         #[arg(value_parser = ["on", "off"])]
         state: String,
     },
-    /// Continue a paused or interrupted download from its `.mdm.json` state file.
+    /// Continue a paused or interrupted download from its `.sdm.json` state file.
     Resume {
-        /// The `<file>.mdm.json` next to the unfinished download.
+        /// The `<file>.sdm.json` next to the unfinished download.
         state: PathBuf,
         /// Maximum connections (1 to 128). Default: the app's exception for the address's site
         /// (Options → Connection, #1778), else 8.
@@ -3293,7 +3293,7 @@ mod tests {
             "{:?}",
             c.route
         );
-        let c = Conn::of(&cmd(&["resume", "file.mdm.json"]), &net);
+        let c = Conn::of(&cmd(&["resume", "file.sdm.json"]), &net);
         assert_eq!(
             (c.proxy, c.dns, c.route),
             (net.proxy.clone(), net.dns.clone(), mdm_engine::Route::Any)
@@ -3301,7 +3301,7 @@ mod tests {
         let c = Conn::of(
             &cmd(&[
                 "resume",
-                "file.mdm.json",
+                "file.sdm.json",
                 "--proxy",
                 "none",
                 "--dns",
@@ -3316,7 +3316,7 @@ mod tests {
         let c = Conn::of(
             &cmd(&[
                 "resume",
-                "file.mdm.json",
+                "file.sdm.json",
                 "--adapter",
                 "no-such-adapter-1556",
             ]),
@@ -3440,7 +3440,7 @@ mod tests {
             "get",
             "https://example.test/a.zip"
         ])));
-        assert!(downloads(&args(&["resume", "a.zip.mdm.json"])));
+        assert!(downloads(&args(&["resume", "a.zip.sdm.json"])));
         assert!(!downloads(&args(&["start-queue"])));
         assert!(!downloads(&args(&["stop-queue"])));
         assert!(!downloads(&args(&["add", "https://example.test/a.zip"])));
@@ -3858,7 +3858,7 @@ mod tests {
         let cli = Cli::try_parse_from([
             NAME,
             "resume",
-            "test.mdm.json",
+            "test.sdm.json",
             "-r",
             "https://example.test/source",
             "--user-agent",
@@ -3888,7 +3888,7 @@ mod tests {
         let cli = Cli::try_parse_from([
             NAME,
             "resume",
-            "test.mdm.json",
+            "test.sdm.json",
             "--checksum",
             sha256_str,
             "--dns",

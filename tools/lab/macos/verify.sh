@@ -53,7 +53,7 @@ else
   check FAIL "the progress window opened"
 fi
 for _ in $(seq 240); do
-  [ -f "$DL/$name" ] && [ ! -e "$DL/$name.mdm.part" ] && break
+  [ -f "$DL/$name" ] && [ ! -e "$DL/$name.sdm.part" ] && break
   sleep 1
 done
 secs=$(( $(date +%s) - t0 ))

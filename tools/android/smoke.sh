@@ -53,7 +53,7 @@ FILE_URL="http://10.0.2.2:8090/gen/48M/smoke.bin?rate=256K&max_conns=1"
 # The queue's files: 4 MB at 64 KB/s a connection, several seconds each.
 QUEUE_FILES=5
 # Where the app saves (its category folders, made by the app as a download needs one).
-DL=/sdcard/Download/MisterDownloadManager
+DL=/sdcard/Download/SDM
 
 shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
 fail() { echo "FAIL: $*" >&2; exit 1; }
@@ -143,7 +143,7 @@ in_downloads() {
 # left once its download is done.
 states() { as_app ls "$APPDATA/states" 2>/dev/null | tr -d '\r' || true; }
 
-# What a download keeps while it isn't done (its `.mdm.part`, a resume state, a save's staging
+# What a download keeps while it isn't done (its `.sdm.part`, a resume state, a save's staging
 # file) left in the Download folder, but for the names given (downloads still running).
 leftovers() {
   local keep=${1:-'^$'}
@@ -501,7 +501,7 @@ in_front && fail "the app came to the front during the queue"
 notes > "$OUT/queue-notifications.txt"
 echo "queue: all $QUEUE_FILES complete with the app in the background"
 # The files themselves, under their own names, in the folder the app made: a download whose last
-# step failed shows "Error · 100%" and keeps its `.mdm.part` (Android 16's MediaProvider refused
+# step failed shows "Error · 100%" and keeps its `.sdm.part` (Android 16's MediaProvider refused
 # replacing its resume state beside it in the shared storage).
 dl_files > "$OUT/full-download-folder.txt"
 cat "$OUT/full-download-folder.txt"
