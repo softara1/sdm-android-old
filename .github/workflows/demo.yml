@@ -65,6 +65,14 @@ jobs:
             adb shell input swipe 540 1800 540 900
             sleep 2
             shot $1-00-drawer
+            adb shell input tap 540 225
+            sleep 1
+            adb shell input text SDM
+            sleep 3
+            shot $1-00-drawer-sdm
+            adb shell input keyevent KEYCODE_BACK
+            adb shell input keyevent KEYCODE_BACK
+            sleep 1
             adb shell am force-stop $PKG
             adb shell pm clear $PKG > /dev/null
             adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS
@@ -92,13 +100,11 @@ jobs:
             sleep 3
           }
           about_pass() {
-            adb shell am start -n $PKG/$ACT > /dev/null
-            sleep 3
-            tap_node "$2"
-            sleep 3
+            adb shell am start -n $PKG/$ACT --es com.misterdownloadmanager.android.TEST_DOWNLOAD 'show:phone-tab:settings' > /dev/null
+            sleep 4
             shot $1-05-settings
-            tap_node "$3"
-            sleep 3
+            adb shell am start -n $PKG/$ACT --es com.misterdownloadmanager.android.TEST_DOWNLOAD 'show:phone-settings:about' > /dev/null
+            sleep 4
             shot $1-06-about-1
             adb shell input swipe 540 1800 540 900
             sleep 2
@@ -111,7 +117,7 @@ jobs:
           (adb shell screenrecord --time-limit 170 --bit-rate 3000000 /sdcard/rec-en.mp4 &)
           sleep 3
           mp4_pass en
-          about_pass en '^Settings$' 'About'
+          about_pass en
           adb pull /sdcard/rec-en.mp4 $OUT/rec-en.mp4 >> $OUT/log.txt 2>&1
           adb shell ls -lR /sdcard/Download/MisterDownloadManager > $OUT/en-download-folder.txt 2>&1
           adb shell am force-stop $PKG
@@ -138,7 +144,7 @@ jobs:
           (adb shell screenrecord --time-limit 170 --bit-rate 3000000 /sdcard/rec-ar.mp4 &)
           sleep 3
           mp4_pass ar
-          about_pass ar '^الإعدادات$' 'حول'
+          about_pass ar
           adb pull /sdcard/rec-ar.mp4 $OUT/rec-ar.mp4 >> $OUT/log.txt 2>&1
           adb shell ls -lR /sdcard/Download/MisterDownloadManager > $OUT/ar-download-folder.txt 2>&1
           adb shell run-as $PKG cat files/mdm/log.txt > $OUT/app-log.txt 2>&1
@@ -172,5 +178,5 @@ jobs:
           git clean -fdxq
           cp -r /tmp/demo-out/. .
           git add -A
-          git commit -q -m "demo run 6 (sdm-rebrand)"
+          git commit -q -m "demo run 7 (sdm-rebrand)"
           git push -f origin ci-demo
